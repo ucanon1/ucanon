@@ -200,7 +200,8 @@
     current: null, // 열린 문서 path
     viewer: null,
     homeViewer: null,
-    outlineObserver: null,
+    outlineCleanup: null,
+    outlineSelect: null,
     palette: { open: false, index: 0, items: [] },
     sidebarSearch: { index: -1, items: [] },
     homeSearch: { index: -1, items: [] },
@@ -1311,10 +1312,11 @@
 
   function clearOutline() {
     if (!els.outline) return;
-    if (state.outlineObserver) {
-      state.outlineObserver.disconnect();
-      state.outlineObserver = null;
+    if (state.outlineCleanup) {
+      state.outlineCleanup();
+      state.outlineCleanup = null;
     }
+    state.outlineSelect = null;
     els.outlineList.innerHTML = "";
     els.workspaceBody.classList.remove("has-outline");
   }
@@ -1344,26 +1346,78 @@
 
     const items = Array.from(els.outlineList.querySelectorAll("li"));
     const setActive = (id) => items.forEach((li) => li.classList.toggle("active", li.dataset.target === id));
-    setActive(headings[0].id);
 
-    const visible = new Map();
-    state.outlineObserver = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) visible.set(entry.target.id, entry.isIntersecting);
-        const firstVisible = headings.find((h) => visible.get(h.id));
-        if (firstVisible) {
-          setActive(firstVisible.id);
-        } else {
-          // 보이는 제목이 없으면 스크롤 위치 위의 마지막 제목을 고른다.
-          const top = els.reader.scrollTop + 40;
-          let last = headings[0];
-          for (const h of headings) if (h.offsetTop <= top) last = h;
-          setActive(last.id);
-        }
-      },
-      { root: els.reader, rootMargin: "-10% 0px -70% 0px", threshold: 0 }
-    );
-    headings.forEach((h) => state.outlineObserver.observe(h));
+    // 스크롤 위치로 현재 제목을 고른다: 본문 영역 위쪽 기준선(ACTIVE_LINE)을 지난 마지막 제목.
+    // 목차를 누르면 제목이 scroll-margin-top(20px) 위치에 멈추므로 기준선은 그보다 아래에 둔다.
+    // 좌표는 offsetTop(가장 가까운 positioned 부모 기준) 대신 화면 좌표로 계산한다.
+    const ACTIVE_LINE = 64;
+    const update = () => {
+      const top = els.reader.getBoundingClientRect().top + ACTIVE_LINE;
+      let current = headings[0];
+      for (const h of headings) {
+        if (h.getBoundingClientRect().top <= top) current = h;
+        else break;
+      }
+      setActive(current.id);
+    };
+
+    // 목차를 눌러 이동하는 동안에는 누른 항목을 그대로 둔다.
+    // 문서 끝 쪽 제목은 맨 위까지 올라오지 못하므로 스크롤 위치만으로는 누른 항목을 고를 수 없다.
+    let locked = false;
+    let unlockTimer = 0;
+    const unlock = () => {
+      locked = false;
+      clearTimeout(unlockTimer);
+    };
+    // scrollend 를 지원하지 않는 브라우저도 있으므로 스크롤이 잠시 멈추면 잠금을 푼다.
+    const scheduleUnlock = (wait) => {
+      clearTimeout(unlockTimer);
+      unlockTimer = setTimeout(unlock, wait);
+    };
+    state.outlineSelect = (heading) => {
+      setActive(heading.id);
+      // 이미 그 위치라 스크롤이 일어나지 않으면 잠글 필요가 없다(문서 끝에서 자주 생긴다).
+      const margin = parseFloat(getComputedStyle(heading).scrollMarginTop) || 0;
+      const max = els.reader.scrollHeight - els.reader.clientHeight;
+      const target = els.reader.scrollTop + heading.getBoundingClientRect().top - els.reader.getBoundingClientRect().top - margin;
+      if (Math.abs(Math.min(max, Math.max(0, target)) - els.reader.scrollTop) < 2) {
+        unlock();
+        return;
+      }
+      // 부드러운 스크롤은 시작이 늦을 수 있으므로 첫 스크롤 이벤트까지 넉넉히 기다린다.
+      locked = true;
+      scheduleUnlock(1500);
+    };
+
+    // scroll 이벤트는 브라우저가 프레임당 한 번만 보내므로 따로 묶지 않는다.
+    const onScroll = () => {
+      if (locked) scheduleUnlock(250);
+      else update();
+    };
+    const onScrollEnd = () => {
+      if (locked) setTimeout(unlock, 0);
+    };
+    // 이동 중에 사용자가 직접 스크롤하면 바로 스크롤 위치를 따른다.
+    const onUserScroll = () => {
+      if (locked) {
+        unlock();
+        onScroll();
+      }
+    };
+
+    els.reader.addEventListener("scroll", onScroll, { passive: true });
+    els.reader.addEventListener("scrollend", onScrollEnd);
+    // 휠·터치·스크롤바 끌기(pointerdown)·키보드(PageDown 등)
+    const USER_SCROLL_EVENTS = ["wheel", "touchstart", "pointerdown", "keydown"];
+    USER_SCROLL_EVENTS.forEach((type) => els.reader.addEventListener(type, onUserScroll, { passive: true }));
+    state.outlineCleanup = () => {
+      unlock();
+      els.reader.removeEventListener("scroll", onScroll);
+      els.reader.removeEventListener("scrollend", onScrollEnd);
+      USER_SCROLL_EVENTS.forEach((type) => els.reader.removeEventListener(type, onUserScroll));
+    };
+
+    update();
   }
 
   /* ------------------------------------------------------------------------
@@ -1445,7 +1499,9 @@
         if (!link) return;
         event.preventDefault();
         const heading = document.getElementById(link.dataset.heading);
-        if (heading) heading.scrollIntoView({ block: "start", behavior: "smooth" });
+        if (!heading) return;
+        if (state.outlineSelect) state.outlineSelect(heading);
+        heading.scrollIntoView({ block: "start", behavior: "smooth" });
       });
     }
 
