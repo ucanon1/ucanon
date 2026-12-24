@@ -1,0 +1,17 @@
+{
+  "id": "photo-pot",
+  "kind": "image",
+  "answer": "냄비",
+  "category": "home",
+  "src": "./assets/photos/pot.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Metal_Cooking_pot.jpg",
+  "title": "File:Metal Cooking pot.jpg",
+  "author": "Bisasco baby",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "description": "Mental cooking pot"
+}

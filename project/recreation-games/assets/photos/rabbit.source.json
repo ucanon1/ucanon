@@ -1,0 +1,17 @@
+{
+  "id": "photo-rabbit",
+  "kind": "image",
+  "answer": "토끼",
+  "category": "animal",
+  "src": "./assets/photos/rabbit.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_Rcdo.jpg",
+  "title": "File:Oryctolagus cuniculus Rcdo.jpg",
+  "author": "JM Ligero Loarte",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "description": "Oryctolagus cuniculus, rabbit"
+}

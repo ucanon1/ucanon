@@ -1,0 +1,17 @@
+{
+  "id": "photo-motorcycle",
+  "kind": "image",
+  "answer": "오토바이",
+  "category": "vehicle",
+  "src": "./assets/photos/motorcycle.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Istockphoto-114285168-612x612.jpg",
+  "title": "File:Istockphoto-114285168-612x612.jpg",
+  "author": "Devanand.j",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Motorcycle"
+}

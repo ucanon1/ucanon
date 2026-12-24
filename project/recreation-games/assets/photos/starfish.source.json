@@ -1,0 +1,17 @@
+{
+  "id": "photo-starfish",
+  "kind": "image",
+  "answer": "불가사리",
+  "category": "nature",
+  "src": "./assets/photos/starfish.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Thromidia_catalai_Heavy_Starfish_PNG_by_Nick_Hobgood.jpg",
+  "title": "File:Thromidia catalai Heavy Starfish PNG by Nick Hobgood.jpg",
+  "author": "Nhobgood",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Thromidia catalai Heavy Starfish"
+}

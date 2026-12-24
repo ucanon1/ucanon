@@ -1,0 +1,95 @@
+export const STORAGE_KEY = 'moyeora.playroom.v1';
+export const MODES = {
+  sound: { title: '이 소리, 뭐지?', subtitle: '귀를 쫑긋! 소리의 주인공을 찾아요.', tag: '소리 맞히기', number: '01', color: 'green' },
+  overlap: { title: '겹쳐도 보인다!', subtitle: '겹쳐진 그림 속 사물을 모두 찾아요.', tag: '겹친 그림 맞히기', number: '02', color: 'orange' },
+  pieces: { title: '조각 속 정체는?', subtitle: '조금씩 드러나는 사물의 정체를 맞혀요.', tag: '조각 사진 맞히기', number: '03', color: 'purple' },
+};
+export const TEAM_COLORS = ['#ed6948', '#438c79', '#8173b2', '#d29b29', '#4e83bb'];
+export function initialState() {
+  return { version: 1, active: false, mode: 'sound', settings: { overlap: 3, pieces: 12, points: 10, seconds: 60 }, teams: [0, 1].map(i => ({ id: i, name: `${i + 1}팀`, score: 0 })), question: null, round: 0, history: [], selection:{sound:null,overlap:null,pieces:null}, used: { sound: [], overlap: [], pieces: [] }, timer: { remaining: 60, endsAt: null } };
+}
+export function itemsForMode(items,mode) {
+  return items.filter(item => (item.modes || (item.kind==='audio'?['sound']:['overlap','pieces'])).includes(mode));
+}
+export function selectedItems(state,items,mode) {
+  const pool=itemsForMode(items,mode), ids=state.selection?.[mode];
+  return ids===null||ids===undefined?pool:pool.filter(item=>ids.includes(item.id));
+}
+export function shuffle(items, random = Math.random) {
+  const result = [...items];
+  for (let i = result.length - 1; i > 0; i--) { const j = Math.floor(random() * (i + 1)); [result[i], result[j]] = [result[j], result[i]]; }
+  return result;
+}
+export function pickItems(pool, count, used, random = Math.random) {
+  if (pool.length < count) throw new Error(`이 게임에는 서로 다른 사물이 ${count}개 이상 필요해요.`);
+  let available = pool.filter(item => !used.includes(item.id));
+  let nextUsed = [...used];
+  if (available.length < count) { available = pool; nextUsed = []; }
+  const picked = shuffle(available, random).slice(0, count);
+  return { picked, used: [...nextUsed, ...picked.map(item => item.id)] };
+}
+export function uniqueAnswers(items) {
+  return items.filter((item, i) => items.findIndex(other => other.answer === item.answer) === i);
+}
+export function makeTiles(count) {
+  if (!Number.isInteger(count) || count < 5 || count > 20) throw new Error('조각 수는 5~20이어야 합니다.');
+  const rows = Math.floor(Math.sqrt(count));
+  const baseColumns = Math.floor(count / rows);
+  const extra = count % rows;
+  const tiles = [];
+  for (let row = 0; row < rows; row++) {
+    const columns = baseColumns + (row < extra ? 1 : 0);
+    for (let col = 0; col < columns; col++) tiles.push({ x: col / columns, y: row / rows, w: 1 / columns, h: 1 / rows });
+  }
+  return tiles;
+}
+export function revealOrder(tiles) {
+  // Start near the object, not an empty corner of its illustration.
+  const center = tiles.map((t, i) => ({ i, d: (t.x + t.w / 2 - .5) ** 2 + (t.y + t.h / 2 - .5) ** 2 })).sort((a, b) => a.d - b.d)[0].i;
+  return [center, ...shuffle(tiles.map((_, i) => i).filter(i => i !== center))];
+}
+export function remainingSeconds(timer, now = Date.now()) {
+  return timer.endsAt ? Math.max(0, Math.ceil((timer.endsAt - now) / 1000)) : timer.remaining;
+}
+export function award(state, teamId, answerId = null, adjustment = 0) {
+  const team = state.teams.find(t => t.id === teamId);
+  if (!team) return false;
+  const q = state.question;
+  if (answerId !== null && (!q || !q.revealed || !q.answers.some(a => a.id === answerId) || q.awards[answerId] !== undefined)) return false;
+  const delta = answerId !== null ? q.points : adjustment;
+  if (!Number.isFinite(delta) || delta === 0) return false;
+  team.score += delta;
+  if (answerId !== null) q.awards[answerId] = teamId;
+  state.history.push({ teamId, delta, answerId, questionId: q?.id ?? null, answer: q?.answers.find(a => a.id === answerId)?.answer || '점수 조정', round: state.round, at: Date.now() });
+  state.history = state.history.slice(-200);
+  return true;
+}
+export function undo(state) {
+  const entry = state.history.pop();
+  if (!entry) return false;
+  const team = state.teams.find(t => t.id === entry.teamId);
+  if (team) team.score -= entry.delta;
+  if (entry.answerId !== null && state.question?.id === entry.questionId) delete state.question.awards[entry.answerId];
+  return true;
+}
+export function isOneWord(answer) { return typeof answer === 'string' && /^[\p{L}\p{N}]{1,20}$/u.test(answer); }
+export function readState(value) {
+  try {
+    const s = JSON.parse(value);
+    if (s.version !== 1 || !MODES[s.mode] || !Array.isArray(s.teams) || s.teams.length < 2 || s.teams.length > 5 || !s.teams.every((t, i) => t.id === i && typeof t.name === 'string' && t.name.trim().length > 0 && t.name.length <= 16 && Number.isFinite(t.score))) return null;
+    if (!s.selection) s.selection={sound:null,overlap:null,pieces:null};
+    if (!['sound','overlap','pieces'].every(mode=>s.selection[mode]===null||(Array.isArray(s.selection[mode])&&s.selection[mode].every(id=>typeof id==='string')))) return null;
+    const c = s.settings;
+    if (!c || !Number.isInteger(c.overlap) || c.overlap < 2 || c.overlap > 10 || !Number.isInteger(c.pieces) || c.pieces < 5 || c.pieces > 20 || ![5,10,20,50,100].includes(c.points) || ![0,30,60,90,120].includes(c.seconds)) return null;
+    if (!Array.isArray(s.history) || !s.used || !['sound','overlap','pieces'].every(k => Array.isArray(s.used[k])) || !s.timer || !Number.isFinite(s.timer.remaining) || s.timer.remaining < 0 || !(s.timer.endsAt === null || Number.isFinite(s.timer.endsAt)) || !Number.isInteger(s.round) || s.round < 0 || typeof s.active !== 'boolean') return null;
+    if (s.question) {
+      const q = s.question;
+      if (!MODES[q.mode] || typeof q.id !== 'string' || typeof q.revealed !== 'boolean' || !Array.isArray(q.answers) || !q.answers.length || !q.answers.every(a => typeof a.id === 'string' && isOneWord(a.answer)) || typeof q.awards !== 'object' || !q.awards || Array.isArray(q.awards) || ![5,10,20,50,100].includes(q.points) || ![0,30,60,90,120].includes(q.seconds) || !Array.isArray(q.layout) || !Array.isArray(q.tiles) || !Array.isArray(q.order) || !Number.isInteger(q.visible)) return null;
+      if (q.answers.length !== (q.mode === 'overlap' ? Math.min(10, Math.max(2, q.answers.length)) : 1) || new Set(q.answers.map(a => a.id)).size !== q.answers.length || new Set(q.answers.map(a => a.answer)).size !== q.answers.length) return null;
+      if (q.layout.length !== q.answers.length || !q.layout.every(l => ['x','y','rotation','size'].every(k => Number.isFinite(l[k])))) return null;
+      if (!Object.entries(q.awards).every(([id,teamId]) => q.answers.some(a => a.id === id) && s.teams.some(t => t.id === teamId))) return null;
+      if (q.mode === 'pieces' && (q.tiles.length < 5 || q.tiles.length > 20 || q.visible < 1 || q.visible > q.tiles.length || q.order.length !== q.tiles.length || new Set(q.order).size !== q.tiles.length || !q.order.every(i => Number.isInteger(i) && i >= 0 && i < q.tiles.length) || !q.tiles.every(t => ['x','y','w','h'].every(k => Number.isFinite(t[k]) && t[k] >= 0 && t[k] <= 1)))) return null;
+    }
+    return s;
+  } catch { return null; }
+}

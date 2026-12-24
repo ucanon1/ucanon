@@ -1,0 +1,17 @@
+{
+  "id": "photo-sofa",
+  "kind": "image",
+  "answer": "소파",
+  "category": "home",
+  "src": "./assets/photos/sofa.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:2009-05-16_Main_office_lobby_at_Hampton_Forest_Apartments.jpg",
+  "title": "File:2009-05-16 Main office lobby at Hampton Forest Apartments.jpg",
+  "author": "Ildar Sagdejev (Specious)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Comfortable seating inside the lobby of the main office building at Hampton Forest Apartment Homes at 901 Chalk Level Road in Durham, North Carolina."
+}

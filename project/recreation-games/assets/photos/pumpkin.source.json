@@ -1,0 +1,17 @@
+{
+  "id": "photo-pumpkin",
+  "kind": "image",
+  "answer": "호박",
+  "category": "food",
+  "src": "./assets/photos/pumpkin.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:FrenchMarketPumpkinsB.jpg",
+  "title": "File:FrenchMarketPumpkinsB.jpg",
+  "author": "Infrogmation of New Orleans",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Pumpkins at the French Market, New Orleans"
+}

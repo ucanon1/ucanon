@@ -1,0 +1,17 @@
+{
+  "id": "photo-toothbrush",
+  "kind": "image",
+  "answer": "칫솔",
+  "category": "home",
+  "src": "./assets/photos/toothbrush.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg",
+  "title": "File:Toothbrush 20050716 004.jpg",
+  "author": "Jonas Bergsten",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "Bristles on a Toothbrush, photo taken in Sweden."
+}

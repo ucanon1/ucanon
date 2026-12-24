@@ -1,0 +1,46 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "emulators": {
+    "auth": {
+      "port": 9197
+    },
+    "firestore": {
+      "port": 8187
+    },
+    "ui": {
+      "enabled": false
+    },
+    "singleProjectMode": true
+  },
+  "hosting": {
+    "public": ".hosting-public",
+    "ignore": [
+      "**/.*"
+    ],
+    "redirects": [
+      {
+        "source": "/",
+        "destination": "/project/recreation-games/",
+        "type": 302
+      }
+    ],
+    "headers": [
+      {
+        "source": "**/*.@(js|html|css)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      }
+    ]
+  },
+  "auth": {
+    "providers": {
+      "anonymous": true
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-clock",
+  "kind": "image",
+  "answer": "시계",
+  "category": "home",
+  "src": "./assets/photos/clock.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:2010-07-20_Black_windup_alarm_clock_face.jpg",
+  "title": "File:2010-07-20 Black windup alarm clock face.jpg",
+  "author": "Sun Ladder",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "The face of a black windup alarm clock"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-peach",
+  "kind": "image",
+  "answer": "복숭아",
+  "category": "food",
+  "src": "./assets/photos/peach.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Autumn_Red_peaches.jpg",
+  "title": "File:Autumn Red peaches.jpg",
+  "author": "Jack Dykinga, USDA",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "Autumn red peach."
+}

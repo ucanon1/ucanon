@@ -1,0 +1,17 @@
+{
+  "id": "photo-airplane",
+  "kind": "image",
+  "answer": "비행기",
+  "category": "vehicle",
+  "src": "./assets/photos/airplane.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Lufthansa_Airbus_A320-211_D-AIQT_01.jpg",
+  "title": "File:Lufthansa Airbus A320-211 D-AIQT 01.jpg",
+  "author": "Julian Herzog (Website)",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "description": "Lufthansa Airbus A320-211 (reg. D-AIQT, cn 1337) taking off at Stuttgart Airport (EDDS/STR). The A320 series has two variants, the A320-100 and A320-200. Only 21 A320-100s were produced; these aircraft, the first to be manufactured, were only delivered to Air Inter (later acquired by Air France) and British Airways (as a result of an order from British Caledonian Airways made prior to its acquisition by British Airways). Compared to the A320-100, the primary changes on A320-200 are wingtip fences and increased fuel capacity for increased range. Indian Airlines used its first 31 A320-200s with double-bogie main landing gear for airfields with poor runway condition which a single-bogie main ge"
+}

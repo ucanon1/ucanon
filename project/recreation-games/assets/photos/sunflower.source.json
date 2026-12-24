@@ -1,0 +1,17 @@
+{
+  "id": "photo-sunflower",
+  "kind": "image",
+  "answer": "해바라기",
+  "category": "nature",
+  "src": "./assets/photos/sunflower.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Sunflower_head_2026_G1.jpg",
+  "title": "File:Sunflower head 2026 G1.jpg",
+  "author": "George Chernilevsky",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "description": "Sunflower head. Ukraine, Vinnytsia Rajon."
+}

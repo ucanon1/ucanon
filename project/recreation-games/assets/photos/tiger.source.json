@@ -1,0 +1,17 @@
+{
+  "id": "photo-tiger",
+  "kind": "image",
+  "answer": "호랑이",
+  "category": "animal",
+  "src": "./assets/photos/tiger.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg",
+  "title": "File:Bengal tiger (Panthera tigris tigris) female 3 crop.jpg",
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Bengal tiger (Panthera tigris tigris) female, Kanha National Park, India"
+}

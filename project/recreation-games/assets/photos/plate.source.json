@@ -1,0 +1,17 @@
+{
+  "id": "photo-plate",
+  "kind": "image",
+  "answer": "접시",
+  "category": "home",
+  "src": "./assets/photos/plate.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Botanical_plate_with_spray_of_fruiting_Indian_Bean_Tree_MET_DP-1687-038_(cropped).jpg",
+  "title": "File:Botanical plate with spray of fruiting Indian Bean Tree MET DP-1687-038 (cropped).jpg",
+  "author": "Chelsea porcelain factory",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "British, Chelsea; Plate; Ceramics-Porcelain"
+}

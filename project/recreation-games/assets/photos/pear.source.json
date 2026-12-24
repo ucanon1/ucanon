@@ -1,0 +1,17 @@
+{
+  "id": "photo-pear",
+  "kind": "image",
+  "answer": "배",
+  "category": "food",
+  "src": "./assets/photos/pear.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Pears.jpg",
+  "title": "File:Pears.jpg",
+  "author": "Keith Weller",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "Though the pears pictured do not have a texture suitable for good eating, scientists at the ARS Appalachian Fruit Research Station in Kearneysville, West Virginia, will combine their fire blight-resistant qualities with other lines possessing traits sought in commercial pear varieties."
+}

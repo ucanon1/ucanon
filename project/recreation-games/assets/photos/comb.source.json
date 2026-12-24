@@ -1,0 +1,17 @@
+{
+  "id": "photo-comb",
+  "kind": "image",
+  "answer": "빗",
+  "category": "home",
+  "src": "./assets/photos/comb.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Plastic_comb,_2015-06-07.jpg",
+  "title": "File:Plastic comb, 2015-06-07.jpg",
+  "author": "Crisco 1492",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Plastic comb, 2015-06-07"
+}

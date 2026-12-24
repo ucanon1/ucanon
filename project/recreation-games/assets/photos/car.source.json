@@ -1,0 +1,17 @@
+{
+  "id": "photo-car",
+  "kind": "image",
+  "answer": "자동차",
+  "category": "vehicle",
+  "src": "./assets/photos/car.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg",
+  "title": "File:White Toyota Corolla sedan in San Jose California dllu.jpg",
+  "author": "Daniel Lu (User:dllu)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "A white Toyota Corolla sedan parked on a residential street in San Jose, California, viewed from the front left."
+}

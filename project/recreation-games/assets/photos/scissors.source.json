@@ -1,0 +1,17 @@
+{
+  "id": "photo-scissors",
+  "kind": "image",
+  "answer": "가위",
+  "category": "home",
+  "src": "./assets/photos/scissors.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Standard_household_scissors.jpg",
+  "title": "File:Standard household scissors.jpg",
+  "author": "Doggerelblogger",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "standard household scissors - forged and hand-assembled"
+}

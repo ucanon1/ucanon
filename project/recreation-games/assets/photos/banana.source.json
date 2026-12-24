@@ -1,0 +1,17 @@
+{
+  "id": "photo-banana",
+  "kind": "image",
+  "answer": "바나나",
+  "category": "food",
+  "src": "./assets/photos/banana.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Bananavarieties.jpg",
+  "title": "File:Bananavarieties.jpg",
+  "author": "TimothyPilgrim",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "Photo of four varieties of bananas. From left to right: plantain, red banana, apple banana, and Cavendish banana."
+}

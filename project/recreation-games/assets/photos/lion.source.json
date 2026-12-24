@@ -1,0 +1,17 @@
+{
+  "id": "photo-lion",
+  "kind": "image",
+  "answer": "사자",
+  "category": "animal",
+  "src": "./assets/photos/lion.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+  "title": "File:020 The lion king Snyggve in the Serengeti National Park Photo by Giles Laurent.jpg",
+  "author": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Wild lion (Panthera leo) Snyggve (also known as Bob Junior), son of C-Boy, laying on a lava rock in the Serengeti National Park. Standing on top of the lava rock allows the lion to have a clear view of its territory."
+}

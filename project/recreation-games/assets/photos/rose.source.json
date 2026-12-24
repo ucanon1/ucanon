@@ -1,0 +1,17 @@
+{
+  "id": "photo-rose",
+  "kind": "image",
+  "answer": "장미",
+  "category": "nature",
+  "src": "./assets/photos/rose.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Rosa_rubiginosa_1.jpg",
+  "title": "File:Rosa rubiginosa 1.jpg",
+  "author": "Stan Shebs",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Rosa rubiginosa at the San Jose Heritage Rose Garden, San Jose, California"
+}

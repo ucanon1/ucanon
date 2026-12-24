@@ -1,0 +1,17 @@
+{
+  "id": "photo-pea",
+  "kind": "image",
+  "answer": "완두콩",
+  "category": "food",
+  "src": "./assets/photos/pea.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Doperwt_rijserwt_peulen_Pisum_sativum.jpg",
+  "title": "File:Doperwt rijserwt peulen Pisum sativum.jpg",
+  "author": "Rasbak",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "Green peas in a pod"
+}

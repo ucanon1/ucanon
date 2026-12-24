@@ -1,0 +1,17 @@
+{
+  "id": "photo-washer",
+  "kind": "image",
+  "answer": "세탁기",
+  "category": "home",
+  "src": "./assets/photos/washer.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:LG_%EB%93%9C%EB%9F%BC%EC%84%B8%ED%83%81%EA%B8%B0%EC%99%80_%EC%8B%9D%EA%B8%B0%EC%84%B8%EC%B2%99%EA%B8%B0,_%EC%98%81%EA%B5%AD%EC%84%9C_%EB%AC%BC%EC%82%AC%EC%9A%A9_%ED%9A%A8%EC%9C%A8_%EC%B5%9C%EC%9A%B0%EC%88%98_%EC%A0%9C%ED%92%88_%EC%88%98%EC%83%81.jpg",
+  "title": "File:LG 드럼세탁기와 식기세척기, 영국서 물사용 효율 최우수 제품 수상.jpg",
+  "author": "LG전자",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "LG전자 세탁기와 식기세척기에 적용된 ‘다이렉트 드라이브' 모터 기술력이 유럽에서 입증됐다. ※ LG전자 뉴스룸 ( lgnewsroom.co.kr )에서 관련 보도자료를 확인실 수 있습니다."
+}

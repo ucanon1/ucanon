@@ -1,0 +1,17 @@
+{
+  "id": "photo-phone",
+  "kind": "image",
+  "answer": "전화기",
+  "category": "home",
+  "src": "./assets/photos/phone.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Telefon_BW_2012-02-18_13-44-32.JPG",
+  "title": "File:Telefon BW 2012-02-18 13-44-32.JPG",
+  "author": "Berthold Werner",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Rotary dial telephone, from Belgium. The circuit diagram inside is in Dutch and French [1]. Bell Company model number AP41750, with circuit model number AP209751."
+}

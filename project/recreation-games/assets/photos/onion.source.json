@@ -1,0 +1,17 @@
+{
+  "id": "photo-onion",
+  "kind": "image",
+  "answer": "양파",
+  "category": "food",
+  "src": "./assets/photos/onion.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg",
+  "title": "File:Mixed onions.jpg",
+  "author": "Colin",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Mixed onions: red and brown onions, with and without skin, whole and sliced and in rings."
+}

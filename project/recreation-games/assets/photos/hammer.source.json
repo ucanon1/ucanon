@@ -1,0 +1,17 @@
+{
+  "id": "photo-hammer",
+  "kind": "image",
+  "answer": "망치",
+  "category": "home",
+  "src": "./assets/photos/hammer.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Magnum_25116_claw_hammer_(cropped,_dust_removed).jpg",
+  "title": "File:Magnum 25116 claw hammer (cropped, dust removed).jpg",
+  "author": "Santeri Viinamäki",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Magnum 25116 claw hammer."
+}

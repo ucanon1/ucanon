@@ -1,0 +1,17 @@
+{
+  "id": "photo-carrot",
+  "kind": "image",
+  "answer": "당근",
+  "category": "food",
+  "src": "./assets/photos/carrot.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg",
+  "title": "File:Vegetable-Carrot-Bundle-wStalks.jpg",
+  "author": "Evan-Amos",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "A bundle of carrots with their stalks still attached. Bought from a farmers market in Brooklyn, from an independent farm."
+}

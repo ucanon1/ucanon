@@ -1,0 +1,17 @@
+{
+  "id": "photo-fan",
+  "kind": "image",
+  "answer": "선풍기",
+  "category": "home",
+  "src": "./assets/photos/fan.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Hatari_18_inch_fan.jpg",
+  "title": "File:Hatari 18 inch fan.jpg",
+  "author": "Peachyo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "พัดลมฮาตาริ 18 นิ้ว"
+}

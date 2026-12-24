@@ -1,0 +1,17 @@
+{
+  "id": "photo-spoon",
+  "kind": "image",
+  "answer": "숟가락",
+  "category": "home",
+  "src": "./assets/photos/spoon.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Soup_Spoon.jpg",
+  "title": "File:Soup Spoon.jpg",
+  "author": "Donovan Govan.",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "Un exemple d'arme : la cuillère"
+}

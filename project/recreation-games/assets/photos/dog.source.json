@@ -1,0 +1,17 @@
+{
+  "id": "photo-dog",
+  "kind": "image",
+  "answer": "강아지",
+  "category": "animal",
+  "src": "./assets/photos/dog.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Lengthy_body_Kanni.jpg",
+  "title": "File:Lengthy body Kanni.jpg",
+  "author": "Crkuberan",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Lengthy body Kanni"
+}

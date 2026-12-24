@@ -1,0 +1,17 @@
+{
+  "id": "photo-orange",
+  "kind": "image",
+  "answer": "오렌지",
+  "category": "food",
+  "src": "./assets/photos/orange.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
+  "title": "File:Oranges - whole-halved-segment.jpg",
+  "author": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Oranges – whole, halved, and peeled segment"
+}

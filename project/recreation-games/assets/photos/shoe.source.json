@@ -1,0 +1,17 @@
+{
+  "id": "photo-shoe",
+  "kind": "image",
+  "answer": "신발",
+  "category": "home",
+  "src": "./assets/photos/shoe.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Skor_fr%C3%A5n_1700-_till_1960-talet_-_Nordiska_Museet_-_NMA.0056302.jpg",
+  "title": "File:Skor från 1700- till 1960-talet - Nordiska Museet - NMA.0056302.jpg",
+  "author": "Birgit Brånvall / Nordiska museet",
+  "license": "CC BY 3.0 no",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/no/deed.en",
+  "description": "Skor från 1700- till 1960-talet. Översta hyllan från vänster 1910-1940. Mittenhyllan 1600-1850. Understa hyllan, 1700-1960-tal."
+}

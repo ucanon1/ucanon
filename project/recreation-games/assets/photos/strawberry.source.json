@@ -1,0 +1,17 @@
+{
+  "id": "photo-strawberry",
+  "kind": "image",
+  "answer": "딸기",
+  "category": "food",
+  "src": "./assets/photos/strawberry.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg",
+  "title": "File:Garden strawberry (Fragaria × ananassa) single2.jpg",
+  "author": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Garden Strawberry. Grown in Spain"
+}

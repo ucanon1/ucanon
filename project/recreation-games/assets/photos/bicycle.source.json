@@ -1,0 +1,17 @@
+{
+  "id": "photo-bicycle",
+  "kind": "image",
+  "answer": "자전거",
+  "category": "vehicle",
+  "src": "./assets/photos/bicycle.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Left_side_of_Flying_Pigeon.jpg",
+  "title": "File:Left side of Flying Pigeon.jpg",
+  "author": "齐健 from Peking, People's Republic of China",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "On 5 July 1950, the first Flying Pigeon bicycle was produced. It was the brainchild of a worker named Huo Baoji. He based his classic model on the 1932 English Raleigh Roadster."
+}

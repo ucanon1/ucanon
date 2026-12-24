@@ -1,0 +1,17 @@
+{
+  "id": "photo-mug",
+  "kind": "image",
+  "answer": "컵",
+  "category": "home",
+  "src": "./assets/photos/mug.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Mug_of_Tea.JPG",
+  "title": "File:Mug of Tea.JPG",
+  "author": "Factorylad",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "A mug of tea"
+}

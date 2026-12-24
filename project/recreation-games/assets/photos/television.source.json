@@ -1,0 +1,17 @@
+{
+  "id": "photo-television",
+  "kind": "image",
+  "answer": "텔레비전",
+  "category": "home",
+  "src": "./assets/photos/television.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Museum_f%C3%BCr_Kommunikation_-_Depot_Heusenstamm_-_Technik_12_-_Flickr_-_KlausNahr.jpg",
+  "title": "File:Museum für Kommunikation - Depot Heusenstamm - Technik 12 - Flickr - KlausNahr.jpg",
+  "author": "Klaus Nahr from Germany",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "description": "Fernseher"
+}

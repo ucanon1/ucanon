@@ -1,0 +1,17 @@
+{
+  "id": "photo-bus",
+  "kind": "image",
+  "answer": "버스",
+  "category": "vehicle",
+  "src": "./assets/photos/bus.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:LTZ1328-19-20241030-160332.jpg",
+  "title": "File:LTZ1328-19-20241030-160332.jpg",
+  "author": "SIA321",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Arriva London North New Routemaster (LTZ1328/LT328) on Route 19 to Finsbury Park at Battersea"
+}

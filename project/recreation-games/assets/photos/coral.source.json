@@ -1,0 +1,17 @@
+{
+  "id": "photo-coral",
+  "kind": "image",
+  "answer": "산호",
+  "category": "nature",
+  "src": "./assets/photos/coral.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Coral_Outcrop_Flynn_Reef.jpg",
+  "title": "File:Coral Outcrop Flynn Reef.jpg",
+  "author": "Toby Hudson",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "A variety of corals form an outcrop on Flynn Reef, part of the Great Barrier Reef near Cairns, Queensland, Australia."
+}

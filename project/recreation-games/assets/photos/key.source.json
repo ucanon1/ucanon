@@ -1,0 +1,17 @@
+{
+  "id": "photo-key",
+  "kind": "image",
+  "answer": "열쇠",
+  "category": "home",
+  "src": "./assets/photos/key.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Two_keys_and_key_ring_MET_208729.jpg",
+  "title": "File:Two keys and key ring MET 208729.jpg",
+  "author": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "probably Italian; Keys and key ring; Metalwork-Iron"
+}

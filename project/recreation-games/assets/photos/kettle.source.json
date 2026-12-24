@@ -1,0 +1,17 @@
+{
+  "id": "photo-kettle",
+  "kind": "image",
+  "answer": "주전자",
+  "category": "home",
+  "src": "./assets/photos/kettle.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Bernadotte_Wasserkessel.jpg",
+  "title": "File:Bernadotte Wasserkessel.jpg",
+  "author": "Holger Ellgaard",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "Rostfri vattenkittel för Modernum, 1954."
+}

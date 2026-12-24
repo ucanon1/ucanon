@@ -1,0 +1,17 @@
+{
+  "id": "photo-potato",
+  "kind": "image",
+  "answer": "감자",
+  "category": "food",
+  "src": "./assets/photos/potato.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Patates.jpg",
+  "title": "File:Patates.jpg",
+  "author": "Scott Bauer, USDA ARS",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "Different potato varieties. – The potato is the vegetable of choice in the United States. On average, Americans devour about 65 kg of them per year. New potato releases by ARS scientists give us even more choices of potatoes to eat."
+}

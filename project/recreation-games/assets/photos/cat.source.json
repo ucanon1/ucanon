@@ -1,0 +1,17 @@
+{
+  "id": "photo-cat",
+  "kind": "image",
+  "answer": "고양이",
+  "category": "animal",
+  "src": "./assets/photos/cat.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg",
+  "title": "File:Siam lilacpoint.jpg",
+  "author": "Karin Langner-Bahmann, upload von Martin Bahmann",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "8 month old Siamese cat, with lilac points, facing right"
+}

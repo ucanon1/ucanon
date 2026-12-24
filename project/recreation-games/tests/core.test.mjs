@@ -1,0 +1,78 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { initialState, makeTiles, revealOrder, pickItems, uniqueAnswers, award, undo, remainingSeconds, isOneWord, readState,itemsForMode,selectedItems } from '../js/core.js';
+import { imageItems, audioItems } from '../js/art.js';
+import {illustrationItems}from'../js/illustrations.js';
+import {photoItems}from'../js/photo-catalog.js';
+import{existsSync}from'node:fs';
+
+test('all supported piece counts cover the whole image without overlap', () => {
+  for(let n=5;n<=20;n++){
+    const tiles=makeTiles(n); assert.equal(tiles.length,n);
+    assert.ok(Math.abs(tiles.reduce((sum,t)=>sum+t.w*t.h,0)-1)<1e-10);
+    for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){
+      const a=tiles[i],b=tiles[j];
+      const w=Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x),h=Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y);
+      assert.ok(w<1e-10||h<1e-10,'tiles must not overlap');
+    }
+    const order=revealOrder(tiles);assert.equal(new Set(order).size,n);assert.ok(order.every(i=>i>=0&&i<n));
+  }
+  assert.throws(()=>makeTiles(4));assert.throws(()=>makeTiles(21));
+});
+test('built-in answers are single words and image pool supports ten unique objects',()=>{
+  assert.equal(imageItems.length,20);assert.equal(audioItems.length,99);
+  assert.ok([...imageItems,...audioItems].every(i=>isOneWord(i.answer)));
+  assert.equal(uniqueAnswers(imageItems).length,20);
+  for(let n=2;n<=10;n++)assert.equal(new Set(pickItems(imageItems,n,[]).picked.map(i=>i.answer)).size,n);
+  assert.equal(isOneWord('전기 주전자'),false);assert.equal(isOneWord('<script>'),false);assert.equal(isOneWord(''),false);
+});
+test('three independent libraries contain all local assets and unique one-word answers',()=>{
+ const all=[...illustrationItems,...photoItems,...audioItems];
+ for(const[mode,count]of[['sound',99],['overlap',100],['pieces',100]]){
+  const items=itemsForMode(all,mode);assert.equal(items.length,count);assert.equal(uniqueAnswers(items).length,count);
+  assert.ok(items.every(x=>isOneWord(x.answer)));for(const item of items)if(!item.src.startsWith('data:'))assert.ok(existsSync(new URL('../'+item.src,import.meta.url)),item.src);
+ }
+ assert.ok(audioItems.every(x=>!['가위','지퍼'].includes(x.answer)));
+ assert.ok(photoItems.every(x=>/\.(jpg|jpeg|png|webp)$/i.test(x.src)&&x.source&&x.author&&x.license));
+ const s=initialState();s.selection.sound=[audioItems[0].id];s.selection.overlap=[];
+ assert.deepEqual(selectedItems(s,all,'sound'),[audioItems[0]]);assert.equal(selectedItems(s,all,'overlap').length,0);assert.equal(selectedItems(s,all,'pieces').length,100);
+ s.selection.pieces=[photoItems[0].id];assert.equal(selectedItems(s,all,'pieces').length,1);assert.equal(selectedItems(s,all,'overlap').length,0);
+});
+test('five teams and older saved games are restored with independent selections',()=>{
+ const s=initialState();s.teams=Array.from({length:5},(_,id)=>({id,name:`${id+1}팀`,score:0}));delete s.selection;
+ const restored=readState(JSON.stringify(s));assert.equal(restored.teams.length,5);assert.deepEqual(restored.selection,{sound:null,overlap:null,pieces:null});
+ s.teams.push({id:5,name:'6팀',score:0});assert.equal(readState(JSON.stringify(s)),null);
+});
+test('deck avoids repeats and resets once insufficient objects remain',()=>{
+  const first=pickItems(imageItems,10,[]),second=pickItems(imageItems,10,first.used);
+  assert.equal(new Set([...first.picked,...second.picked].map(i=>i.id)).size,20);
+  assert.equal(pickItems(imageItems,10,second.used).picked.length,10);
+  assert.throws(()=>pickItems(imageItems,21,[]));
+});
+function questionState(){const s=initialState();s.question={id:'q1',revealed:true,points:10,awards:{},answers:[{id:'a',answer:'우산'},{id:'b',answer:'가위'}]};return s;}
+test('each answer awards exactly once and undo makes it available again',()=>{
+  const s=questionState();assert.equal(award(s,0,'a'),true);assert.equal(award(s,1,'a'),false);assert.equal(s.teams[0].score,10);
+  assert.equal(award(s,1,'b'),true);assert.equal(s.teams[1].score,10);
+  assert.equal(undo(s),true);assert.equal(s.teams[1].score,0);assert.equal(s.question.awards.b,undefined);
+  assert.equal(award(s,0,'b'),true);assert.equal(s.teams[0].score,20);
+});
+test('hidden answers, unknown answers and missing teams cannot receive awards',()=>{
+  const s=questionState();s.question.revealed=false;assert.equal(award(s,0,'a'),false);s.question.revealed=true;
+  assert.equal(award(s,0,'missing'),false);assert.equal(award(s,9,'a'),false);assert.equal(award(s,0,null,NaN),false);
+});
+test('manual adjustments and undo of previous rounds preserve current awards',()=>{
+  const s=questionState();award(s,0,'a');s.question={...s.question,id:'q2',awards:{a:1}};
+  assert.equal(undo(s),true);assert.equal(s.teams[0].score,0);assert.equal(s.question.awards.a,1);
+  award(s,1,null,-20);assert.equal(s.teams[1].score,-20);undo(s);assert.equal(s.teams[1].score,0);
+});
+test('wall-clock timer survives background tabs and never shows negative values',()=>{
+  assert.equal(remainingSeconds({remaining:60,endsAt:12000},10001),2);
+  assert.equal(remainingSeconds({remaining:60,endsAt:12000},14000),0);
+  assert.equal(remainingSeconds({remaining:23,endsAt:null},90000),23);
+});
+test('persisted state is validated instead of crashing on corrupt JSON',()=>{
+  const s=initialState();assert.deepEqual(readState(JSON.stringify(s)),s);
+  assert.equal(readState('bad'),null);assert.equal(readState(null),null);
+  s.teams=[];assert.equal(readState(JSON.stringify(s)),null);
+  const s2=initialState();s2.settings.pieces=100;assert.equal(readState(JSON.stringify(s2)),null);
+});

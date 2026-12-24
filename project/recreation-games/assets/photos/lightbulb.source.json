@@ -1,0 +1,17 @@
+{
+  "id": "photo-lightbulb",
+  "kind": "image",
+  "answer": "전구",
+  "category": "home",
+  "src": "./assets/photos/lightbulb.png",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Gluehlampe_01_KMJ.png",
+  "title": "File:Gluehlampe 01 KMJ.png",
+  "author": "KMJ, alpha masking by Edokter",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "Transparentised version of Image:Gluehlampe 01 KMJ.jpg"
+}

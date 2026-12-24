@@ -1,0 +1,17 @@
+{
+  "id": "photo-garlic",
+  "kind": "image",
+  "answer": "마늘",
+  "category": "food",
+  "src": "./assets/photos/garlic.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Garlic_bulbs_and_cloves.jpg",
+  "title": "File:Garlic bulbs and cloves.jpg",
+  "author": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Garlic bulbs and cloves"
+}

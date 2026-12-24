@@ -1,0 +1,17 @@
+{
+  "id": "photo-pinecone",
+  "kind": "image",
+  "answer": "솔방울",
+  "category": "nature",
+  "src": "./assets/photos/pinecone.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Pinus_coulteri_MHNT_Cone.jpg",
+  "title": "File:Pinus coulteri MHNT Cone.jpg",
+  "author": "Didier Descouens",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Cone of Coulter Pine"
+}

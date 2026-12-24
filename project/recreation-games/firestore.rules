@@ -1,0 +1,67 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function roomData(code) { return get(/databases/$(database)/documents/rooms/$(code)).data; }
+    function owner(code) { return signedIn() && roomData(code).ownerUid == request.auth.uid; }
+    function validName(name) { return name is string && name.size() >= 1 && name.size() <= 16 && !name.matches('.*[<>].*'); }
+    function validTeam(team, id) { return team.keys().hasOnly(['id','name','score']) && team.id == id && validName(team.name) && team.score is int && team.score >= -1000000 && team.score <= 1000000; }
+    function validTeams(data) {
+      return data.teams is list && data.teams.size() >= 2 && data.teams.size() <= 5
+        && data.teamIds is list && data.teamIds.size() == data.teams.size()
+        && validTeam(data.teams[0],0) && validTeam(data.teams[1],1)
+        && data.teamIds[0] == 0 && data.teamIds[1] == 1
+        && (data.teams.size() < 3 || (validTeam(data.teams[2],2) && data.teamIds[2] == 2))
+        && (data.teams.size() < 4 || (validTeam(data.teams[3],3) && data.teamIds[3] == 3))
+        && (data.teams.size() < 5 || (validTeam(data.teams[4],4) && data.teamIds[4] == 4));
+    }
+    function validRoom(data) {
+      return data.keys().hasOnly(['ownerUid','teams','teamIds','status','roundId','round','mode','accepting','createdAt','updatedAt'])
+        && validTeams(data) && data.status in ['open','closed']
+        && data.roundId is string && data.roundId.size() >= 1 && data.roundId.size() <= 80
+        && data.round is int && data.round >= 0 && data.mode in ['sound','overlap','pieces']
+        && data.accepting is bool && (!data.accepting || (data.status == 'open' && data.roundId != 'waiting'))
+        && data.updatedAt == request.time;
+    }
+    match /rooms/{code} {
+      allow get: if signedIn();
+      allow list: if false;
+      allow create: if signedIn() && code.matches('^[A-Z2-9]{6}$')
+        && request.resource.data.ownerUid == request.auth.uid
+        && request.resource.data.createdAt == request.time && validRoom(request.resource.data);
+      allow update: if signedIn() && resource.data.ownerUid == request.auth.uid
+        && request.resource.data.ownerUid == resource.data.ownerUid
+        && request.resource.data.createdAt == resource.data.createdAt && validRoom(request.resource.data);
+      allow delete: if signedIn() && resource.data.ownerUid == request.auth.uid;
+      match /members/{uid} {
+        function validMember() {
+          let data=request.resource.data;
+          let room=roomData(code);
+          return data.keys().hasOnly(['uid','name','teamId','createdAt','lastSeenAt'])
+            && data.uid == uid && validName(data.name) && data.teamId is int
+            && data.teamId in room.teamIds && room.status == 'open' && data.lastSeenAt == request.time;
+        }
+        allow get: if signedIn() && (request.auth.uid == uid || owner(code));
+        allow list: if owner(code);
+        allow create: if signedIn() && request.auth.uid == uid && validMember() && request.resource.data.createdAt == request.time;
+        allow update: if signedIn() && request.auth.uid == uid && validMember() && request.resource.data.createdAt == resource.data.createdAt;
+        allow delete: if signedIn() && (request.auth.uid == uid || owner(code));
+      }
+      match /rounds/{roundId}/buzzes/{uid} {
+        function validBuzz() {
+          let room=roomData(code);
+          let participant=get(/databases/$(database)/documents/rooms/$(code)/members/$(uid)).data;
+          let data=request.resource.data;
+          return room.status == 'open' && room.accepting == true && room.roundId == roundId
+            && data.keys().hasOnly(['uid','name','teamId','createdAt'])
+            && data.uid == uid && data.name == participant.name && data.teamId == participant.teamId
+            && data.teamId in room.teamIds && data.createdAt == request.time;
+        }
+        allow get: if signedIn() && (request.auth.uid == uid || owner(code));
+        allow list: if owner(code);
+        allow create: if signedIn() && request.auth.uid == uid && validBuzz();
+        allow update, delete: if false;
+      }
+    }
+  }
+}

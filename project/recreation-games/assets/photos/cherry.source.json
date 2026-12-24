@@ -1,0 +1,17 @@
+{
+  "id": "photo-cherry",
+  "kind": "image",
+  "answer": "체리",
+  "category": "food",
+  "src": "./assets/photos/cherry.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Cherry_season_(48216568227).jpg",
+  "title": "File:Cherry season (48216568227).jpg",
+  "author": "spurekar",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "Cherries"
+}

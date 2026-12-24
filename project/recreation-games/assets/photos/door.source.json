@@ -1,0 +1,17 @@
+{
+  "id": "photo-door",
+  "kind": "image",
+  "answer": "문",
+  "category": "home",
+  "src": "./assets/photos/door.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Old_wooden_door%E2%80%93IMG_7216_01.jpg",
+  "title": "File:Old wooden door–IMG 7216 01.jpg",
+  "author": "Kızıl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "An old wooden door, Turkey."
+}

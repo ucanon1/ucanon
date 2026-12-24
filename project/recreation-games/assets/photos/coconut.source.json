@@ -1,0 +1,17 @@
+{
+  "id": "photo-coconut",
+  "kind": "image",
+  "answer": "코코넛",
+  "category": "food",
+  "src": "./assets/photos/coconut.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Coconuts_-_single_and_cracked_open.jpg",
+  "title": "File:Coconuts - single and cracked open.jpg",
+  "author": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Coconuts – single and cracked open. Grown in Dominican Republic"
+}

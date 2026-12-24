@@ -1,0 +1,17 @@
+{
+  "id": "photo-vacuum",
+  "kind": "image",
+  "answer": "청소기",
+  "category": "home",
+  "src": "./assets/photos/vacuum.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Numatic_Henry_vacuum_cleaner_(3308986870)_(cropped).jpg",
+  "title": "File:Numatic Henry vacuum cleaner (3308986870) (cropped).jpg",
+  "author": "Tnarik Innael from London",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "description": "A Numatic Henry vacuum cleaner giving a cheeky smile."
+}

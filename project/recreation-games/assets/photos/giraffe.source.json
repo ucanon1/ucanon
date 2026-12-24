@@ -1,0 +1,17 @@
+{
+  "id": "photo-giraffe",
+  "kind": "image",
+  "answer": "기린",
+  "category": "animal",
+  "src": "./assets/photos/giraffe.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Giraffe_Ithala_KZN_South_Africa_Luca_Galuzzi_2004.JPG",
+  "title": "File:Giraffe Ithala KZN South Africa Luca Galuzzi 2004.JPG",
+  "author": "Luca Galuzzi (Lucag)",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "description": "Fighting giraffes in Ithala Game Reserve, northern KwaZulu-Natal, South Africa"
+}

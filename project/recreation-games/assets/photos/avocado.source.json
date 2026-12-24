@@ -1,0 +1,17 @@
+{
+  "id": "photo-avocado",
+  "kind": "image",
+  "answer": "아보카도",
+  "category": "food",
+  "src": "./assets/photos/avocado.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG",
+  "title": "File:Persea americana fruit 2.JPG",
+  "author": "B.navez",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Avocados (Persea americana)"
+}

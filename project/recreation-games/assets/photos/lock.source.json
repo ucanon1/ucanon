@@ -1,0 +1,17 @@
+{
+  "id": "photo-lock",
+  "kind": "image",
+  "answer": "자물쇠",
+  "category": "home",
+  "src": "./assets/photos/lock.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Padlock_kl%C3%B3dka_ubt.JPG",
+  "title": "File:Padlock klódka ubt.JPG",
+  "author": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "padlock"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-camera",
+  "kind": "image",
+  "answer": "카메라",
+  "category": "home",
+  "src": "./assets/photos/camera.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:LEI0440_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_Blitzsynchron_front_view-6531_hf-.jpg",
+  "title": "File:LEI0440 Leica IIIf chrom - Sn. 580566 1951-52-M39 Blitzsynchron front view-6531 hf-.jpg",
+  "author": "Kameraprojekt Graz 2015",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Leica IIIf with flash synchronisation - Sn. 580566 - M39, 1951-52 - Mount: M39"
+}

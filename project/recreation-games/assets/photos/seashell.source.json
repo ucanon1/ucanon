@@ -1,0 +1,17 @@
+{
+  "id": "photo-seashell",
+  "kind": "image",
+  "answer": "조개",
+  "category": "nature",
+  "src": "./assets/photos/seashell.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Conchiglie_Seashells_01.jpg",
+  "title": "File:Conchiglie Seashells 01.jpg",
+  "author": "Alessio Sbarbaro User_talk:Yoggysot",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "description": "Seashells in Valencia beach (Spain)"
+}

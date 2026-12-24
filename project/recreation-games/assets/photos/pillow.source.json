@@ -1,0 +1,17 @@
+{
+  "id": "photo-pillow",
+  "kind": "image",
+  "answer": "베개",
+  "category": "home",
+  "src": "./assets/photos/pillow.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Pillows_on_a_hotel_bed.jpg",
+  "title": "File:Pillows on a hotel bed.jpg",
+  "author": "Amin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Pillows on a hotel bed"
+}

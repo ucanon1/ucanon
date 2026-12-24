@@ -1,0 +1,508 @@
+{
+  "generator": "imagegen",
+  "conversion": "PNG to WebP quality 88, original alpha retained",
+  "images": [
+    {
+      "key": "camera",
+      "prompt": "Premium 3D camera illustration, matte teal body, ivory trim, coral shutter button, crisp silhouette, centered full subject, soft studio highlights, generous transparent padding, genuinely transparent alpha background, no scenery, text or watermark.",
+      "file": "camera.webp"
+    },
+    {
+      "key": "umbrella",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: an open coral-red umbrella with curved handle. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "umbrella.webp"
+    },
+    {
+      "key": "scissors",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: a pair of slightly open scissors with coral finger loops. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "scissors.webp"
+    },
+    {
+      "key": "glasses",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: a pair of clear-lens eyeglasses. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "glasses.webp"
+    },
+    {
+      "key": "mug",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: a ceramic coffee mug with one handle, empty with no steam. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "mug.webp"
+    },
+    {
+      "key": "kettle",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: a rounded yellow stovetop kettle with a handle and spout. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "kettle.webp"
+    },
+    {
+      "key": "clock",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: a classic round twin-bell alarm clock. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "clock.webp"
+    },
+    {
+      "key": "bicycle",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: a complete teal bicycle with two wheels and pedals. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "bicycle.webp"
+    },
+    {
+      "key": "hammer",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: a claw hammer with a wooden handle. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "hammer.webp"
+    },
+    {
+      "key": "key",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one recognizable brass door key. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "key.webp"
+    },
+    {
+      "key": "pencil",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one sharpened wooden yellow pencil. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "pencil.webp"
+    },
+    {
+      "key": "chair",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one modern wooden chair. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "chair.webp"
+    },
+    {
+      "key": "fan",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: a classic electric table fan with round guard and blades. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "fan.webp"
+    },
+    {
+      "key": "phone",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: a classic landline telephone with receiver on its base. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "phone.webp"
+    },
+    {
+      "key": "shoe",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one colorful casual sneaker. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "shoe.webp"
+    },
+    {
+      "key": "bag",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: a teal school backpack. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "bag.webp"
+    },
+    {
+      "key": "toothbrush",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one toothbrush. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "toothbrush.webp"
+    },
+    {
+      "key": "spoon",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one stainless steel spoon. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "spoon.webp"
+    },
+    {
+      "key": "lock",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: a brass padlock. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "lock.webp"
+    },
+    {
+      "key": "banana",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one banana (바나나). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "banana.webp"
+    },
+    {
+      "key": "keyboard",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: a modern computer keyboard without readable letters. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "keyboard.webp"
+    },
+    {
+      "key": "orange",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one orange (오렌지). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "orange.webp"
+    },
+    {
+      "key": "apple",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one apple (사과). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "apple.webp"
+    },
+    {
+      "key": "lemon",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one lemon (레몬). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "lemon.webp"
+    },
+    {
+      "key": "strawberry",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one strawberry (딸기). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "strawberry.webp"
+    },
+    {
+      "key": "watermelon",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one triangular watermelon slice showing red flesh and black seeds. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "watermelon.webp"
+    },
+    {
+      "key": "pineapple",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one pineapple (파인애플). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "pineapple.webp"
+    },
+    {
+      "key": "grape",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: a single small bunch of purple grapes with one leaf. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "grape.webp"
+    },
+    {
+      "key": "cherry",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one cherry (체리). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "cherry.webp"
+    },
+    {
+      "key": "peach",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one peach (복숭아). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "peach.webp"
+    },
+    {
+      "key": "pear",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one pear (배). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "pear.webp"
+    },
+    {
+      "key": "mango",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one mango (망고). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "mango.webp"
+    },
+    {
+      "key": "kiwi",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one kiwi (키위). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "kiwi.webp"
+    },
+    {
+      "key": "tomato",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one tomato (토마토). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "tomato.webp"
+    },
+    {
+      "key": "carrot",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one carrot (당근). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "carrot.webp"
+    },
+    {
+      "key": "coconut",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one half of a brown coconut with white flesh. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "coconut.webp"
+    },
+    {
+      "key": "pepper",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one red chili pepper. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "pepper.webp"
+    },
+    {
+      "key": "avocado",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one half of an avocado with its large pit. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "avocado.webp"
+    },
+    {
+      "key": "potato",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one potato (감자). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "potato.webp"
+    },
+    {
+      "key": "cucumber",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one cucumber (오이). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "cucumber.webp"
+    },
+    {
+      "key": "onion",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one onion (양파). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "onion.webp"
+    },
+    {
+      "key": "corn",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one corn cob with green husks peeled back. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "corn.webp"
+    },
+    {
+      "key": "eggplant",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one eggplant (가지). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "eggplant.webp"
+    },
+    {
+      "key": "garlic",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one garlic (마늘). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "garlic.webp"
+    },
+    {
+      "key": "mushroom",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one mushroom (버섯). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "mushroom.webp"
+    },
+    {
+      "key": "broccoli",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one broccoli (브로콜리). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "broccoli.webp"
+    },
+    {
+      "key": "bread",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: a small loaf of bread. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "bread.webp"
+    },
+    {
+      "key": "dog",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one full-body friendly puppy sitting. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "dog.webp"
+    },
+    {
+      "key": "egg",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one egg (달걀). Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "egg.webp"
+    },
+    {
+      "key": "cookie",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one chocolate chip cookie. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "cookie.webp"
+    },
+    {
+      "key": "cat",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one full-body domestic cat sitting. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "cat.webp"
+    },
+    {
+      "key": "cheese",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one wedge of yellow cheese with holes. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "cheese.webp"
+    },
+    {
+      "key": "elephant",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one full-body elephant with trunk and large ears. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "elephant.webp"
+    },
+    {
+      "key": "tiger",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one full-body tiger with distinct stripes. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "tiger.webp"
+    },
+    {
+      "key": "lion",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one full-body lion with mane. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "lion.webp"
+    },
+    {
+      "key": "penguin",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one full-body penguin. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "penguin.webp"
+    },
+    {
+      "key": "giraffe",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one full-body giraffe with a long neck. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "giraffe.webp"
+    },
+    {
+      "key": "turtle",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one full-body turtle with clearly visible shell and four feet. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "turtle.webp"
+    },
+    {
+      "key": "rabbit",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one full-body rabbit with long ears. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "rabbit.webp"
+    },
+    {
+      "key": "zebra",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one full-body zebra with black-and-white stripes. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "zebra.webp"
+    },
+    {
+      "key": "frog",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one full-body green frog. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "frog.webp"
+    },
+    {
+      "key": "octopus",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one octopus with eight recognizable arms. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "octopus.webp",
+      "revisionPrompt": "Edit this existing 3D object illustration. Keep the same recognizable subject, colors, and high quality materials. Remove ALL white/gray haze, cloudy halo, leftover floor and shadows outside the subject. Make every pixel of the surrounding background truly transparent (alpha zero), including gaps between limbs/fins. Preserve natural translucent fins only within their silhouette. Fit the COMPLETE subject centered within a square canvas with at least 10% clear transparent padding on every side, no clipping. Clean crisp cutout edges. No background, floor, text or watermark."
+    },
+    {
+      "key": "butterfly",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one butterfly with spread colorful wings. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "butterfly.webp"
+    },
+    {
+      "key": "snail",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one snail with a spiral shell. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "snail.webp"
+    },
+    {
+      "key": "bee",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one bee with black-and-yellow striped body and translucent wings. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "bee.webp"
+    },
+    {
+      "key": "dolphin",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one full-body dolphin. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "dolphin.webp"
+    },
+    {
+      "key": "crab",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one orange crab with two claws. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "crab.webp"
+    },
+    {
+      "key": "fish",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one goldfish. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "fish.webp",
+      "revisionPrompt": "Edit this existing 3D object illustration. Keep the same recognizable subject, colors, and high quality materials. Remove ALL white/gray haze, cloudy halo, leftover floor and shadows outside the subject. Make every pixel of the surrounding background truly transparent (alpha zero), including gaps between limbs/fins. Preserve natural translucent fins only within their silhouette. Fit the COMPLETE subject centered within a square canvas with at least 10% clear transparent padding on every side, no clipping. Clean crisp cutout edges. No background, floor, text or watermark."
+    },
+    {
+      "key": "bus",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one yellow bus. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "bus.webp"
+    },
+    {
+      "key": "horse",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one full-body horse. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "horse.webp"
+    },
+    {
+      "key": "duck",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one full-body mallard duck. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "duck.webp"
+    },
+    {
+      "key": "truck",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one cargo truck. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "truck.webp"
+    },
+    {
+      "key": "car",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one compact small car. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "car.webp"
+    },
+    {
+      "key": "helicopter",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one helicopter with rotor and landing skids. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "helicopter.webp"
+    },
+    {
+      "key": "train",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one recognizable train locomotive. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "train.webp"
+    },
+    {
+      "key": "ship",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one ship with hull and deck. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "ship.webp"
+    },
+    {
+      "key": "airplane",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one complete passenger airplane. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "airplane.webp"
+    },
+    {
+      "key": "motorcycle",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one motorcycle. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "motorcycle.webp"
+    },
+    {
+      "key": "tractor",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one farm tractor. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "tractor.webp"
+    },
+    {
+      "key": "laptop",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one open laptop with blank screen. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "laptop.webp"
+    },
+    {
+      "key": "television",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one flat-screen television on a short stand, blank screen. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "television.webp"
+    },
+    {
+      "key": "rocket",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one space rocket without smoke or flames. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "rocket.webp"
+    },
+    {
+      "key": "comb",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one hair comb. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "comb.webp"
+    },
+    {
+      "key": "ladder",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one A-frame stepladder. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "ladder.webp"
+    },
+    {
+      "key": "book",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one slightly open hardback book with blank pages. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "book.webp"
+    },
+    {
+      "key": "bed",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one bed with pillows and teal duvet. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "bed.webp"
+    },
+    {
+      "key": "door",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one slightly open standalone wooden door with its frame. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "door.webp"
+    },
+    {
+      "key": "candle",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one candle with a small flame. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "candle.webp"
+    },
+    {
+      "key": "window",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one standalone window with frame and clear glass panes. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "window.webp"
+    },
+    {
+      "key": "balloon",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one coral balloon with a short tied string. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "balloon.webp"
+    },
+    {
+      "key": "lightbulb",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one classic light bulb with screw base. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "lightbulb.webp"
+    },
+    {
+      "key": "ball",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one traditional black-and-white soccer ball. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "ball.webp"
+    },
+    {
+      "key": "bell",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one golden hand bell. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "bell.webp"
+    },
+    {
+      "key": "watch",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one wristwatch with clearly visible strap and round dial. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "watch.webp"
+    },
+    {
+      "key": "socks",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one neatly arranged pair of socks. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "socks.webp"
+    },
+    {
+      "key": "hat",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one baseball cap without logos. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "hat.webp"
+    },
+    {
+      "key": "toilet",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one recognizable white porcelain toilet with tank and bowl. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "toilet.webp"
+    },
+    {
+      "key": "gloves",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one neatly arranged pair of gloves. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "gloves.webp"
+    },
+    {
+      "key": "bucket",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one teal bucket with handle. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "bucket.webp"
+    },
+    {
+      "key": "soap",
+      "prompt": "Premium 3D product illustration for a children's object-identification game. One subject only: one bar of pale coral soap. Instantly recognizable, accurate defining features, friendly softly rounded forms with believable materials, crisp silhouette, subtle tactile detail, beautiful soft studio highlights and controlled natural shading. Tasteful warm color accents, match a polished editorial 3D cutout collection. Full subject completely inside a square canvas with generous 10 percent transparent padding on all sides, centered, three-quarter view unless front view is clearer. Genuinely transparent alpha background, no floor or external shadow, no scenery, no people, no face added to objects, no words, no readable branding, no label, no border, no watermark, no other object. This cutout will overlap other cutouts in a quiz; preserve clear silhouette and transparent surrounding pixels. High resolution.",
+      "file": "soap.webp"
+    }
+  ]
+}

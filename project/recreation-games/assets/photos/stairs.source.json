@@ -1,0 +1,17 @@
+{
+  "id": "photo-stairs",
+  "kind": "image",
+  "answer": "계단",
+  "category": "home",
+  "src": "./assets/photos/stairs.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:At_Victoria_and_Albert_Museum_2025_018.jpg",
+  "title": "File:At Victoria and Albert Museum 2025 018.jpg",
+  "author": "Photograph by Mike Peel (www.mikepeel.net).",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Staircase. Probably 1522-30. From a town house in Morlaix (Brittany), France. Daylit Gallery, Victoria and Albert Museum, A.8-1909."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-mango",
+  "kind": "image",
+  "answer": "망고",
+  "category": "food",
+  "src": "./assets/photos/mango.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg",
+  "title": "File:Mangos - single and halved.jpg",
+  "author": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Mango fruits – single and halved. Grown in Brazil"
+}

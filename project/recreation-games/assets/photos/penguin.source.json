@@ -1,0 +1,17 @@
+{
+  "id": "photo-penguin",
+  "kind": "image",
+  "answer": "펭귄",
+  "category": "animal",
+  "src": "./assets/photos/penguin.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:South_Shetland-2016-Deception_Island%E2%80%93Chinstrap_penguin_(Pygoscelis_antarctica)_04.jpg",
+  "title": "File:South Shetland-2016-Deception Island–Chinstrap penguin (Pygoscelis antarctica) 04.jpg",
+  "author": "Godot13",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Chinstrap penguin (Pygoscelis antarctica), Deception Island, South Shetland Islands"
+}

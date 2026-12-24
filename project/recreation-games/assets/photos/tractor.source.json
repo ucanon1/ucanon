@@ -1,0 +1,17 @@
+{
+  "id": "photo-tractor",
+  "kind": "image",
+  "answer": "트랙터",
+  "category": "vehicle",
+  "src": "./assets/photos/tractor.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Ford_8N.jpg",
+  "title": "File:Ford 8N.jpg",
+  "author": "Mulad",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "Ford 8N tractor of 1948"
+}

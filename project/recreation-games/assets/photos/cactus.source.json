@@ -1,0 +1,17 @@
+{
+  "id": "photo-cactus",
+  "kind": "image",
+  "answer": "선인장",
+  "category": "nature",
+  "src": "./assets/photos/cactus.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:A_Cactus_plant.jpg",
+  "title": "File:A Cactus plant.jpg",
+  "author": "Goodymeraj",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "cacti can be used as food and water sources in desert habitats. Cactus fruits are often eaten fresh, and the flesh of the cactus can be used to make drinks such as juice and wine. The pads of the cactus can also be cooked and eaten, and are a good source of vitamins and minerals."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-pepper",
+  "kind": "image",
+  "answer": "고추",
+  "category": "food",
+  "src": "./assets/photos/pepper.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Madame_Jeanette_and_other_chillies.jpg",
+  "title": "File:Madame Jeanette and other chillies.jpg",
+  "author": "Takeaway",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Image showing relative sizes of chillies: green bird's eye, yellow Madame Jeanette, red cayenne. All three chillies were bought at a regular supermarket in the Netherlands."
+}

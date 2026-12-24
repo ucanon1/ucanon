@@ -1,0 +1,86 @@
+[
+  {
+    "key": "apple",
+    "file": "Pink_lady_and_cross_section.jpg",
+    "license": "GFDL 1.2"
+  },
+  {
+    "key": "peach",
+    "file": "Illustration_Prunus_persica_clean_no_descr.jpg",
+    "license": "Public domain"
+  },
+  {
+    "key": "coconut",
+    "file": "Cocos_nucifera_-_Köhler–s_Medizinal-Pflanzen-187.jpg",
+    "license": "Public domain"
+  },
+  {
+    "key": "garlic",
+    "file": "Allium_sativum_Woodwill_1793.jpg",
+    "license": "Public domain"
+  },
+  {
+    "key": "corn",
+    "file": "Zea_mays_-_Köhler–s_Medizinal-Pflanzen-283.jpg",
+    "license": "Public domain"
+  },
+  {
+    "key": "broccoli",
+    "file": "Broccoli_and_cross_section_edit.jpg",
+    "license": "GFDL 1.2"
+  },
+  {
+    "key": "cabbage",
+    "file": "Cabbage_and_cross_section_on_white.jpg",
+    "license": "GFDL 1.2"
+  },
+  {
+    "key": "keyboard",
+    "file": "Typing_example.ogv",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "key": "laptop",
+    "file": "Laptop_collage.jpg",
+    "license": "CC BY 2.0"
+  },
+  {
+    "key": "ladder",
+    "reason": "format"
+  },
+  {
+    "key": "airplane",
+    "file": "United_Airlines_Boeing_777-200_Meulemans.jpg",
+    "license": "GFDL"
+  },
+  {
+    "key": "elephant",
+    "file": "African_Bush_Elephant.jpg",
+    "license": "GFDL 1.2"
+  },
+  {
+    "key": "giraffe",
+    "file": "Giraffe_Mikumi_National_Park.jpg",
+    "license": "GFDL 1.2"
+  },
+  {
+    "key": "zebra",
+    "file": "Plains_Zebra_Equus_quagga_cropped.jpg",
+    "license": "GFDL 1.2"
+  },
+  {
+    "key": "sunflower",
+    "file": "Sunflower_sky_backdrop.jpg",
+    "license": "GFDL 1.2"
+  },
+  {
+    "key": "cactus",
+    "file": "Various_Cactaceae.jpg",
+    "license": "Public domain"
+  },
+  {
+    "key": "starfish",
+    "file": "Starfish_montage.png",
+    "license": "CC BY-SA 4.0"
+  }
+]

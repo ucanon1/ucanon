@@ -1,0 +1,17 @@
+{
+  "id": "photo-umbrella",
+  "kind": "image",
+  "answer": "우산",
+  "category": "home",
+  "src": "./assets/photos/umbrella.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:M0354_000727-005_1.jpg",
+  "title": "File:M0354 000727-005 1.jpg",
+  "author": "MONNIN Jacques",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": ""
+}

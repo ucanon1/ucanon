@@ -1,0 +1,17 @@
+{
+  "id": "photo-ship",
+  "kind": "image",
+  "answer": "선박",
+  "category": "vehicle",
+  "src": "./assets/photos/ship.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Containerterminal_Altenwerder_(Hamburg-Altenwerder).Iris_Bolten.4.phb.ajb.jpg",
+  "title": "File:Containerterminal Altenwerder (Hamburg-Altenwerder).Iris Bolten.4.phb.ajb.jpg",
+  "author": "Ajepbah",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "description": "Feeder ship Iris Bolten at Container Terminal Altenwerder, port of Hamburg, Germany."
+}

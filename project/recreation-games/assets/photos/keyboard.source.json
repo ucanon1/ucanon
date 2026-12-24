@@ -1,0 +1,17 @@
+{
+  "id": "photo-keyboard",
+  "kind": "image",
+  "answer": "키보드",
+  "category": "home",
+  "src": "./assets/photos/keyboard.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Turkish_Q_computer_keyboard.jpg",
+  "title": "File:Turkish Q computer keyboard.jpg",
+  "author": "Răzvan Sandu",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "A Turkish computer keyboard with Q (QWERTY) layout (part of the Lenovo M720q desktop computer as sold in Turkey)"
+}

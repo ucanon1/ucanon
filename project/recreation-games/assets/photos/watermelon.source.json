@@ -1,0 +1,17 @@
+{
+  "id": "photo-watermelon",
+  "kind": "image",
+  "answer": "수박",
+  "category": "food",
+  "src": "./assets/photos/watermelon.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg",
+  "title": "File:Taiwan 2009 Tainan City Organic Farm Watermelon FRD 7962.jpg",
+  "author": "Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Watermelon in a small-scale organic farm in Tainan City, Taiwan"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-calculator",
+  "kind": "image",
+  "answer": "계산기",
+  "category": "home",
+  "src": "./assets/photos/calculator.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Casio_calculator_JS-20WK_in_201901_002.jpg",
+  "title": "File:Casio calculator JS-20WK in 201901 002.jpg",
+  "author": "Mc681",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Casio calculator JS-20WK"
+}

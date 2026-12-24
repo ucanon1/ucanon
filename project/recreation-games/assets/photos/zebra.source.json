@@ -1,0 +1,17 @@
+{
+  "id": "photo-zebra",
+  "kind": "image",
+  "answer": "얼룩말",
+  "category": "animal",
+  "src": "./assets/photos/zebra.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Zebra_2013_10_06_1274.jpg",
+  "title": "File:Zebra 2013 10 06 1274.jpg",
+  "author": "Alandmanson",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Plains zebra (Equus quagga burchellii, formerly Equus burchellii) drinking at a waterhole; KwaZulu-Natal, South Africa."
+}

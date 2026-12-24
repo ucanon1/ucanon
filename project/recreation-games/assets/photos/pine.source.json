@@ -1,0 +1,17 @@
+{
+  "id": "photo-pine",
+  "kind": "image",
+  "answer": "소나무",
+  "category": "nature",
+  "src": "./assets/photos/pine.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Pinus_jeffreyi_at_Lassen_Volcanic_National_Park.jpg",
+  "title": "File:Pinus jeffreyi at Lassen Volcanic National Park.jpg",
+  "author": "Vlad & Marina Butsky on Flickr",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "Pinus jeffreyi, Butte Lake, Lassen Volcanic National Park, California. 1,850 metres (6,070 ft) elevation."
+}

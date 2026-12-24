@@ -1,0 +1,17 @@
+{
+  "id": "photo-mushroom",
+  "kind": "image",
+  "answer": "버섯",
+  "category": "food",
+  "src": "./assets/photos/mushroom.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Sparrige_Sch%C3%BCppling_(Pholiota_squarrosa).jpg",
+  "title": "File:Sparrige Schüppling (Pholiota squarrosa).jpg",
+  "author": "Holger Krisp",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "description": "Shaggy Scalycap, Shaggy Pholiota or Scaly Pholiota, Pholiota squarrosa, Family: Strophariaceae, Location: Germany, Erbach, Ringingen"
+}

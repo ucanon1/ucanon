@@ -1,0 +1,17 @@
+{
+  "id": "photo-helicopter",
+  "kind": "image",
+  "answer": "헬리콥터",
+  "category": "vehicle",
+  "src": "./assets/photos/helicopter.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:VH-SUF_Taking_Off.jpg",
+  "title": "File:VH-SUF Taking Off.jpg",
+  "author": "Fly45yt",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "description": "VH-SUF taking off after refuelling."
+}

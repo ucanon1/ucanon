@@ -1,0 +1,17 @@
+{
+  "id": "photo-book",
+  "kind": "image",
+  "answer": "책",
+  "category": "home",
+  "src": "./assets/photos/book.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_Lenox_Copy,_New_York_Public_Library,_2009._Pic_01.jpg",
+  "title": "File:Gutenberg Bible, Lenox Copy, New York Public Library, 2009. Pic 01.jpg",
+  "author": "NYC Wanderer (Kevin Eng)",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "description": "The Gutenberg Bible [Bible, Latin Vulgate. Ca. 1455]. Biblia Latina. [Mainz: Johann Gutenberg, ca. 1455]. Rare Books Division. From the Lenox Library The first substantial printed book is this royal-folio two-volume Bible, comprising nearly 1,300 pages, printed in Mainz on the central Rhine by Johann Gutenberg (ca. 1390s-1468) in the 1450s. It was probably completed between March 1455 and November of that year, when Gutenberg's bankruptcy deprived him of his printing establishment and the fruits of his achievements. The Bible epitomizes Gutenberg's triumph, arguably the greatest achievement of the second millennium. Forty-eight integral copies survive, including eleven on vellum. Perhaps som"
+}

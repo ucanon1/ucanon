@@ -1,0 +1,17 @@
+{
+  "id": "photo-pencil",
+  "kind": "image",
+  "answer": "연필",
+  "category": "home",
+  "src": "./assets/photos/pencil.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Pencils_hb.jpg",
+  "title": "File:Pencils hb.jpg",
+  "author": "Original uploader was Dmgerman at en.wikipedia",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "description": "HB graphite pencils"
+}

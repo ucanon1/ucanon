@@ -1,0 +1,17 @@
+{
+  "id": "photo-turtle",
+  "kind": "image",
+  "answer": "거북이",
+  "category": "animal",
+  "src": "./assets/photos/turtle.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Balkan_pond_turtle_(Mauremys_rivulata)_Butrint.jpg",
+  "title": "File:Balkan pond turtle (Mauremys rivulata) Butrint.jpg",
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Balkan pond turtle (Mauremys rivulata), Butrint Archaeological Park, Albania"
+}

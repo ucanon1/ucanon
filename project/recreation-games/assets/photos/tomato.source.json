@@ -1,0 +1,17 @@
+{
+  "id": "photo-tomato",
+  "kind": "image",
+  "answer": "토마토",
+  "category": "food",
+  "src": "./assets/photos/tomato.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
+  "title": "File:Tomato je.jpg",
+  "author": "Softeis",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "Best Of Cheese Foods! Tomato Burger Tomato Pizza Tomato Lasagna"
+}

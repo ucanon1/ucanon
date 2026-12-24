@@ -1,0 +1,17 @@
+{
+  "id": "photo-tulip",
+  "kind": "image",
+  "answer": "튤립",
+  "category": "nature",
+  "src": "./assets/photos/tulip.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG",
+  "title": "File:צבעונים.JPG",
+  "author": "Dina L",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "חלקת צבעוני רחב עלים (Tulipa gesneriana) בפריחה בגן הבוטני בירושלים. צבעוני רחב עלים הוא צמח נוי תרבותי ממשפחת השושניים. זהו גאופיט בעל בצל שמקורו באסיה. בזכות צבעיהם היפים טופחו זנים רבים של צבעוני, והם נפוצים ברחבי העולם הן בגינון והן למטרות קטיף. במיוחד מפורסמים שדות הצבעונים רחבי הידיים בהולנד. בישראל שותלים את הצבעוני בחורף, הוא גדל לגובה כ-50 ס\"מ ופורח באביב במגוון צבעים."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-window",
+  "kind": "image",
+  "answer": "창문",
+  "category": "home",
+  "src": "./assets/photos/window.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Atua_Kosua_shrine4.jpg",
+  "title": "File:Atua Kosua shrine4.jpg",
+  "author": "Shahadusadik",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Atua Kosua shrine is located in the Ashanti region of Ghana, the Fetish priest died long ago."
+}

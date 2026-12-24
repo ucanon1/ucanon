@@ -1,0 +1,17 @@
+{
+  "id": "photo-cabbage",
+  "kind": "image",
+  "answer": "양배추",
+  "category": "food",
+  "src": "./assets/photos/cabbage.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Fresh_Cabbage_in_Basin.jpg",
+  "title": "File:Fresh Cabbage in Basin.jpg",
+  "author": "Uthman salma",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "Fresh cabbage for sale at Tamale market"
+}

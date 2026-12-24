@@ -1,0 +1,17 @@
+{
+  "id": "photo-truck",
+  "kind": "image",
+  "answer": "트럭",
+  "category": "vehicle",
+  "src": "./assets/photos/truck.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:2001_Ford_F-250_Super_Duty_XL_regular_cab_flatbed,_front_left,_05-17-2025.jpg",
+  "title": "File:2001 Ford F-250 Super Duty XL regular cab flatbed, front left, 05-17-2025.jpg",
+  "author": "MercurySable99",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "2001 Ford F-250 Super Duty XL regular cab flatbed photographed in Portersville, Pennsylvania. Finished in Toreador Red Clearcoat Metallic."
+}

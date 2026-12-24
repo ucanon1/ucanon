@@ -1,0 +1,17 @@
+{
+  "id": "photo-cucumber",
+  "kind": "image",
+  "answer": "오이",
+  "category": "food",
+  "src": "./assets/photos/cucumber.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg",
+  "title": "File:ARS cucumber.jpg",
+  "author": "Stephen Ausmus, USDA ARS",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "Cucumber fruit developing on plants possessing multiple lateral branching, which is atypical of commercial cucumbers. This type of branching is important because increasing branch number increases yield potential."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-glasses",
+  "kind": "image",
+  "answer": "안경",
+  "category": "home",
+  "src": "./assets/photos/glasses.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:2023_Okulary_korekcyjne.jpg",
+  "title": "File:2023 Okulary korekcyjne.jpg",
+  "author": "Jacek Halicki",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Glasses"
+}

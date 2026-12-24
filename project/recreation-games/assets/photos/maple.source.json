@@ -1,0 +1,17 @@
+{
+  "id": "photo-maple",
+  "kind": "image",
+  "answer": "단풍",
+  "category": "nature",
+  "src": "./assets/photos/maple.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Acer_pseudoplatanus_002.jpg",
+  "title": "File:Acer pseudoplatanus 002.jpg",
+  "author": "Willow",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "description": "Sycamore Maple (Acer pseudoplatanus), Inflorescence, Location: Cappel, Hesse, Germany"
+}

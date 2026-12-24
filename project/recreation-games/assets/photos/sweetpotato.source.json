@@ -1,0 +1,17 @@
+{
+  "id": "photo-sweetpotato",
+  "kind": "image",
+  "answer": "고구마",
+  "category": "food",
+  "src": "./assets/photos/sweetpotato.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Ipomoea_batatas_006.JPG",
+  "title": "File:Ipomoea batatas 006.JPG",
+  "author": "Llez",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Ipomoea batatas, Convolvulaceae, Sweet Potato, storage roots; Karlsruhe, Germany. The plant is used in homeopathy as remedy: Ipomoea batatas (Ipom-b.)"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-grape",
+  "kind": "image",
+  "answer": "포도",
+  "category": "food",
+  "src": "./assets/photos/grape.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg",
+  "title": "File:Grapes, Rostov-on-Don, Russia.jpg",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "description": "Green grapes. Purple grapes. Rostov-on-Don, Russia."
+}

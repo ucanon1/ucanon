@@ -1,0 +1,17 @@
+{
+  "id": "photo-chair",
+  "kind": "image",
+  "answer": "의자",
+  "category": "home",
+  "src": "./assets/photos/chair.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Set_of_fourteen_side_chairs_MET_DP110780.jpg",
+  "title": "File:Set of fourteen side chairs MET DP110780.jpg",
+  "author": "Thomas Chippendale",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "British; Side chairs; Woodwork-Furniture"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-fork",
+  "kind": "image",
+  "answer": "포크",
+  "category": "home",
+  "src": "./assets/photos/fork.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Assorted_forks.jpg",
+  "title": "File:Assorted forks.jpg",
+  "author": "Mark A. Taff",
+  "license": "CC BY-SA 3.0 us",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en",
+  "description": ""
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-broccoli",
+  "kind": "image",
+  "answer": "브로콜리",
+  "category": "food",
+  "src": "./assets/photos/broccoli.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Broccoli_closeup_%27Fiesta%27.jpg",
+  "title": "File:Broccoli closeup 'Fiesta'.jpg",
+  "author": "Rasbak",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": ""
+}

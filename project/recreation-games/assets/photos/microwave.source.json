@@ -1,0 +1,17 @@
+{
+  "id": "photo-microwave",
+  "kind": "image",
+  "answer": "전자레인지",
+  "category": "home",
+  "src": "./assets/photos/microwave.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Panasonic_NN-SD69LS_20220410.jpg",
+  "title": "File:Panasonic NN-SD69LS 20220410.jpg",
+  "author": "Mrbeastmodeallday",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Panasonic microwave oven NN-SD69LS"
+}

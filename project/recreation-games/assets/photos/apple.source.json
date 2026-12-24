@@ -1,0 +1,17 @@
+{
+  "id": "photo-apple",
+  "kind": "image",
+  "answer": "사과",
+  "category": "food",
+  "src": "./assets/photos/apple.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg",
+  "title": "File:Red Apple.jpg",
+  "author": "Abhijit Tembhekar from Mumbai, India",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "Red Apple. Used white paper behind apple and above apple and bounced SB-600 at 1/4th power."
+}
