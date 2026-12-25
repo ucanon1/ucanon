@@ -76,3 +76,10 @@ test('persisted state is validated instead of crashing on corrupt JSON',()=>{
   s.teams=[];assert.equal(readState(JSON.stringify(s)),null);
   const s2=initialState();s2.settings.pieces=100;assert.equal(readState(JSON.stringify(s2)),null);
 });
+
+test('global host answer preference persists and older saves default to hidden',()=>{
+  const s=initialState();assert.equal(s.settings.showHostAnswers,false);
+  s.settings.showHostAnswers=true;assert.equal(readState(JSON.stringify(s)).settings.showHostAnswers,true);
+  delete s.settings.showHostAnswers;assert.equal(readState(JSON.stringify(s)).settings.showHostAnswers,false);
+  s.settings.showHostAnswers='true';assert.equal(readState(JSON.stringify(s)).settings.showHostAnswers,false);
+});

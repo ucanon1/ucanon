@@ -6,7 +6,7 @@ export const MODES = {
 };
 export const TEAM_COLORS = ['#ed6948', '#438c79', '#8173b2', '#d29b29', '#4e83bb'];
 export function initialState() {
-  return { version: 1, active: false, mode: 'sound', settings: { overlap: 3, pieces: 12, points: 10, seconds: 60 }, teams: [0, 1].map(i => ({ id: i, name: `${i + 1}팀`, score: 0 })), question: null, round: 0, history: [], selection:{sound:null,overlap:null,pieces:null}, used: { sound: [], overlap: [], pieces: [] }, timer: { remaining: 60, endsAt: null } };
+  return { version: 1, active: false, mode: 'sound', settings: { overlap: 3, pieces: 12, points: 10, seconds: 60, showHostAnswers: false }, teams: [0, 1].map(i => ({ id: i, name: `${i + 1}팀`, score: 0 })), question: null, round: 0, history: [], selection:{sound:null,overlap:null,pieces:null}, used: { sound: [], overlap: [], pieces: [] }, timer: { remaining: 60, endsAt: null } };
 }
 export function itemsForMode(items,mode) {
   return items.filter(item => (item.modes || (item.kind==='audio'?['sound']:['overlap','pieces'])).includes(mode));
@@ -81,6 +81,7 @@ export function readState(value) {
     if (!['sound','overlap','pieces'].every(mode=>s.selection[mode]===null||(Array.isArray(s.selection[mode])&&s.selection[mode].every(id=>typeof id==='string')))) return null;
     const c = s.settings;
     if (!c || !Number.isInteger(c.overlap) || c.overlap < 2 || c.overlap > 10 || !Number.isInteger(c.pieces) || c.pieces < 5 || c.pieces > 20 || ![5,10,20,50,100].includes(c.points) || ![0,30,60,90,120].includes(c.seconds)) return null;
+    c.showHostAnswers=c.showHostAnswers===true;
     if (!Array.isArray(s.history) || !s.used || !['sound','overlap','pieces'].every(k => Array.isArray(s.used[k])) || !s.timer || !Number.isFinite(s.timer.remaining) || s.timer.remaining < 0 || !(s.timer.endsAt === null || Number.isFinite(s.timer.endsAt)) || !Number.isInteger(s.round) || s.round < 0 || typeof s.active !== 'boolean') return null;
     if (s.question) {
       const q = s.question;

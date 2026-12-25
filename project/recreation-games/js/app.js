@@ -92,6 +92,7 @@ function renderReady() {
 }
 function render() {
   document.body.classList.toggle('audience',audience);
+  renderHostAnswers();
   $('lobby').hidden = state.active || audience;
   $('playroom').hidden = !state.active && !audience;
   renderLobby();
@@ -155,10 +156,18 @@ function renderQuestion() {
   $('answerButton').innerHTML = q.revealed?'정답 공개됨 ✓':'정답 공개 <kbd>A</kbd>';
   renderAnswers(); renderScores(); renderTimer();
 }
+function renderHostAnswers() {
+  const q=state.question;
+  const visible=!audience&&state.active&&state.settings.showHostAnswers&&q&&!q.revealed;
+  $('hostAnswerPreview').hidden=!visible;
+  $('hostAnswerContent').hidden=!visible;
+  $('hostAnswerContent').innerHTML=visible?q.answers.map(answer=>`<span>${escapeHTML(answer.answer)}</span>`).join(''):'';
+}
 function renderAnswers() {
   const q = state.question;
+  renderHostAnswers();
   $('answerArea').hidden = !q?.revealed;
-  if (!q?.revealed) return;
+  if (!q?.revealed) { $('answerArea').replaceChildren(); return; }
   if (!q.answers.some(a=>a.id===selectedAnswer && q.awards[a.id]===undefined)) selectedAnswer = q.answers.find(a=>q.awards[a.id]===undefined)?.id || null;
   $('answerArea').innerHTML = `<span class="answer-label">정답은 바로!</span><div class="answer-chips">${q.answers.map(answer=>{
     const scored = q.awards[answer.id]!==undefined;
@@ -224,6 +233,7 @@ function showSettings() {
   settingsTeams=state.teams.map(t=>({...t}));renderSettingsTeams();
   $('overlapRange').value = state.settings.overlap; $('piecesRange').value = state.settings.pieces;
   $('pointsSelect').value = state.settings.points; $('timeSelect').value = state.settings.seconds;
+  $('showHostAnswers').checked=state.settings.showHostAnswers;
   updateRangeOutputs(); openDialog('settingsDialog');
 }
 function renderSettingsTeams(){
@@ -295,8 +305,8 @@ $('settingsForm').onsubmit = async event => {
   if(settingsTeams.length<state.teams.length&&!await confirmAction('팀을 삭제할까요?','삭제하는 팀의 점수와 채점 기록도 삭제됩니다. 참가자는 남은 팀을 다시 선택해야 합니다.'))return;
   state.teams=settingsTeams.map((t,i)=>({...t,name:t.name.trim()||`${i+1}팀`}));state.history=state.history.filter(e=>state.teams.some(t=>t.id===e.teamId));
   if(state.question)for(const [id,teamId]of Object.entries(state.question.awards))if(!state.teams.some(t=>t.id===teamId))delete state.question.awards[id];
-  state.settings = {overlap:Number($('overlapRange').value),pieces:Number($('piecesRange').value),points:Number($('pointsSelect').value),seconds:Number($('timeSelect').value)};
-  persist(); renderLobby();if(state.active){if(!state.question&&state.mode==='overlap')renderReady();else renderScores();} $('settingsDialog').close(); toast('팀 설정을 저장했어요. 문제 설정은 다음 문제부터 적용됩니다.');
+  state.settings = {overlap:Number($('overlapRange').value),pieces:Number($('piecesRange').value),points:Number($('pointsSelect').value),seconds:Number($('timeSelect').value),showHostAnswers:$('showHostAnswers').checked};
+  persist(); renderLobby();renderHostAnswers();if(state.active){if(!state.question&&state.mode==='overlap')renderReady();else renderScores();} $('settingsDialog').close(); toast('설정을 저장했어요. 정답 미리 보기는 바로 적용되며, 문제 설정은 다음 문제부터 적용됩니다.');
 };
 $('helpButton').onclick = () => openDialog('helpDialog');
 $('bankButton').onclick = () => { stopAudio();bankMode=state.mode;bankCategory='';bankSearch='';$('bankSearch').value='';renderBank();openDialog('bankDialog'); };
