@@ -77,6 +77,7 @@ $env:PLAYWRIGHT_MODULE='file:///C:/Github_Personal/ai-knowledge-system/web/node_
 node tests/browser.test.mjs
 node tests/answers.test.mjs
 node tests/audience-sync.test.mjs
+node tests/cached-entry.test.mjs
 node tests/library.test.mjs
 node tests/live.test.mjs
 ```
@@ -89,3 +90,5 @@ node ../../jmp/hogwarts/test/node_modules/firebase-tools/lib/bin/firebase.js dep
 ```
 
 스테이징은 앱 HTML/CSS/JS/그림/사진/MP3와 필요한 글꼴만 .hosting-public에 복사합니다. 저장소 전체나 .env, 자격 증명, 테스트·스크립트는 배포하지 않습니다.
+
+디렉터리 형태의 게임 진입 주소에도 HTML 캐시 금지 헤더를 적용합니다. 관객 창은 명시적인 `index.html?display=1` 주소로 열며, 이전 HTML에 진행자 미리 보기 요소가 없더라도 초기화·문제 표시·동기화가 중단되지 않도록 처리합니다.

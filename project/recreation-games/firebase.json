@@ -28,6 +28,14 @@
     ],
     "headers": [
       {
+        "source": "/project/recreation-games",
+        "headers": [{ "key": "Cache-Control", "value": "no-store, max-age=0" }]
+      },
+      {
+        "source": "/project/recreation-games/",
+        "headers": [{ "key": "Cache-Control", "value": "no-store, max-age=0" }]
+      },
+      {
         "source": "**/*.@(js|html|css)",
         "headers": [
           {
