@@ -108,6 +108,25 @@ function render() {
   }
   $('saveStatus').textContent = storageAvailable ? '이 브라우저에 자동 저장됩니다' : '자동 저장 불가 · 창을 닫지 마세요';
 }
+function revealOverlapTogether(board) {
+  const images=[...board.querySelectorAll('img')];
+  if(images.every(img=>img.complete&&img.naturalWidth>0))return;
+  board.classList.add('is-loading');
+  board.setAttribute('aria-busy','true');
+  const notice=document.createElement('p');
+  notice.className='overlap-loading';notice.setAttribute('role','status');
+  notice.textContent='문제 이미지를 준비하고 있어요…';board.append(notice);
+  // Keep every layer concealed until the slowest image has loaded and decoded.
+  Promise.all(images.map(img=>img.decode())).then(()=>{
+    if(!board.isConnected)return;
+    notice.remove();board.classList.remove('is-loading');board.removeAttribute('aria-busy');
+  }).catch(()=>{
+    if(!board.isConnected)return;
+    const error=document.createElement('p');error.className='media-error';
+    error.textContent='문제 이미지를 불러오지 못했어요. 새로고침하거나 다음 문제로 넘어가 주세요.';
+    board.replaceChildren(error);board.classList.remove('is-loading');board.removeAttribute('aria-busy');
+  });
+}
 function renderQuestion() {
   $('stageActions').hidden=false;
   const q = state.question, mode = MODES[q.mode];
@@ -131,7 +150,7 @@ function renderQuestion() {
       const item = itemFor(answer.id);
       if (!item) { missing = true; return; }
       const img = document.createElement('img'); img.src = item.src; img.alt = q.revealed?answer.answer:'이름을 맞힐 사물'; img.draggable = false;
-      img.onerror = () => toast('문제 이미지를 읽을 수 없어요. 다음 문제로 넘어가 주세요.');
+      if(q.mode!=='overlap')img.onerror = () => toast('문제 이미지를 읽을 수 없어요. 다음 문제로 넘어가 주세요.');
       if (q.mode==='overlap') {
         const layout = q.layout[i]; img.className = 'overlap-image';
         img.style.cssText = `--x:${layout.x}%;--y:${layout.y}%;--rotation:${layout.rotation}deg;--size:${layout.size}%;z-index:${i+1}`;
@@ -145,6 +164,7 @@ function renderQuestion() {
     });
     stage.replaceChildren(board);
     if (missing) stage.innerHTML = '<p class="media-error">추가한 이미지가 이 브라우저에 없어요.<br>문제 보관함을 확인하거나 다음 문제로 넘어가 주세요.</p>';
+    else if(q.mode==='overlap')revealOverlapTogether(board);
     if (q.mode==='pieces') {
       const visible = q.revealed?q.tiles.length:q.visible;
       $('stageProgress').innerHTML = `<span class="progress-dots" aria-hidden="true">${q.tiles.map((_,i)=>`<i class="${i<visible?'on':''}"></i>`).join('')}</span>${visible} / ${q.tiles.length}조각 공개`;
