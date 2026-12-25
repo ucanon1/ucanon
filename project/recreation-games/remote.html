@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7faf8"><meta name="referrer" content="no-referrer">
+  <title>진행 리모컨 — 모여라!</title>
+  <link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./theme.css"><link rel="stylesheet" href="./refresh.css"><link rel="stylesheet" href="./remote.css">
+  <script type="module" src="./js/remote.js"></script>
+</head>
+<body class="remote-page">
+  <header class="remote-header"><a class="brand" href="./index.html?home=1" aria-label="모여라 메인 페이지"><span class="brand-mark">m<span>!</span></span><strong>모여라!</strong></a><span class="remote-badge">진행자 리모컨</span></header>
+  <main class="remote-main">
+    <div class="remote-intro"><span class="eyebrow">PLAY AT YOUR FINGERTIPS</span><h1>진행은 손안에서.</h1><p>화면은 크게, 진행은 가볍게.</p></div>
+    <p id="connectionStatus" class="remote-status" role="status">PC에서 만든 연결 주소로 접속해 주세요.</p>
+    <section id="pairPanel" class="remote-card"><h2>PC와 연결하기</h2><ol class="remote-steps"><li>PC에서 모여라의 <strong>진행 리모컨 ↗</strong>을 누르세요.</li><li><strong>리모컨 연결 만들기</strong>로 만든 주소를 이 스마트폰에서 여세요.</li><li>아래 버튼으로 이 휴대폰을 연결하세요.</li></ol><form id="pairForm"><label for="connectionLink">리모컨 연결 주소</label><input id="connectionLink" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="PC에서 복사한 주소 붙여넣기"><button id="pairButton" class="primary full-width" type="submit">이 휴대폰 연결</button></form><p class="remote-help">PC 진행자 창을 열어 두세요. 참가자용 주소와는 달라요.</p></section>
+    <section id="controls" hidden aria-label="게임 진행 리모컨">
+      <section class="remote-card remote-round"><div class="remote-round-top"><span id="remoteRound" class="round-badge">준비</span><strong id="remoteTimer">01:00</strong></div><h2 id="remoteTitle"></h2><p id="remoteHint"></p><div id="remoteBuzz" class="remote-buzz" hidden></div><div id="remoteAnswers" class="remote-answers" hidden></div></section>
+      <section class="remote-card"><h2 class="remote-section-title">게임 진행</h2><div id="mainControls" class="remote-controls"></div><p id="commandStatus" class="remote-command-status" role="status" aria-live="polite">버튼을 누르면 PC와 관객 화면에 반영돼요.</p></section>
+      <section class="remote-card"><div class="remote-section-heading"><h2>우리 팀 점수</h2><button id="remoteUndo" class="text-button" data-command="undo">마지막 점수 취소</button></div><p class="remote-help" id="scoreHint"></p><div id="remoteTeams"></div></section>
+      <details class="remote-card remote-options"><summary>게임 바꾸기 · 진행 메뉴</summary><div class="remote-modes"><button class="secondary" data-command="mode" data-mode="sound">소리 맞히기</button><button class="secondary" data-command="mode" data-mode="overlap">겹쳐도 보인다</button><button class="secondary" data-command="mode" data-mode="pieces">조각 속 정체</button></div><div class="remote-controls"><button class="secondary" data-command="home">메인으로 · 일시중지</button><button class="secondary" data-command="finish">최종 순위 보기</button></div><p class="remote-help">게임을 바꿔도 팀 점수는 유지돼요. 소리는 PC에서 재생됩니다.</p></details>
+    </section>
+    <footer class="remote-footer">모두의 즐거운 한 판, 모여라!<br><a href="./index.html?home=1">메인 페이지로</a></footer>
+  </main>
+</body>
+</html>

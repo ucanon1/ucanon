@@ -23,6 +23,46 @@ service cloud.firestore {
         && data.accepting is bool && (!data.accepting || (data.status == 'open' && data.roundId != 'waiting'))
         && data.updatedAt == request.time;
     }
+    match /remotes/{id} {
+      function isOwner() { return signedIn() && resource.data.ownerUid == request.auth.uid; }
+      function isController() { return signedIn() && resource.data.controllerUid == request.auth.uid; }
+      function active() { return resource.data.status == 'open' && resource.data.expiresAt > request.time; }
+      function validRemote(data) {
+        return data.keys().hasOnly(['ownerUid','controllerUid','hostId','status','createdAt','expiresAt','hostSeenAt','snapshot','pending','ack'])
+          && data.ownerUid is string && data.controllerUid is string && data.hostId is string
+          && data.status in ['open','closed'] && data.createdAt is timestamp && data.expiresAt is timestamp
+          && data.hostSeenAt is timestamp && data.snapshot is map
+          && data.snapshot.revision is string && data.snapshot.questionId is string;
+      }
+      function validCommand(command) {
+        return command is map && command.keys().hasOnly(['id','action','revision','questionId','teamId','answerId','mode','createdAt'])
+          && command.id is string && command.id.size() == 36
+          && command.action in ['start','resume','next','reveal','piece','timer','audio','repeat','award','adjustUp','adjustDown','undo','mode','home','finish','continue']
+          && command.revision == resource.data.snapshot.revision && command.questionId == resource.data.snapshot.questionId
+          && command.teamId is int && command.teamId >= -1 && command.teamId <= 4
+          && command.answerId is string && command.answerId.size() <= 100
+          && command.mode in ['','sound','overlap','pieces'] && command.createdAt == request.time;
+      }
+      // A private, unguessable link can pair one phone; collections cannot be listed.
+      allow get: if signedIn() && (isOwner() || isController() || (active() && resource.data.controllerUid == ''));
+      allow list: if false;
+      allow create: if signedIn() && id.matches('^[0-9a-f-]{36}$') && validRemote(request.resource.data)
+        && request.resource.data.ownerUid == request.auth.uid && request.resource.data.controllerUid == ''
+        && request.resource.data.status == 'open' && request.resource.data.createdAt == request.time
+        && request.resource.data.hostSeenAt == request.time && request.resource.data.pending == null && request.resource.data.ack == null
+        && request.resource.data.expiresAt > request.time && request.resource.data.expiresAt <= request.time + duration.value(9,'h');
+      allow update: if validRemote(request.resource.data) && (
+        (isOwner() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['hostId','status','hostSeenAt','snapshot','pending','ack'])
+          && request.resource.data.hostSeenAt <= request.time)
+        || (signedIn() && active() && resource.data.controllerUid == ''
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['controllerUid'])
+          && request.resource.data.controllerUid == request.auth.uid)
+        || (isController() && active() && resource.data.hostSeenAt > request.time - duration.value(45,'s')
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['pending'])
+          && resource.data.pending == null && validCommand(request.resource.data.pending))
+      );
+      allow delete: if isOwner();
+    }
     match /rooms/{code} {
       allow get: if signedIn();
       allow list: if false;

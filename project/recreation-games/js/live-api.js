@@ -56,4 +56,4 @@ export async function sendBuzz(connection,code,roundId){
 export function watchRoom(connection,code,next,error){return onSnapshot(roomRef(connection,code),{includeMetadataChanges:true},next,error);}
 export function watchMembers(connection,code,next,error){return onSnapshot(query(collection(connection.db,'rooms',code,'members'),orderBy('createdAt')),next,error);}
 export function watchBuzzes(connection,code,roundId,next,error){return onSnapshot(query(collection(connection.db,'rooms',code,'rounds',roundId,'buzzes'),orderBy('createdAt'),limit(50)),next,error);}
-export{getDoc,setDoc,updateDoc,serverTimestamp,onSnapshot};
+export{getDoc,setDoc,updateDoc,serverTimestamp,onSnapshot,doc,runTransaction};

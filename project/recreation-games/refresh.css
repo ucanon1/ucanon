@@ -160,3 +160,8 @@ body.audience{height:100dvh;min-height:0;display:flex;flex-direction:column}
 
 .overlap-board.is-loading>img{visibility:hidden}
 .overlap-loading,.overlap-board>.media-error{position:absolute;inset:0;display:grid;place-content:center;margin:0;padding:24px;text-align:center;font-size:13px;line-height:1.7;color:#6b8178}
+.audience .brand{pointer-events:auto}
+.site-header nav{flex-wrap:wrap;justify-content:flex-end;row-gap:8px}
+#remoteDialog .info-note{margin:16px 0;line-height:1.8}
+#remoteDialog .small{line-height:1.8}
+#remoteDialog .live-actions{flex-wrap:wrap}

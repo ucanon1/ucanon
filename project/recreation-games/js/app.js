@@ -11,6 +11,7 @@ const escapeHTML = value => String(value).replace(/[&<>"']/g, c => ({ '&':'&amp;
 const audience = new URLSearchParams(location.search).get('display') === '1';
 let state = initialState();
 let displaySync=null;
+let remoteRevision=crypto.randomUUID();
 let customItems = [], selectedAnswer = null, bankMode = 'sound', bankCategory = '', bankSearch = '', toastTimeout, currentAudioId = null, settingsTeams = [];
 const PICTURE_CATEGORIES={home:'생활 사물',food:'과일·음식',animal:'동물',vehicle:'탈것',nature:'자연',custom:'직접 추가'};
 let storageAvailable = true;
@@ -22,12 +23,55 @@ const openDialog = id => { if (!audience && !$(id).open) $(id).showModal(); };
 const toast = message => { $('toast').textContent = message; $('toast').hidden = false; clearTimeout(toastTimeout); toastTimeout = setTimeout(() => $('toast').hidden = true, 3500); };
 function persist() {
   if (audience) return;
+  remoteRevision=crypto.randomUUID();
   try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); storageAvailable = true; }
   catch { storageAvailable = false; toast('자동 저장 공간이 부족하거나 차단되어 있어요. 창을 닫으면 진행 내용이 사라질 수 있습니다.'); }
   displaySync?.publish();
   $('saveStatus').textContent = storageAvailable ? '이 브라우저에 자동 저장됩니다' : '자동 저장 불가 · 창을 닫지 마세요';
   document.querySelector('.local-status').innerHTML = `<i></i> ${storageAvailable ? '이 브라우저에 자동 저장' : '자동 저장 불가'}`;
   window.dispatchEvent(new CustomEvent('playroom-state',{detail:structuredClone(state)}));
+}
+function goHome(){
+  stopAudio();pauseTimer();state.active=false;
+  document.querySelectorAll('dialog[open]').forEach(dialog=>dialog.close());
+  persist();render();window.scrollTo({top:0,behavior:'instant'});
+}
+function remoteSnapshot(){
+  const q=state.question;
+  const firstBuzzer=$('firstBuzzer');
+  const buzzer=$('liveBuzzPanel')?.hidden?'':firstBuzzer?.children.length?[...firstBuzzer.children].map(element=>element.textContent).join(' · '):firstBuzzer?.textContent||'';
+  return structuredClone({revision:remoteRevision,questionId:q?.id||'',phase:$('resultDialog').open?'results':!state.active?'lobby':q?'question':'ready',mode:state.mode,round:state.round,
+    teams:state.teams,points:state.settings.points,showHostAnswers:state.settings.showHostAnswers,timer:state.timer,
+    question:q?{id:q.id,mode:q.mode,answers:q.answers,revealed:q.revealed,awards:q.awards,points:q.points,seconds:q.seconds,visible:q.visible,total:q.tiles.length}:null,
+    canUndo:!!state.history.length,audioPlaying:!audio.paused,buzzer});
+}
+async function executeRemote(command){
+  if(state.lastRemoteCommandId===command.id)return;
+  if(command.revision!==remoteRevision||command.questionId!==(state.question?.id||''))throw new Error('PC에서 문제가 바뀌었어요. 현재 화면에서 다시 눌러 주세요.');
+  if(document.querySelector('dialog[open]:not(#remoteDialog):not(#resultDialog)'))throw new Error('PC에서 열려 있는 설정 창을 먼저 닫아 주세요.');
+  const q=state.question,action=command.action;
+  if(['next','reveal','piece','timer','audio','repeat','award'].includes(action)&&(!state.active||!q))throw new Error('먼저 게임을 시작해 주세요.');
+  if(['start','next','mode'].includes(action)){
+    const mode=action==='mode'?command.mode:state.mode;
+    if(!MODES[mode])throw new Error('게임을 다시 선택해 주세요.');
+    if(uniqueAnswers(selectedItems(state,allItems(),mode)).length<(mode==='overlap'?state.settings.overlap:1))throw new Error('PC 문제 보관함에서 출제할 문제를 더 선택해 주세요.');
+  }
+  if(action==='start'){if(!state.active)enterGame();else if(!q&&state.mode==='overlap')startQuestion('overlap');else throw new Error('이미 게임이 진행 중이에요.');}
+  else if(action==='resume'){if(!q)throw new Error('이어 할 문제가 없어요.');state.mode=q.mode;state.active=true;persist();render();}
+  else if(action==='next')startQuestion();
+  else if(action==='reveal')revealAnswer();
+  else if(action==='piece'){if(q.mode!=='pieces'||q.revealed||q.visible>=q.tiles.length)throw new Error('더 공개할 조각이 없어요.');revealPiece();}
+  else if(action==='timer'){if(!q.seconds)throw new Error('제한 시간이 없는 문제예요.');toggleTimer();}
+  else if(action==='audio'||action==='repeat'){if(q.mode!=='sound')throw new Error('소리 게임에서 사용할 수 있어요.');if(await toggleAudio(action==='repeat')===false)throw new Error('PC에서 소리 재생을 한 번 눌러 재생 권한을 열어 주세요.');}
+  else if(action==='award'){if(!award(state,command.teamId,command.answerId))throw new Error('정답을 공개하고 아직 채점하지 않은 단어를 선택해 주세요.');persist();renderAnswers();renderScores();}
+  else if(action==='adjustUp'||action==='adjustDown'){if(!award(state,command.teamId,null,state.settings.points*(action==='adjustUp'?1:-1)))throw new Error('팀을 다시 선택해 주세요.');persist();renderScores();}
+  else if(action==='undo'){if(!undo(state))throw new Error('취소할 점수 기록이 없어요.');persist();renderAnswers();renderScores();}
+  else if(action==='mode')enterGame(command.mode);
+  else if(action==='home')goHome();
+  else if(action==='finish')showResults();
+  else if(action==='continue')$('resultDialog').close();
+  else throw new Error('지원하지 않는 조작이에요.');
+  state.lastRemoteCommandId=command.id;persist();
 }
 async function refreshLibrary() {
   try {
@@ -222,7 +266,7 @@ async function toggleAudio(restart = false) {
   if (currentAudioId!==item.id) { audio.src = item.src; currentAudioId = item.id; }
   if (!audio.paused && !restart) { audio.pause(); return; }
   if (restart) audio.currentTime = 0;
-  try { await audio.play(); } catch { toast('소리를 재생할 수 없어요. 파일과 브라우저의 재생 권한을 확인해 주세요.'); }
+  try { await audio.play(); } catch { toast('소리를 재생할 수 없어요. 파일과 브라우저의 재생 권한을 확인해 주세요.');return false; }
 }
 function renderAudioState() {
   if (!$('soundPlay')) return;
@@ -276,6 +320,7 @@ function showResults() {
   $('winnerText').textContent = `${winners.join(', ')}${winners.length>1?' 공동':''} 우승! ${state.round}문제를 함께 풀었어요.`;
   $('finalScores').innerHTML = sorted.map(team=>`<div class="result-row" style="--team:${TEAM_COLORS[team.id]}"><span class="rank">${1+sorted.filter(t=>t.score>team.score).length}위</span><strong>${escapeHTML(team.name)}</strong><span class="points">${team.score}<small>점</small></span></div>`).join('');
   openDialog('resultDialog');
+  window.dispatchEvent(new Event('playroom-remote-state'));
 }
 function renderBank() {
   const bankKind=bankMode==='sound'?'audio':'image';
@@ -307,7 +352,7 @@ $('teamCount').onclick = event => { const button = event.target.closest('[data-c
 $('teamFields').onclick = event => { if(event.target.closest('[data-add-team]')) setTeamCount(Math.min(5,state.teams.length+1)); };
 $('teamFields').addEventListener('change',event=>{const id=event.target.dataset.teamName;if(id!==undefined){state.teams[Number(id)].name=event.target.value.trim().slice(0,16)||`${Number(id)+1}팀`;event.target.value=state.teams[Number(id)].name;persist();}});
 $('startButton').onclick = () => enterGame();
-$('resumeButton').onclick = () => { if(state.question){state.active=true;persist();render();} };
+$('resumeButton').onclick = () => { if(state.question){state.mode=state.question.mode;state.active=true;persist();render();} };
 $('modeTabs').onclick = async event => {
   const button = event.target.closest('[data-mode]'); if(!button || button.dataset.mode===state.mode) return;
   if(await confirmAction('게임을 바꿀까요?','현재 문제를 마치고 선택한 게임으로 이동합니다. 팀 점수는 그대로 이어집니다.')) enterGame(button.dataset.mode);
@@ -401,7 +446,12 @@ document.addEventListener('keydown',event=>{
   if(key===' '){if(state.question.mode==='sound')toggleAudio();else if(state.question.mode==='pieces')revealPiece();}
   if(key==='a')revealAnswer();if(key==='n')startQuestion();if(key==='t')toggleTimer();
 });
-for(const name of ['play','pause','ended'])audio.addEventListener(name,renderAudioState);
+for(const name of ['play','pause','ended'])audio.addEventListener(name,()=>{renderAudioState();window.dispatchEvent(new Event('playroom-remote-state'));});
+$('resultDialog').addEventListener('close',()=>window.dispatchEvent(new Event('playroom-remote-state')));
+if(!audience)document.querySelector('.site-header .brand').onclick=event=>{event.preventDefault();goHome();};
+if($('remoteButton'))$('remoteButton').onclick=event=>{event.preventDefault();openDialog('remoteDialog');};
+if($('createRemoteButton'))$('createRemoteButton').disabled=true;
+if($('remoteConnectionStatus'))$('remoteConnectionStatus').textContent='리모컨 연결 기능을 준비하고 있어요…';
 audio.addEventListener('error',()=>{if(audio.getAttribute('src'))toast('소리 파일을 읽을 수 없어요. 다음 문제로 넘어가거나 다른 파일을 추가해 주세요.');});
 window.addEventListener('storage',async event=>{
   if(event.key==='moyeora.media.changed'){await refreshLibrary();if(state.active)render();return;}
@@ -418,9 +468,15 @@ $('liveConnectionStatus').textContent='참가 기능을 불러오고 있어요�
 await refreshLibrary();
 if(state.question&&!state.question.answers.every(a=>itemsForMode(allItems(),state.question.mode).some(i=>i.id===a.id))){state.question=null;state.active=false;state.timer.endsAt=null;persist();}
 render();
+if(!audience&&new URLSearchParams(location.search).get('home')==='1'){
+  goHome();const url=new URL(location.href);url.searchParams.delete('home');history.replaceState(null,'',url);
+}
 displaySync=createAudienceSync({audience,getState:()=>state,onState:next=>{
   if(next.question?.id!==state.question?.id)stopAudio();
   state=next;render();
 }});
 if(!audience)import('./host-live.js').then(async module=>{await module.initHostLive({getState:()=>structuredClone(state),toast});$('createRoomButton').disabled=false;}).catch(()=>{$('liveConnectionStatus').textContent='참가 기능을 불러오지 못했어요. 인터넷 연결을 확인한 뒤 새로고침해 주세요.';toast('실시간 참가 기능을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.');});
 if(!audience && !storageAvailable)toast('브라우저 저장소를 사용할 수 없어 이번 진행 내용은 저장되지 않아요.');
+if(!audience)import('./host-remote.js').then(module=>module.initHostRemote({getSnapshot:remoteSnapshot,execute:executeRemote,toast})).catch(()=>{
+  if($('remoteConnectionStatus'))$('remoteConnectionStatus').textContent='리모컨 기능을 불러오지 못했어요. 인터넷 연결을 확인하고 새로고침해 주세요.';
+});

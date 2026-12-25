@@ -5,7 +5,7 @@ import path from'node:path';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const destination=path.join(root,'.hosting-public/project/recreation-games');
 await mkdir(destination,{recursive:true});
-for(const name of ['index.html','join.html','credits.html','style.css','theme.css','refresh.css','far.html'])await copyFile(path.join(root,name),path.join(destination,name));
+for(const name of ['index.html','join.html','credits.html','style.css','theme.css','refresh.css','far.html','remote.html','remote.css'])await copyFile(path.join(root,name),path.join(destination,name));
 await mkdir(path.join(destination,'js'),{recursive:true});
 for(const file of await readdir(path.join(root,'js')))if(file.endsWith('.js'))await copyFile(path.join(root,'js',file),path.join(destination,'js',file));
 for(const dir of ['audio','objects','photos','illustrations']){

@@ -12,6 +12,7 @@
     "test:cached-entry": "node tests/cached-entry.test.mjs",
     "test:library": "node tests/library.test.mjs",
     "test:live": "node tests/live.test.mjs",
+    "test:remote": "node tests/remote.test.mjs",
     "stage": "node scripts/stage-hosting.mjs"
   }
 }

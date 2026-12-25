@@ -22,7 +22,7 @@ export async function initHostLive({getState,toast}){
     status(open?`🟢 참가방 ${code} 연결됨 · 이 브라우저가 진행자입니다`:'이 참가방은 종료됐어요. 새 방을 만들 수 있어요.');renderMembers();
   }
   function subscribeBuzzes(roundId){
-    stopBuzzes?.();currentRound=roundId;$('firstBuzzer').textContent='정답 버튼을 기다리고 있어요!';$('buzzOrder').innerHTML='';
+    stopBuzzes?.();currentRound=roundId;$('firstBuzzer').textContent='정답 버튼을 기다리고 있어요!';$('buzzOrder').innerHTML='';window.dispatchEvent(new Event('playroom-remote-state'));
     if(roundId==='waiting')return;
     stopBuzzes=watchBuzzes(connection,code,roundId,snapshot=>{
       const rows=snapshot.docs.map(d=>d.data()).filter(d=>d.createdAt);
@@ -30,6 +30,7 @@ export async function initHostLive({getState,toast}){
       if(first){const team=room?.teams.find(t=>t.id===first.teamId);$('firstBuzzer').innerHTML=`<span class="first-place">1등!</span><strong>${escape(first.name)}</strong><span>${escape(team?.name||'팀 미등록')}</span>`;}
       else $('firstBuzzer').textContent='정답 버튼을 기다리고 있어요!';
       $('buzzOrder').innerHTML=rows.slice(1,8).map((row,i)=>`<li><span>${i+2}등</span><strong>${escape(row.name)}</strong><span>${escape(room?.teams.find(t=>t.id===row.teamId)?.name||'팀 미등록')}</span></li>`).join('');
+      window.dispatchEvent(new Event('playroom-remote-state'));
     },error=>toast(errorMessage(error)));
   }
   async function attach(roomCode){
