@@ -43,7 +43,7 @@
 - 참가자 이름·팀·접수와 공유 점수는 Firestore에 저장됩니다. 참가자는 다른 참가자 목록을 읽거나 점수·방 상태를 바꿀 수 없습니다.
 - 방의 진행 권한은 생성한 브라우저의 익명 계정에 귀속됩니다. 사이트 데이터를 삭제하거나 다른 브라우저로 옮기면 이전 방의 권한을 복구할 수 없으므로 새 방을 만들어 주세요.
 - 참가자는 같은 브라우저에서 새로고침하면 이름·팀·접수 상태가 복원됩니다.
-- 관객 화면은 같은 컴퓨터·브라우저·사이트의 보조 창입니다. 프로젝터에 옮겨 사용하며 조작 버튼을 숨깁니다. 다른 기기로 문제 화면을 전송하는 기능은 아닙니다.
+- 관객 화면은 진행자의 ‘관객 화면 ↗’ 버튼으로 여는 보조 창입니다. 진행 중 열어도 원래 진행자 창과 직접 연결해 현재 문제·조각·점수·타이머·정답 공개 상태를 즉시 받습니다. 변경 사항을 바로 전달하고, 알림 누락이나 새로고침 후에는 상태를 다시 요청합니다. 저장소 사용이 제한되어도 기본 문제의 화면 동기화는 유지됩니다. 같은 컴퓨터·브라우저에서 프로젝터에 옮겨 사용하며, 다른 기기로 문제 화면을 전송하는 기능은 아닙니다. 주소를 직접 연 창은 기존의 같은 사이트 저장소 동기화를 사용합니다.
 - 단축키: Space 재생/조각 공개, A 정답 공개, N 다음 문제, T 타이머, F 전체 화면.
 
 ## 문제 직접 추가
@@ -76,6 +76,7 @@ node --test tests/core.test.mjs
 $env:PLAYWRIGHT_MODULE='file:///C:/Github_Personal/ai-knowledge-system/web/node_modules/playwright/index.mjs'
 node tests/browser.test.mjs
 node tests/answers.test.mjs
+node tests/audience-sync.test.mjs
 node tests/library.test.mjs
 node tests/live.test.mjs
 ```

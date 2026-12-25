@@ -4,11 +4,13 @@ import { illustrationItems } from './illustrations.js';
 import { photoItems } from './photo-catalog.js';
 import { SOUND_CATEGORIES } from './audio-catalog.js';
 import { getMedia, saveMedia, deleteMedia } from './library.js';
+import { createAudienceSync } from './audience-sync.js';
 
 const $ = id => document.getElementById(id);
 const escapeHTML = value => String(value).replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
 const audience = new URLSearchParams(location.search).get('display') === '1';
 let state = initialState();
+let displaySync=null;
 let customItems = [], selectedAnswer = null, bankMode = 'sound', bankCategory = '', bankSearch = '', toastTimeout, currentAudioId = null, settingsTeams = [];
 const PICTURE_CATEGORIES={home:'생활 사물',food:'과일·음식',animal:'동물',vehicle:'탈것',nature:'자연',custom:'직접 추가'};
 let storageAvailable = true;
@@ -22,6 +24,7 @@ function persist() {
   if (audience) return;
   try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); storageAvailable = true; }
   catch { storageAvailable = false; toast('자동 저장 공간이 부족하거나 차단되어 있어요. 창을 닫으면 진행 내용이 사라질 수 있습니다.'); }
+  displaySync?.publish();
   $('saveStatus').textContent = storageAvailable ? '이 브라우저에 자동 저장됩니다' : '자동 저장 불가 · 창을 닫지 마세요';
   document.querySelector('.local-status').innerHTML = `<i></i> ${storageAvailable ? '이 브라우저에 자동 저장' : '자동 저장 불가'}`;
   window.dispatchEvent(new CustomEvent('playroom-state',{detail:structuredClone(state)}));
@@ -352,6 +355,7 @@ $('displayButton').onclick = () => {
   const url=new URL(location.href);url.searchParams.set('display','1');
   const windowRef=window.open(url.href,'moyeora-audience','popup,width=1280,height=850');
   if(!windowRef)toast('팝업이 차단되었어요. 이 사이트의 팝업을 허용해 주세요.');
+  else displaySync?.attach(windowRef);
 };
 async function fullscreen(){try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}catch{toast('이 브라우저에서는 전체 화면을 사용할 수 없어요.');}}
 $('fullscreenButton').onclick=fullscreen;
@@ -377,7 +381,7 @@ for(const name of ['play','pause','ended'])audio.addEventListener(name,renderAud
 audio.addEventListener('error',()=>{if(audio.getAttribute('src'))toast('소리 파일을 읽을 수 없어요. 다음 문제로 넘어가거나 다른 파일을 추가해 주세요.');});
 window.addEventListener('storage',async event=>{
   if(event.key==='moyeora.media.changed'){await refreshLibrary();if(state.active)render();return;}
-  if(event.key===STORAGE_KEY){const next=readState(event.newValue);if(next){if(next.question?.id!==state.question?.id)stopAudio();state=next;render();}}
+  if(event.key===STORAGE_KEY&&!(audience&&displaySync?.hasDirectHost())){const next=readState(event.newValue);if(next){if(next.question?.id!==state.question?.id)stopAudio();state=next;render();}}
 });
 setInterval(()=>{
   if(!state.active)return;
@@ -390,5 +394,9 @@ $('liveConnectionStatus').textContent='참가 기능을 불러오고 있어요�
 await refreshLibrary();
 if(state.question&&!state.question.answers.every(a=>itemsForMode(allItems(),state.question.mode).some(i=>i.id===a.id))){state.question=null;state.active=false;state.timer.endsAt=null;persist();}
 render();
+displaySync=createAudienceSync({audience,getState:()=>state,onState:next=>{
+  if(next.question?.id!==state.question?.id)stopAudio();
+  state=next;render();
+}});
 if(!audience)import('./host-live.js').then(async module=>{await module.initHostLive({getState:()=>structuredClone(state),toast});$('createRoomButton').disabled=false;}).catch(()=>{$('liveConnectionStatus').textContent='참가 기능을 불러오지 못했어요. 인터넷 연결을 확인한 뒤 새로고침해 주세요.';toast('실시간 참가 기능을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.');});
 if(!audience && !storageAvailable)toast('브라우저 저장소를 사용할 수 없어 이번 진행 내용은 저장되지 않아요.');
