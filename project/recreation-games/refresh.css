@@ -76,3 +76,84 @@ dialog{border:1px solid #e0e9e2;border-radius:24px;box-shadow:0 25px 90px #1d3f2
 .host-answer-setting input{flex-shrink:0;width:20px;height:20px;margin:2px 0 0;accent-color:#148275}
 .host-answer-setting strong{display:block;font-size:15px;color:#294b3e}
 .host-answer-setting small{display:block;font-size:12px;line-height:1.7;color:#6b8178;margin-top:5px}
+
+/* The audience view is a presentation canvas: answers share the available
+   height with the picture instead of extending the page below the screen. */
+body.audience{height:100dvh;min-height:0;display:flex;flex-direction:column}
+.audience .site-header{width:100%;max-width:none;flex:none;padding:12px 24px;border:0}
+.audience .brand-mark{width:30px;height:30px;font-size:23px}
+.audience .brand strong{font-size:22px}
+.audience .page-shell{width:100%;max-width:1800px;flex:1;min-height:0;margin:0 auto;padding:0 20px 16px;display:flex}
+.audience #playroom{width:100%;min-width:0;min-height:0;display:flex}
+.audience .play-top{display:none}
+.audience .play-layout{width:100%;min-height:0;grid-template-columns:minmax(0,1fr) clamp(180px,21vw,300px);gap:16px;align-items:stretch}
+.audience .game-panel,.audience .game-panel:has(#answerArea:not([hidden])){min-width:0;min-height:0;padding:clamp(12px,2vh,24px);display:flex;flex-direction:column;gap:12px}
+.audience .stage-header{flex:none;gap:12px}
+.audience .stage-instruction{flex:none;margin:0}
+.audience .stage-instruction h2{font-size:clamp(22px,2.5vw,36px);line-height:1.25}
+.audience .stage-instruction p{margin:5px 0 0;font-size:12px}
+.audience .question-stage{flex:1;min-height:0;min-width:0;container-type:size}
+.audience .image-board{width:min(100cqw,100cqh);height:min(100cqw,100cqh);max-width:none;flex:none}
+.audience .overlap-board{width:min(100cqw,calc(100cqh * 60 / 37));height:min(100cqh,calc(100cqw * 37 / 60))}
+.audience .sound-stage{height:100%;min-height:0;gap:12px}
+.audience .sound-play{width:clamp(48px,15cqh,112px);height:clamp(48px,15cqh,112px);flex:none}
+.audience .waveform{margin:8px 0 0}
+.audience .audio-status{margin:0}
+.audience .stage-progress{flex:none;margin:0;min-height:0;font-size:11px}
+.audience .answer-area{flex:none;margin:0;padding:12px 16px;border:1px solid #c9dfce;border-radius:16px;background:#edf6eb}
+.audience .answer-label{display:block;margin:0 0 8px;font-size:12px;letter-spacing:1px;color:#587b51}
+.audience .answer-area .answer-chips{display:flex;justify-content:center;gap:8px}
+.audience .answer-area .answer-chip{justify-content:center;text-align:center;font-size:clamp(28px,min(4vw,6dvh),64px);line-height:1.15;padding:8px 14px;border-radius:10px;min-width:0;color:#294b3e;background:#fff;box-shadow:none}
+.audience .answer-area:has(.answer-chip:nth-child(6)) .answer-chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.audience .answer-area:has(.answer-chip:nth-child(6)) .answer-chip{font-size:clamp(24px,min(3vw,5dvh),40px);padding:7px 8px}
+.audience .answer-area .answer-chip small{font-size:11px;line-height:1.2;margin-top:4px}
+.audience .score-panel{min-width:0;min-height:0;padding:16px;display:flex;flex-direction:column;gap:14px}
+.audience .score-heading{margin:0;flex:none}
+.audience .score-heading h2{font-size:20px}
+.audience .score-panel #scoreboard{display:grid;grid-template-columns:minmax(0,1fr);grid-auto-rows:minmax(0,1fr);gap:10px;flex:1;min-height:0}
+.audience #scoreboard .team-score-card{padding:12px;margin:0;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.audience .team-score-top{gap:6px;min-width:0}
+.audience .team-score-name{font-size:14px;line-height:1.25}
+.audience #scoreboard .team-score-number{font-size:clamp(28px,4.5dvh,54px);margin:0;line-height:1.2}
+.audience .audience-waiting{padding:12px;text-align:center;line-height:1.8}
+.audience .ready-stage{min-height:0;height:100%;padding:12px;justify-content:center;gap:12px}
+.audience .ready-art{max-height:35cqh}
+@media(max-height:650px){
+  .audience .site-header{padding:8px 20px}
+  .audience .game-panel,.audience .game-panel:has(#answerArea:not([hidden])){gap:8px;padding:12px}
+  .audience .stage-instruction p,.audience .stage-progress{display:none}
+  .audience .score-panel{padding:12px;gap:8px}
+  .audience .score-panel #scoreboard{gap:6px}
+  .audience #scoreboard .team-score-card{padding:8px 10px;gap:5px}
+  .audience .answer-area{padding:8px 12px}
+  .audience .answer-label{margin-bottom:5px}
+}
+@media(max-height:500px) and (min-width:761px){
+  .audience .waveform{display:none}
+  .audience .game-panel:has(#answerArea:not([hidden])) .stage-instruction{display:none}
+  .audience .answer-area:has(.answer-chip:nth-child(6)) .answer-chips{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .audience .answer-area:has(.answer-chip:nth-child(6)) .answer-chip{font-size:20px;padding:5px 4px}
+  .audience .score-heading .eyebrow,.audience .score-star,.audience .team-number,.audience .team-score-rank,.audience .team-score-number small{display:none}
+  .audience .score-heading h2{font-size:16px}
+  .audience #scoreboard .team-score-card{flex-direction:row;align-items:center;justify-content:space-between;padding:5px 10px}
+  .audience #scoreboard .team-score-number{font-size:24px}
+}
+@media(max-width:760px){
+  .audience .site-header{padding:10px 14px}
+  .audience .page-shell{padding:0 10px 10px}
+  .audience .play-layout{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:10px}
+  .audience .game-panel,.audience .game-panel:has(#answerArea:not([hidden])){padding:12px;gap:8px;border-radius:18px}
+  .audience .stage-header>div{font-size:10px}
+  .audience .stage-instruction h2{font-size:21px}
+  .audience .stage-instruction p{display:none}
+  .audience .answer-area{padding:10px}
+  .audience .answer-area .answer-chip{font-size:clamp(24px,6vw,36px);padding:7px 10px}
+  .audience .answer-area:has(.answer-chip:nth-child(6)) .answer-chips{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+  .audience .answer-area:has(.answer-chip:nth-child(6)) .answer-chip{font-size:clamp(18px,4.8vw,28px);padding:6px 4px}
+  .audience .score-panel{padding:8px;border-radius:15px}
+  .audience .score-panel #scoreboard{grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:5px}
+  .audience #scoreboard .team-score-card{padding:9px 5px;border-radius:10px;align-items:center;gap:6px}
+  .audience .team-number,.audience .team-score-rank,.audience .team-score-number small{display:none}
+  .audience .team-score-name{font-size:11px;text-align:center}
+  .audience #scoreboard .team-score-number{font-size:26px}
+}

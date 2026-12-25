@@ -7,6 +7,7 @@
     "test:browser": "node tests/browser.test.mjs",
     "test:answers": "node tests/answers.test.mjs",
     "test:audience": "node tests/audience-sync.test.mjs",
+    "test:audience-layout": "node tests/audience-layout.test.mjs",
     "test:cached-entry": "node tests/cached-entry.test.mjs",
     "test:library": "node tests/library.test.mjs",
     "test:live": "node tests/live.test.mjs",
