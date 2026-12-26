@@ -4,6 +4,8 @@
   "type": "module",
   "scripts": {
     "test": "node --test tests/core.test.mjs",
+    "test:recovery": "node --experimental-vm-modules --test tests/remote-recovery.test.mjs",
+    "test:remote-rules": "node --test tests/remote-rules.test.mjs",
     "test:browser": "node tests/browser.test.mjs",
     "test:answers": "node tests/answers.test.mjs",
     "test:audience": "node tests/audience-sync.test.mjs",

@@ -7,14 +7,15 @@ export async function initHostRemote({getSnapshot,execute,toast}){
   const hostId=crypto.randomUUID();
   let connection=null;
   async function connect(){connection??=createConnection('remote-host');await connection.ready;}
-  let id=null,stop=null,remote=null,processing=false,queue=Promise.resolve(),lastSignature='';
+  let id=null,stop=null,remote=null,confirmedRemote=null,processing=false,queue=Promise.resolve(),lastSignature='',queuedPublish=null,publishing=false,listenerFailed=false,restoring=false,saved=null;
   const status=message=>$('remoteConnectionStatus').textContent=message;
   const saveId=value=>{try{value?localStorage.setItem(KEY,value):localStorage.removeItem(KEY);}catch{}};
-  async function write(patch,target=id){
+  async function write(patch,target=id,commandId=null){
     if(!target)return;
     return runTransaction(connection.db,async tx=>{
       const ref=remoteRef(connection,target),snap=await tx.get(ref);
       if(!snap.exists()||snap.data().hostId!==hostId||snap.data().status!=='open')return;
+      if(commandId&&snap.data().pending?.id!==commandId)return;
       tx.update(ref,patch);
     });
   }
@@ -22,8 +23,15 @@ export async function initHostRemote({getSnapshot,execute,toast}){
     if(!id||remote?.hostId!==hostId||remote?.status!=='open'||!navigator.onLine)return;
     const snapshot=getSnapshot(),signature=JSON.stringify(snapshot);
     if(!force&&signature===lastSignature)return;
-    lastSignature=signature;const target=id;
-    queue=queue.then(()=>write({snapshot,hostSeenAt:serverTimestamp()},target)).catch(error=>{lastSignature='';status(remoteError(error));});
+    lastSignature=signature;queuedPublish={target:id};
+    if(publishing)return;
+    publishing=true;
+    queue=(async()=>{
+      try{
+        while(queuedPublish){const {target}=queuedPublish;queuedPublish=null;await write({snapshot:getSnapshot(),hostSeenAt:serverTimestamp()},target);}
+      }catch(error){lastSignature='';queuedPublish=null;status(remoteError(error));}
+      finally{publishing=false;}
+    })();
   }
   function render(){
     const open=remote?.status==='open'&&remote.hostId===hostId&&remote.expiresAt.toMillis()>Date.now();
@@ -47,9 +55,14 @@ export async function initHostRemote({getSnapshot,execute,toast}){
     }catch(error){ok=false;message=error.message||'명령을 처리하지 못했어요.';}
     try{
       await queue;
-      await write({pending:null,ack:{id:command.id,ok,message},snapshot:getSnapshot(),hostSeenAt:serverTimestamp()},target);
+      await write({pending:null,ack:{id:command.id,ok,message},snapshot:getSnapshot(),hostSeenAt:serverTimestamp()},target,command.id);
     }catch(error){status(remoteError(error));}
-    finally{processing=false;}
+    finally{
+      processing=false;
+      // The next server command can arrive before the previous write resolves.
+      // Drain that notification instead of waiting for the next heartbeat.
+      if(id===target&&confirmedRemote?.pending&&confirmedRemote.pending.id!==command.id)processCommand(confirmedRemote);
+    }
   }
   async function attach(target){
     await connect();
@@ -62,12 +75,22 @@ export async function initHostRemote({getSnapshot,execute,toast}){
       const ack=pending?{id:pending.id,ok:false,message:'PC가 다시 연결됐어요. 현재 화면을 확인하고 다시 눌러 주세요.'}:current.data().ack;
       tx.update(ref,{hostId,snapshot:getSnapshot(),hostSeenAt:serverTimestamp(),pending:null,ack});
     });
-    stop?.();id=target;saveId(id);lastSignature='';
-    stop=onSnapshot(ref,{includeMetadataChanges:true},snapshot=>{
+    id=target;saveId(id);lastSignature='';subscribe(target);
+  }
+  function subscribe(target){
+    stop?.();confirmedRemote=null;listenerFailed=false;
+    stop=onSnapshot(remoteRef(connection,target),{includeMetadataChanges:true},snapshot=>{
+      if(id!==target)return;
       if(!snapshot.exists())return;
       remote=snapshot.data();render();
-      if(!snapshot.metadata.fromCache&&!snapshot.metadata.hasPendingWrites)processCommand(remote);
-    },error=>status(remoteError(error)));
+      if(!snapshot.metadata.fromCache&&!snapshot.metadata.hasPendingWrites){confirmedRemote=remote;processCommand(remote);}
+    },error=>{listenerFailed=true;confirmedRemote=null;status(remoteError(error));});
+  }
+  async function restore(){
+    if(restoring||!validRemoteId(saved))return;
+    restoring=true;$('createRemoteButton').disabled=true;
+    try{await attach(saved);}catch(error){status(remoteError(error));}
+    finally{restoring=false;$('createRemoteButton').disabled=false;}
   }
   $('createRemoteButton').onclick=async()=>{
     $('createRemoteButton').disabled=true;
@@ -85,9 +108,17 @@ export async function initHostRemote({getSnapshot,execute,toast}){
   $('copyRemoteLink').onclick=async()=>{try{await navigator.clipboard.writeText($('remoteUrl').value);toast('리모컨 주소를 복사했어요. 스마트폰으로 보내 주세요.');}catch{$('remoteUrl').select();toast('선택된 주소를 복사해 주세요.');}};
   window.addEventListener('playroom-state',()=>publish());
   window.addEventListener('playroom-remote-state',()=>publish());
-  window.addEventListener('online',()=>{render();publish(true);});window.addEventListener('offline',render);
+  function recover(){
+    if(!navigator.onLine)return;
+    if(!id){restore();return;}
+    if(listenerFailed)subscribe(id);
+    render();publish(true);if(confirmedRemote)processCommand(confirmedRemote);
+  }
+  window.addEventListener('online',recover);window.addEventListener('offline',render);
+  window.addEventListener('focus',recover);window.addEventListener('pageshow',recover);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)recover();});
   setInterval(()=>{if(remote?.expiresAt?.toMillis()<=Date.now()){render();return;}publish(true);},15000);
   $('createRemoteButton').disabled=false;
-  let saved;try{saved=localStorage.getItem(KEY);}catch{}
-  if(validRemoteId(saved)){try{await attach(saved);}catch(error){saveId(null);status(remoteError(error));}}else status('‘리모컨 연결 만들기’를 누르면 전용 주소가 생겨요.');
+  try{saved=localStorage.getItem(KEY);}catch{}
+  if(validRemoteId(saved))await restore();else status('‘리모컨 연결 만들기’를 누르면 전용 주소가 생겨요.');
 }

@@ -6,7 +6,7 @@ const PROTOCOL='moyeora-audience-v1';
 // are missed. Only the same-origin opener and its audience windows may connect.
 export function createAudienceSync({audience,getState,onState}) {
   const viewers=new Set(),parent=audience?window.opener:null;
-  let linked=false,lastSnapshot=null;
+  let lastContact=0,lastSnapshot=null;
   function send(target,message){
     try{if(!target||target.closed)return false;target.postMessage({protocol:PROTOCOL,...message},location.origin);return true;}catch{return false;}
   }
@@ -26,7 +26,7 @@ export function createAudienceSync({audience,getState,onState}) {
       let serialized,next;
       try{serialized=JSON.stringify(event.data.state);next=readState(serialized);}catch{return;}
       if(!next)return;
-      linked=true;
+      lastContact=Date.now();
       if(serialized===lastSnapshot)return;
       lastSnapshot=serialized;onState(next);
     }else if(event.data.type==='request'&&isAudienceChild(event.source)){
@@ -43,6 +43,6 @@ export function createAudienceSync({audience,getState,onState}) {
   return {
     attach(viewer){if(!audience&&viewer){viewers.add(viewer);publish();}},
     publish,
-    hasDirectHost:()=>linked,
+    hasDirectHost:()=>!!parent&&!parent.closed&&Date.now()-lastContact<10000,
   };
 }

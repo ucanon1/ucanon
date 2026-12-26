@@ -63,7 +63,7 @@ service cloud.firestore {
         || (signedIn() && active() && resource.data.controllerUid == ''
           && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['controllerUid'])
           && request.resource.data.controllerUid == request.auth.uid)
-        || (isController() && active() && resource.data.hostSeenAt > request.time - duration.value(45,'s')
+        || (isController() && active() && resource.data.hostSeenAt > request.time - duration.value(120,'s')
           && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['pending'])
           && resource.data.pending == null && validCommand(request.resource.data.pending))
       );

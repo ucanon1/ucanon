@@ -471,7 +471,10 @@ if($('remoteConnectionStatus'))$('remoteConnectionStatus').textContent='리모�
 audio.addEventListener('error',()=>{if(audio.getAttribute('src'))toast('소리 파일을 읽을 수 없어요. 다음 문제로 넘어가거나 다른 파일을 추가해 주세요.');});
 window.addEventListener('storage',async event=>{
   if(event.key==='moyeora.media.changed'){await refreshLibrary();if(state.active)render();return;}
-  if(event.key===STORAGE_KEY&&!(audience&&displaySync?.hasDirectHost())){const next=readState(event.newValue);if(next){if(next.question?.id!==state.question?.id)stopAudio();state=next;render();}}
+  if(event.key===STORAGE_KEY&&!(audience&&displaySync?.hasDirectHost())){const next=readState(event.newValue);if(next){
+    if(next.question?.id!==state.question?.id)stopAudio();state=next;render();
+    if(!audience){remoteRevision=crypto.randomUUID();displaySync?.publish();window.dispatchEvent(new CustomEvent('playroom-state',{detail:structuredClone(state)}));}
+  }}
 });
 setInterval(()=>{
   if(!state.active)return;

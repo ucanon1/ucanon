@@ -14,14 +14,19 @@ function renderPairQr(){
   }catch{renderConnectionQr($('pairQr'),'');}
 }
 $('connectionLink').addEventListener('input',renderPairQr);
-let id=location.hash.slice(1),data=null,stop=null,selectedAnswer='',busy=false,pendingId=null,serverReady=false;
+let id=location.hash.slice(1),data=null,stop=null,selectedAnswer='',busy=false,pendingId=null,serverReady=false,connecting=false,connectionError='',commandStartedAt=0;
 const message=(text,error=false)=>{$('commandStatus').textContent=text;$('commandStatus').classList.toggle('error',error);};
 function usable(){return !!data&&navigator.onLine&&serverReady&&freshHost(data)&&data.controllerUid===connection.auth.currentUser?.uid&&!busy&&!data.pending;}
 function connectionStatus(){
-  if(!data)return;
+  $('reconnectButton').hidden=!validRemoteId(id);
+  $('reconnectButton').disabled=connecting||!navigator.onLine;
+  $('reconnectButton').textContent=connecting?'연결 확인 중…':'연결 상태 다시 확인';
+  if(!data){if(connectionError)$('connectionStatus').textContent=connectionError;return;}
   const online=navigator.onLine&&serverReady&&freshHost(data);
   $('connectionStatus').className=`remote-status ${online?'online':'offline'}`;
-  $('connectionStatus').textContent=data.status!=='open'||data.expiresAt.toMillis()<=Date.now()?'연결이 종료됐어요. PC에서 새 연결 주소를 만들어 주세요.':!navigator.onLine?'인터넷 연결이 끊겼어요. 다시 연결된 후 조작해 주세요.':!online?'PC 연결을 기다리고 있어요. 진행자 창과 인터넷 연결을 확인해 주세요.':'● PC와 연결됨 · 이 휴대폰으로 진행할 수 있어요';
+  $('connectionStatus').textContent=data.status!=='open'||data.expiresAt.toMillis()<=Date.now()?'연결이 종료됐어요. PC에서 새 연결 주소를 만들어 주세요.':!navigator.onLine?'인터넷 연결이 끊겼어요. 다시 연결된 후 조작해 주세요.':connectionError||(!online?'PC 연결을 기다리고 있어요. PC 진행자 탭을 한 번 열어 주세요.':busy||data.pending?'PC에서 명령을 처리하고 있어요…':'● PC와 연결됨 · 이 휴대폰으로 진행할 수 있어요');
+  const waitingSince=data.pending?.createdAt?.toMillis()||(busy?commandStartedAt:0);
+  if(waitingSince&&Date.now()-waitingSince>10000)message('PC 응답이 늦어요. PC 진행자 탭을 열고 연결 상태를 다시 확인해 주세요. 처리 결과를 확인할 때까지 버튼을 잠시 잠가요.',true);
   document.querySelectorAll('[data-command]').forEach(button=>button.disabled=!usable()||button.dataset.unavailable==='true');
   document.querySelectorAll('[data-select-answer]').forEach(button=>button.disabled=!usable()||button.dataset.scored==='true');
 }
@@ -56,15 +61,30 @@ function render(){
   document.querySelector('[data-command="finish"]').dataset.unavailable=String(s.phase==='lobby'||s.phase==='results');
   tick();
 }
-function acceptAck(){if(pendingId&&data?.ack?.id===pendingId){message(data.ack.message,!data.ack.ok);busy=false;pendingId=null;}}
-async function attach(){
-  await connect();await claimController(connection,id);stop?.();
-  stop=onSnapshot(remoteRef(connection,id),{includeMetadataChanges:true},snap=>{
-    if(!snap.exists())return;
-    data=snap.data();serverReady=!snap.metadata.fromCache;
-    acceptAck();render();
-  },error=>{serverReady=false;$('connectionStatus').textContent=remoteError(error);connectionStatus();});
+function acceptAck(){
+  if(!serverReady||!pendingId)return;
+  if(data?.ack?.id===pendingId){message(data.ack.message,!data.ack.ok);busy=false;pendingId=null;}
 }
+async function attach(){
+  if(connecting)return;
+  connecting=true;serverReady=false;connectionError='';connectionStatus();
+  try{
+    await connect();await claimController(connection,id);stop?.();
+    stop=onSnapshot(remoteRef(connection,id),{includeMetadataChanges:true},snap=>{
+      if(!snap.exists()){serverReady=false;connectionError='연결을 찾을 수 없어요. PC에서 새 연결 주소를 만들어 주세요.';connectionStatus();return;}
+      data=snap.data();serverReady=!snap.metadata.fromCache&&!snap.metadata.hasPendingWrites;
+      connectionError='';acceptAck();render();
+    },error=>{serverReady=false;connectionError=remoteError(error);connectionStatus();});
+  }catch(error){connectionError=remoteError(error);throw error;}
+  finally{connecting=false;connectionStatus();}
+}
+async function recover(){
+  if(!validRemoteId(id)||!navigator.onLine||connecting)return;
+  // Pairing a new phone remains an explicit action. Recovery only reuses its connection.
+  if(!data||data.controllerUid!==connection?.auth.currentUser?.uid)return;
+  try{await attach();}catch{connectionStatus();}
+}
+$('reconnectButton').onclick=()=>{if(data)recover();else $('pairButton').click();};
 $('pairForm').onsubmit=async event=>{
   event.preventDefault();$('pairButton').disabled=true;
   try{
@@ -72,6 +92,7 @@ $('pairForm').onsubmit=async event=>{
     let candidate=value;
     if(!validRemoteId(value)){const url=new URL(value,location.href);if(url.origin!==location.origin)throw new Error('이 사이트에서 만든 리모컨 연결 주소를 넣어 주세요.');candidate=url.hash.slice(1);}
     if(!validRemoteId(candidate))throw new Error('PC에서 리모컨 연결 주소를 복사해 붙여넣어 주세요.');
+    if(candidate!==id){stop?.();data=null;busy=false;pendingId=null;}
     id=candidate;history.replaceState(null,'',`${location.pathname}${location.search}#${id}`);await attach();
   }catch(error){$('connectionStatus').textContent=remoteError(error);}finally{$('pairButton').disabled=false;}
 };
@@ -83,14 +104,17 @@ $('controls').onclick=async event=>{
   if(action==='mode'&&!confirm('현재 문제를 마치고 게임을 바꿀까요? 팀 점수는 유지됩니다.'))return;
   if(action==='home'&&!confirm('메인 화면으로 돌아가 잠시 멈출까요? 점수와 현재 문제는 보관됩니다.'))return;
   if(action==='next'&&!data.snapshot.question?.revealed&&!confirm('정답을 공개하지 않고 다음 문제로 넘어갈까요?'))return;
-  busy=true;message('PC에 전달하고 있어요…');connectionStatus();
+  busy=true;commandStartedAt=Date.now();message('PC에 전달하고 있어요…');connectionStatus();
   try{
     pendingId=await sendCommand(connection,id,data.snapshot,action,{teamId:button.dataset.team===undefined?-1:Number(button.dataset.team),answerId:action==='award'?selectedAnswer:'',mode:button.dataset.mode||''});
     acceptAck();
   }catch(error){busy=false;message(remoteError(error),true);}
   connectionStatus();
 };
-window.addEventListener('online',tick);window.addEventListener('offline',tick);setInterval(tick,1000);
+window.addEventListener('online',()=>{tick();recover();});window.addEventListener('offline',()=>{serverReady=false;tick();});
+window.addEventListener('pageshow',recover);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)recover();});
+setInterval(tick,1000);
 if(validRemoteId(id)){
   $('connectionLink').value=location.href;
   renderPairQr();
