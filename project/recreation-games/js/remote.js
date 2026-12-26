@@ -1,8 +1,18 @@
 import {createConnection,remoteRef,validRemoteId,getDoc,onSnapshot,claimController,sendCommand,freshHost,remoteError} from './remote-api.js';
 import {MODES,TEAM_COLORS,remainingSeconds} from './core.js';
+import {renderConnectionQr} from './qr-code.js';
 const $=id=>document.getElementById(id),escape=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let connection=null;
 async function connect(){connection??=createConnection('remote-controller');await connection.ready;}
+function renderPairQr(){
+  try{
+    const value=$('connectionLink').value.trim();
+    const url=validRemoteId(value)?new URL(`${location.pathname}${location.search}#${value}`,location.href):new URL(value);
+    if(url.origin!==location.origin||!validRemoteId(url.hash.slice(1)))throw new Error('Invalid link');
+    renderConnectionQr($('pairQr'),url.href,'이 연결 주소를 스마트폰 카메라로 스캔하세요');
+  }catch{renderConnectionQr($('pairQr'),'');}
+}
+$('connectionLink').addEventListener('input',renderPairQr);
 let id=location.hash.slice(1),data=null,stop=null,selectedAnswer='',busy=false,pendingId=null,serverReady=false;
 const message=(text,error=false)=>{$('commandStatus').textContent=text;$('commandStatus').classList.toggle('error',error);};
 function usable(){return !!data&&navigator.onLine&&serverReady&&freshHost(data)&&data.controllerUid===connection.auth.currentUser?.uid&&!busy&&!data.pending;}
@@ -81,6 +91,7 @@ $('controls').onclick=async event=>{
 window.addEventListener('online',tick);window.addEventListener('offline',tick);setInterval(tick,1000);
 if(validRemoteId(id)){
   $('connectionLink').value=location.href;
+  renderPairQr();
   try{await connect();const snap=await getDoc(remoteRef(connection,id));if(snap.exists()&&snap.data().controllerUid===connection.auth.currentUser.uid)await attach();}
   catch(error){$('connectionStatus').textContent=remoteError(error);}
 }

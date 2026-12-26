@@ -8,6 +8,7 @@ await mkdir(destination,{recursive:true});
 for(const name of ['index.html','join.html','credits.html','style.css','theme.css','refresh.css','far.html','remote.html','remote.css'])await copyFile(path.join(root,name),path.join(destination,name));
 await mkdir(path.join(destination,'js'),{recursive:true});
 for(const file of await readdir(path.join(root,'js')))if(file.endsWith('.js'))await copyFile(path.join(root,'js',file),path.join(destination,'js',file));
+await copyFile(path.join(root,'js/qrcode-generator.LICENSE.txt'),path.join(destination,'js/qrcode-generator.LICENSE.txt'));
 for(const dir of ['audio','objects','photos','illustrations']){
  await mkdir(path.join(destination,'assets',dir),{recursive:true});
  for(const file of await readdir(path.join(root,'assets',dir)))if(/\.(mp3|svg|jpg|jpeg|png|webp)$/i.test(file))await copyFile(path.join(root,'assets',dir,file),path.join(destination,'assets',dir,file));

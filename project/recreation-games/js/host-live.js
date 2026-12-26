@@ -1,4 +1,5 @@
 import{createConnection,createRoom,roomRef,roomTeams,watchRoom,watchMembers,watchBuzzes,getDoc,updateDoc,serverTimestamp}from'./live-api.js';
+import{renderConnectionQr}from'./qr-code.js';
 const $=id=>document.getElementById(id),escape=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ROOM_KEY='moyeora.host-room.v1';
 export async function initHostLive({getState,toast}){
@@ -17,7 +18,8 @@ export async function initHostLive({getState,toast}){
     const url=new URL('./join.html',location.href);url.search='';url.searchParams.set('room',code);if(connection.emulator)url.searchParams.set('emulator','1');
     // Loopback addresses cannot be opened by participants on another device.
     if(['localhost','127.0.0.1'].includes(location.hostname)&&!connection.emulator){url.protocol='https:';url.host='ucanon-playroom.web.app';url.pathname='/project/recreation-games/join.html';}
-    $('joinUrl').value=url.href;$('joinLinkHint').textContent=connection.emulator?'로컬 테스트 방입니다.':'휴대폰에서 이 주소를 열거나, 참가 페이지에 위 코드를 입력하세요.';
+    $('joinUrl').value=url.href;$('joinLinkHint').textContent=connection.emulator?'로컬 테스트 방입니다.':'QR코드를 스캔하거나, 참가 페이지에 위 코드를 입력하세요.';
+    renderConnectionQr($('joinQr'),open?url.href:'','참가자 스마트폰 카메라로 스캔하세요');
     $('buzzToggle').textContent=room.accepting?'접수 닫기':'접수 열기';$('buzzToggle').disabled=room.roundId==='waiting';$('buzzReset').disabled=room.roundId==='waiting';
     status(open?`🟢 참가방 ${code} 연결됨 · 이 브라우저가 진행자입니다`:'이 참가방은 종료됐어요. 새 방을 만들 수 있어요.');renderMembers();
   }

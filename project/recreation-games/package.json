@@ -13,6 +13,10 @@
     "test:library": "node tests/library.test.mjs",
     "test:live": "node tests/live.test.mjs",
     "test:remote": "node tests/remote.test.mjs",
+    "test:qr": "node tests/qr.test.mjs",
     "stage": "node scripts/stage-hosting.mjs"
+  },
+  "devDependencies": {
+    "jsqr": "1.4.0"
   }
 }
