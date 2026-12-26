@@ -7,7 +7,7 @@ export async function initHostLive({getState,toast,onFirstBuzzer=()=>{}}){
   let firstBuzzer=null,buzzerQuestion=null;
   function publishBuzzer(){
     const state=getState();
-    onFirstBuzzer(room?.status==='open'&&state.active&&state.question?.id===buzzerQuestion&&room.roundId===currentRound&&firstBuzzer
+    onFirstBuzzer(room?.status==='open'&&state.active&&state.question?.id===buzzerQuestion&&room.round===state.round&&room.mode===state.question?.mode&&room.roundId===currentRound&&firstBuzzer
       ?{questionId:buzzerQuestion,name:firstBuzzer.name,teamId:firstBuzzer.teamId}:null);
   }
   const status=message=>$('liveConnectionStatus').textContent=message;
@@ -31,7 +31,8 @@ export async function initHostLive({getState,toast,onFirstBuzzer=()=>{}}){
     status(open?`🟢 참가방 ${code} 연결됨 · 이 브라우저가 진행자입니다`:'이 참가방은 종료됐어요. 새 방을 만들 수 있어요.');renderMembers();
   }
   function subscribeBuzzes(roundId){
-    firstBuzzer=null;buzzerQuestion=getState().question?.id||null;
+    const state=getState();
+    firstBuzzer=null;buzzerQuestion=room?.round===state.round&&room?.mode===state.question?.mode?state.question.id:null;
     stopBuzzes?.();currentRound=roundId;$('firstBuzzer').textContent='정답 버튼을 기다리고 있어요!';$('buzzOrder').innerHTML='';window.dispatchEvent(new Event('playroom-remote-state'));
     publishBuzzer();
     if(roundId==='waiting')return;
@@ -45,12 +46,12 @@ export async function initHostLive({getState,toast,onFirstBuzzer=()=>{}}){
       else $('firstBuzzer').textContent='정답 버튼을 기다리고 있어요!';
       $('buzzOrder').innerHTML=rows.slice(1,8).map((row,i)=>`<li><span>${i+2}등</span><strong>${escape(row.name)}</strong><span>${escape(room?.teams.find(t=>t.id===row.teamId)?.name||'팀 미등록')}</span></li>`).join('');
       window.dispatchEvent(new Event('playroom-remote-state'));
-    },error=>{firstBuzzer=null;publishBuzzer();toast(errorMessage(error));});
+    },error=>{if(code!==subscribedCode||currentRound!==roundId)return;firstBuzzer=null;publishBuzzer();toast(errorMessage(error));});
   }
   async function attach(roomCode){
     await connect();const snapshot=await getDoc(roomRef(connection,roomCode));
     if(!snapshot.exists()||snapshot.data().ownerUid!==connection.auth.currentUser.uid)throw new Error('이 브라우저에는 해당 방의 진행 권한이 없어요.');
-    stopRoom?.();stopMembers?.();stopBuzzes?.();code=roomCode;room=snapshot.data();lastQuestion=room.roundId==='waiting'?null:getState().question?.id||null;
+    stopRoom?.();stopMembers?.();stopBuzzes?.();code=roomCode;room=snapshot.data();const state=getState();lastQuestion=room.roundId!=='waiting'&&room.round===state.round&&room.mode===state.question?.mode?state.question.id:null;
     localStorage.setItem(ROOM_KEY,code);
     stopRoom=watchRoom(connection,code,snap=>{if(!snap.exists())return;room=snap.data();renderRoom();if(room.roundId!==currentRound)subscribeBuzzes(room.roundId);},error=>status(errorMessage(error)));
     stopMembers=watchMembers(connection,code,snap=>{memberRows=snap.docs.map(d=>d.data());renderMembers();},error=>toast(errorMessage(error)));
