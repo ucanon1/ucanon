@@ -12,7 +12,7 @@ try{
  await host.locator('#liveButton').click();await host.locator('#createRoomButton').click();
  await host.waitForFunction(()=>document.querySelector('#roomCodeDisplay').textContent.length===6,{},{timeout:25000});
  const code=await host.locator('#roomCodeDisplay').textContent();
- async function join(page,name,team){await page.goto(base+'join.html?room='+code+suffix);await page.locator('#playerName').fill(name);assert.equal(await page.locator('[name=team]').count(),5);await page.locator(`[name=team][value="${team}"]`).check();await page.locator('#joinButton').click();await page.locator('#buzzButton:enabled').waitFor();}
+ async function join(page,name,team){await page.goto(base+'join.html?room='+code+suffix);try{await page.locator('#playerName').waitFor();}catch(error){throw new Error(`Participant ${name}: ${await page.locator('#playerNotice').textContent()}`,{cause:error});}await page.locator('#playerName').fill(name);assert.equal(await page.locator('[name=team]').count(),5);await page.locator(`[name=team][value="${team}"]`).check();await page.locator('#joinButton').click();await page.locator('#buzzButton:enabled').waitFor();}
  await Promise.all([join(a,'민준',0),join(b,'서연',1),join(c,'하늘',4)]);
  await host.waitForFunction(()=>document.querySelector('#participantCount').textContent==='3');await host.locator('#liveDialog [data-close]').click();
  await a.locator('#buzzButton').click();await host.waitForFunction(()=>document.querySelector('#firstBuzzer').textContent.includes('민준'));
