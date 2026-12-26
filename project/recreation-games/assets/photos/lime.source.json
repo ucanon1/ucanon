@@ -1,0 +1,17 @@
+{
+  "id": "photo-lime",
+  "kind": "image",
+  "answer": "라임",
+  "category": "food",
+  "src": "./assets/photos/lime.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:7D_still_life.jpg",
+  "title": "File:7D still life.jpg",
+  "author": "Autopilot",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "A still life for comparison of the 5D with the 7D and for full frame versus crop comparison"
+}

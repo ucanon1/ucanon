@@ -1,0 +1,17 @@
+{
+  "id": "photo-iron",
+  "kind": "image",
+  "answer": "다리미",
+  "category": "home",
+  "src": "./assets/photos/iron.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Electric_steam_iron.jpg",
+  "title": "File:Electric steam iron.jpg",
+  "author": "Colin",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "A modern electric steam iron made by Russell Hobbs. Product-shot set on glass with a white background."
+}

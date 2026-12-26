@@ -1,0 +1,17 @@
+{
+  "id": "photo-monkey",
+  "kind": "image",
+  "answer": "원숭이",
+  "category": "animal",
+  "src": "./assets/photos/monkey.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:500px_photo_(188690247).jpeg",
+  "title": "File:500px photo (188690247).jpeg",
+  "author": "Chi King",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "description": "500px provided description: Untitled [#monkey ,#macaque ,#Nature ,#Animals ,#World ,#Snow monkey ,#Fauna ,#Snow Macaque]"
+}

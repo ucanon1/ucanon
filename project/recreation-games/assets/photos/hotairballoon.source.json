@@ -1,0 +1,17 @@
+{
+  "id": "photo-hotairballoon",
+  "kind": "image",
+  "answer": "열기구",
+  "category": "vehicle",
+  "src": "./assets/photos/hotairballoon.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:2006_Ojiya_balloon_festival_011.jpg",
+  "title": "File:2006 Ojiya balloon festival 011.jpg",
+  "author": "Kropsoq",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "2006 Ojiya Balloon Festival (2006年おぢや風船一揆)"
+}

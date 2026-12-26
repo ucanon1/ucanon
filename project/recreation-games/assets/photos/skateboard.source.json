@@ -1,0 +1,17 @@
+{
+  "id": "photo-skateboard",
+  "kind": "image",
+  "answer": "스케이트보드",
+  "category": "vehicle",
+  "src": "./assets/photos/skateboard.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Skateboard_upside.jpg",
+  "title": "File:Skateboard upside.jpg",
+  "author": "Cynroya",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "​技術滑板(技板)之正面/上面模樣，貼有覆蓋整個平面的砂紙貼紙(Grip tape)"
+}

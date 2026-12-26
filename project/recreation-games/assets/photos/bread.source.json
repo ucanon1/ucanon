@@ -1,0 +1,17 @@
+{
+  "id": "photo-bread",
+  "kind": "image",
+  "answer": "빵",
+  "category": "food",
+  "src": "./assets/photos/bread.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:A_loaf_of_wheat_and_rye_bread.jpg",
+  "title": "File:A loaf of wheat and rye bread.jpg",
+  "author": "Tarasna0922",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "A loaf of bread made of wheat and rye flour"
+}

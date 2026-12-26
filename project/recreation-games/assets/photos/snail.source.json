@@ -1,0 +1,17 @@
+{
+  "id": "photo-snail",
+  "kind": "image",
+  "answer": "달팽이",
+  "category": "animal",
+  "src": "./assets/photos/snail.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Garden_snail_crossing_the_sidewalk_(cropped).jpg",
+  "title": "File:Garden snail crossing the sidewalk (cropped).jpg",
+  "author": "Grendelkhan",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "A garden snail, Helix aspersa, crossing a sidewalk the morning after a rainy night."
+}

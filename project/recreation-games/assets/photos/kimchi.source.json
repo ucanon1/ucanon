@@ -1,0 +1,17 @@
+{
+  "id": "photo-kimchi",
+  "kind": "image",
+  "answer": "김치",
+  "category": "food",
+  "src": "./assets/photos/kimchi.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Kimchi-08.jpg",
+  "title": "File:Korean cuisine-Kimchi-08.jpg",
+  "author": "Jeremy Keith",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "Baechu kimchi"
+}

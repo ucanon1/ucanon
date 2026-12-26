@@ -1,0 +1,17 @@
+{
+  "id": "photo-subway",
+  "kind": "image",
+  "answer": "지하철",
+  "category": "vehicle",
+  "src": "./assets/photos/subway.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Seoul_Metro_Line_2_train_(VVVF)_arriving_at_Konkuk_Univ.jpg",
+  "title": "File:Seoul Metro Line 2 train (VVVF) arriving at Konkuk Univ.jpg",
+  "author": "Mtattrain",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Seoul Metro Line 2 Outer Circle Line train of Seoul Metro 2000-series (VVVF trainset 2x72) arriving at Konkuk Univ."
+}

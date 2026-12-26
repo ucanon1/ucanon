@@ -1,0 +1,17 @@
+{
+  "id": "photo-tent",
+  "kind": "image",
+  "answer": "텐트",
+  "category": "home",
+  "src": "./assets/photos/tent.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Camping_tent_on_tarp.jpg",
+  "title": "File:Camping tent on tarp.jpg",
+  "author": "Eden Aviv",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "Camping tent set up on a tarp in the woods"
+}

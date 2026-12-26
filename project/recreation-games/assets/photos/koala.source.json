@@ -1,0 +1,17 @@
+{
+  "id": "photo-koala",
+  "kind": "image",
+  "answer": "코알라",
+  "category": "animal",
+  "src": "./assets/photos/koala.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:A_koala_photographed_in_daytime_or_am,_in_a_tree.jpg",
+  "title": "File:A koala photographed in daytime or am, in a tree.jpg",
+  "author": "K4TSY3Y3",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "A koala in a tree at daytime or am, in a tree."
+}

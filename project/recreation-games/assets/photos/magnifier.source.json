@@ -1,0 +1,17 @@
+{
+  "id": "photo-magnifier",
+  "kind": "image",
+  "answer": "돋보기",
+  "category": "home",
+  "src": "./assets/photos/magnifier.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Magnifying_glass.jpg",
+  "title": "File:Magnifying glass.jpg",
+  "author": "Tomomarusan",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "description": "magnifying glass"
+}

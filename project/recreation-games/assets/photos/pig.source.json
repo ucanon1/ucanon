@@ -1,0 +1,17 @@
+{
+  "id": "photo-pig",
+  "kind": "image",
+  "answer": "돼지",
+  "category": "animal",
+  "src": "./assets/photos/pig.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:20150730-P7300989-HDR.jpg",
+  "title": "File:20150730-P7300989-HDR.jpg",
+  "author": "Joshuay04",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "OLYMPUS DIGITAL CAMERA"
+}

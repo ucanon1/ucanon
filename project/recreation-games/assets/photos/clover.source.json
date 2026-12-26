@@ -1,0 +1,17 @@
+{
+  "id": "photo-clover",
+  "kind": "image",
+  "answer": "클로버",
+  "category": "nature",
+  "src": "./assets/photos/clover.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Trifolium_repens_White_Clover,_Dutch_Clover_at_Thimphu_during_LGFC_-_Bhutan_2019_(2).jpg",
+  "title": "File:Trifolium repens White Clover, Dutch Clover at Thimphu during LGFC - Bhutan 2019 (2).jpg",
+  "author": "Vinayaraj",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Photos from Bhutan and Siliguri during LGFC - Bhutan 2019"
+}

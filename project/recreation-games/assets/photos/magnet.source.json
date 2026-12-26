@@ -1,0 +1,17 @@
+{
+  "id": "photo-magnet",
+  "kind": "image",
+  "answer": "자석",
+  "category": "home",
+  "src": "./assets/photos/magnet.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Horseshoe_magnet_by_Zureks.jpg",
+  "title": "File:Horseshoe magnet by Zureks.jpg",
+  "author": "Zureks",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "A horseshoe magnet sold as a toy or educational device. The North pole of the magnet is marked."
+}

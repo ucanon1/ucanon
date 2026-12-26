@@ -1,0 +1,17 @@
+{
+  "id": "photo-peanut",
+  "kind": "image",
+  "answer": "땅콩",
+  "category": "food",
+  "src": "./assets/photos/peanut.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:A_granel_(142983393).jpg",
+  "title": "File:A granel (142983393).jpg",
+  "author": "ruurmo",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "description": "cacahuete, maní, peanut, arachide, Erdnuß, cacaouette, pero en todas ellas su nombre es... díganlo ahí"
+}

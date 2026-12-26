@@ -1,0 +1,17 @@
+{
+  "id": "photo-eagle",
+  "kind": "image",
+  "answer": "독수리",
+  "category": "animal",
+  "src": "./assets/photos/eagle.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Haliaeetus_leucocephalus_-Wilson_Lake,_Minnesota,_USA-8.jpg",
+  "title": "File:Haliaeetus leucocephalus -Wilson Lake, Minnesota, USA-8.jpg",
+  "author": "Pete Markham from Loretto, USA",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "description": "A Bald Eagle perching in a tree on the edge of Ester Island, an island in the middle of Wilson Lake, Minnesota, USA."
+}

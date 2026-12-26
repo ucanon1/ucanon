@@ -1,0 +1,1570 @@
+[
+ {
+  "key": "blueberry",
+  "answer": "블루베리",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "pomegranate",
+  "answer": "석류",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "persimmon",
+  "answer": "감",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "tangerine",
+  "answer": "귤",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "melon",
+  "answer": "멜론",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "plum",
+  "answer": "자두",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "fig",
+  "answer": "무화과",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "chestnut",
+  "answer": "밤",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "walnut",
+  "answer": "호두",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "peanut",
+  "answer": "땅콩",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "almond",
+  "answer": "아몬드",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "radish",
+  "answer": "무",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "spinach",
+  "answer": "시금치",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "lettuce",
+  "answer": "상추",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "greenonion",
+  "answer": "대파",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "ginger",
+  "answer": "생강",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "paprika",
+  "answer": "파프리카",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "zucchini",
+  "answer": "애호박",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "beansprout",
+  "answer": "콩나물",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "lotusroot",
+  "answer": "연근",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "cauliflower",
+  "answer": "콜리플라워",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "asparagus",
+  "answer": "아스파라거스",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "celery",
+  "answer": "셀러리",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "lime",
+  "answer": "라임",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "grapefruit",
+  "answer": "자몽",
+  "category": "food",
+  "group": 1,
+  "reserve": false
+ },
+ {
+  "key": "jujube",
+  "answer": "대추",
+  "category": "food",
+  "group": 1,
+  "reserve": true
+ },
+ {
+  "key": "beet",
+  "answer": "비트",
+  "category": "food",
+  "group": 1,
+  "reserve": true
+ },
+ {
+  "key": "olive",
+  "answer": "올리브",
+  "category": "food",
+  "group": 1,
+  "reserve": true
+ },
+ {
+  "key": "bread",
+  "answer": "빵",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "egg",
+  "answer": "달걀",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "cheese",
+  "answer": "치즈",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "cookie",
+  "answer": "쿠키",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "pizza",
+  "answer": "피자",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "hamburger",
+  "answer": "햄버거",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "hotdog",
+  "answer": "핫도그",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "sandwich",
+  "answer": "샌드위치",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "donut",
+  "answer": "도넛",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "cake",
+  "answer": "케이크",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "icecream",
+  "answer": "아이스크림",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "chocolate",
+  "answer": "초콜릿",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "candy",
+  "answer": "사탕",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "popcorn",
+  "answer": "팝콘",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "kimbap",
+  "answer": "김밥",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "kimchi",
+  "answer": "김치",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "ramen",
+  "answer": "라면",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "tteokbokki",
+  "answer": "떡볶이",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "dumpling",
+  "answer": "만두",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "sushi",
+  "answer": "초밥",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "spaghetti",
+  "answer": "스파게티",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "pancake",
+  "answer": "팬케이크",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "waffle",
+  "answer": "와플",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "croissant",
+  "answer": "크루아상",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "sausage",
+  "answer": "소시지",
+  "category": "food",
+  "group": 2,
+  "reserve": false
+ },
+ {
+  "key": "pretzel",
+  "answer": "프레첼",
+  "category": "food",
+  "group": 2,
+  "reserve": true
+ },
+ {
+  "key": "pudding",
+  "answer": "푸딩",
+  "category": "food",
+  "group": 2,
+  "reserve": true
+ },
+ {
+  "key": "frenchfries",
+  "answer": "감자튀김",
+  "category": "food",
+  "group": 2,
+  "reserve": true
+ },
+ {
+  "key": "toothpaste",
+  "answer": "치약",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "towel",
+  "answer": "수건",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "soap",
+  "answer": "비누",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "mirror",
+  "answer": "거울",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "bathtub",
+  "answer": "욕조",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "toilet",
+  "answer": "변기",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "bucket",
+  "answer": "양동이",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "broom",
+  "answer": "빗자루",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "mop",
+  "answer": "대걸레",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "trashcan",
+  "answer": "쓰레기통",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "iron",
+  "answer": "다리미",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "hanger",
+  "answer": "옷걸이",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "clothespin",
+  "answer": "빨래집게",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "basket",
+  "answer": "바구니",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "vase",
+  "answer": "꽃병",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "lamp",
+  "answer": "램프",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "blanket",
+  "answer": "이불",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "curtain",
+  "answer": "커튼",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "carpet",
+  "answer": "카펫",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "drawer",
+  "answer": "서랍장",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "bookshelf",
+  "answer": "책장",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "desk",
+  "answer": "책상",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "table",
+  "answer": "식탁",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "bench",
+  "answer": "벤치",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "mailbox",
+  "answer": "우체통",
+  "category": "home",
+  "group": 3,
+  "reserve": false
+ },
+ {
+  "key": "flowerpot",
+  "answer": "화분",
+  "category": "home",
+  "group": 3,
+  "reserve": true
+ },
+ {
+  "key": "pictureframe",
+  "answer": "액자",
+  "category": "home",
+  "group": 3,
+  "reserve": true
+ },
+ {
+  "key": "wardrobe",
+  "answer": "옷장",
+  "category": "home",
+  "group": 3,
+  "reserve": true
+ },
+ {
+  "key": "knife",
+  "answer": "칼",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "chopsticks",
+  "answer": "젓가락",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "ladle",
+  "answer": "국자",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "fryingpan",
+  "answer": "프라이팬",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "cuttingboard",
+  "answer": "도마",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "bowl",
+  "answer": "그릇",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "bottle",
+  "answer": "병",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "can",
+  "answer": "캔",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "straw",
+  "answer": "빨대",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "toaster",
+  "answer": "토스터",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "blender",
+  "answer": "믹서",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "ricecooker",
+  "answer": "밥솥",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "eraser",
+  "answer": "지우개",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "ruler",
+  "answer": "자",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "crayon",
+  "answer": "크레파스",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "notebook",
+  "answer": "공책",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "stapler",
+  "answer": "스테이플러",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "tape",
+  "answer": "테이프",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "glue",
+  "answer": "풀",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "magnet",
+  "answer": "자석",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "magnifier",
+  "answer": "돋보기",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "screwdriver",
+  "answer": "드라이버",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "saw",
+  "answer": "톱",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "nail",
+  "answer": "못",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "wrench",
+  "answer": "스패너",
+  "category": "home",
+  "group": 4,
+  "reserve": false
+ },
+ {
+  "key": "funnel",
+  "answer": "깔때기",
+  "category": "home",
+  "group": 4,
+  "reserve": true
+ },
+ {
+  "key": "tongs",
+  "answer": "집게",
+  "category": "home",
+  "group": 4,
+  "reserve": true
+ },
+ {
+  "key": "shovel",
+  "answer": "삽",
+  "category": "home",
+  "group": 4,
+  "reserve": true
+ },
+ {
+  "key": "hat",
+  "answer": "모자",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "socks",
+  "answer": "양말",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "gloves",
+  "answer": "장갑",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "scarf",
+  "answer": "목도리",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "necktie",
+  "answer": "넥타이",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "belt",
+  "answer": "벨트",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "ring",
+  "answer": "반지",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "necklace",
+  "answer": "목걸이",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "watch",
+  "answer": "손목시계",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "button",
+  "answer": "단추",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "zipper",
+  "answer": "지퍼",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "piano",
+  "answer": "피아노",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "guitar",
+  "answer": "기타",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "violin",
+  "answer": "바이올린",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "drum",
+  "answer": "드럼",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "trumpet",
+  "answer": "트럼펫",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "flute",
+  "answer": "플루트",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "xylophone",
+  "answer": "실로폰",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "balloon",
+  "answer": "풍선",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "soccerball",
+  "answer": "축구공",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "basketball",
+  "answer": "농구공",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "kite",
+  "answer": "연",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "dice",
+  "answer": "주사위",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "yoyo",
+  "answer": "요요",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "top",
+  "answer": "팽이",
+  "category": "home",
+  "group": 5,
+  "reserve": false
+ },
+ {
+  "key": "bracelet",
+  "answer": "팔찌",
+  "category": "home",
+  "group": 5,
+  "reserve": true
+ },
+ {
+  "key": "harmonica",
+  "answer": "하모니카",
+  "category": "home",
+  "group": 5,
+  "reserve": true
+ },
+ {
+  "key": "tambourine",
+  "answer": "탬버린",
+  "category": "home",
+  "group": 5,
+  "reserve": true
+ },
+ {
+  "key": "rocket",
+  "answer": "로켓",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "taxi",
+  "answer": "택시",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "ambulance",
+  "answer": "구급차",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "firetruck",
+  "answer": "소방차",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "policecar",
+  "answer": "경찰차",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "excavator",
+  "answer": "굴착기",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "forklift",
+  "answer": "지게차",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "subway",
+  "answer": "지하철",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "tram",
+  "answer": "트램",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "sailboat",
+  "answer": "돛단배",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "submarine",
+  "answer": "잠수함",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "hotairballoon",
+  "answer": "열기구",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "cablecar",
+  "answer": "케이블카",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "scooter",
+  "answer": "킥보드",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "skateboard",
+  "answer": "스케이트보드",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "sled",
+  "answer": "썰매",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "wheelchair",
+  "answer": "휠체어",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "stroller",
+  "answer": "유모차",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "canoe",
+  "answer": "카누",
+  "category": "vehicle",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "trafficlight",
+  "answer": "신호등",
+  "category": "home",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "lighthouse",
+  "answer": "등대",
+  "category": "home",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "windmill",
+  "answer": "풍차",
+  "category": "home",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "bridge",
+  "answer": "다리",
+  "category": "home",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "tent",
+  "answer": "텐트",
+  "category": "home",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "swing",
+  "answer": "그네",
+  "category": "home",
+  "group": 6,
+  "reserve": false
+ },
+ {
+  "key": "slide",
+  "answer": "미끄럼틀",
+  "category": "home",
+  "group": 6,
+  "reserve": true
+ },
+ {
+  "key": "fountain",
+  "answer": "분수",
+  "category": "home",
+  "group": 6,
+  "reserve": true
+ },
+ {
+  "key": "well",
+  "answer": "우물",
+  "category": "home",
+  "group": 6,
+  "reserve": true
+ },
+ {
+  "key": "horse",
+  "answer": "말",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "cow",
+  "answer": "소",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "pig",
+  "answer": "돼지",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "sheep",
+  "answer": "양",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "goat",
+  "answer": "염소",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "chicken",
+  "answer": "닭",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "duck",
+  "answer": "오리",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "frog",
+  "answer": "개구리",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "butterfly",
+  "answer": "나비",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "bee",
+  "answer": "벌",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "goldfish",
+  "answer": "금붕어",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "octopus",
+  "answer": "문어",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "crab",
+  "answer": "게",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "snail",
+  "answer": "달팽이",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "dolphin",
+  "answer": "돌고래",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "monkey",
+  "answer": "원숭이",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "bear",
+  "answer": "곰",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "fox",
+  "answer": "여우",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "wolf",
+  "answer": "늑대",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "deer",
+  "answer": "사슴",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "squirrel",
+  "answer": "다람쥐",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "hedgehog",
+  "answer": "고슴도치",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "camel",
+  "answer": "낙타",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "kangaroo",
+  "answer": "캥거루",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "koala",
+  "answer": "코알라",
+  "category": "animal",
+  "group": 7,
+  "reserve": false
+ },
+ {
+  "key": "hamster",
+  "answer": "햄스터",
+  "category": "animal",
+  "group": 7,
+  "reserve": true
+ },
+ {
+  "key": "otter",
+  "answer": "수달",
+  "category": "animal",
+  "group": 7,
+  "reserve": true
+ },
+ {
+  "key": "donkey",
+  "answer": "당나귀",
+  "category": "animal",
+  "group": 7,
+  "reserve": true
+ },
+ {
+  "key": "panda",
+  "answer": "판다",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "hippo",
+  "answer": "하마",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "rhino",
+  "answer": "코뿔소",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "crocodile",
+  "answer": "악어",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "snake",
+  "answer": "뱀",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "owl",
+  "answer": "부엉이",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "eagle",
+  "answer": "독수리",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "parrot",
+  "answer": "앵무새",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "peacock",
+  "answer": "공작새",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "flamingo",
+  "answer": "홍학",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "swan",
+  "answer": "백조",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "shark",
+  "answer": "상어",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "whale",
+  "answer": "고래",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "jellyfish",
+  "answer": "해파리",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "ladybug",
+  "answer": "무당벌레",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "dragonfly",
+  "answer": "잠자리",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "ant",
+  "answer": "개미",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "spider",
+  "answer": "거미",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "squid",
+  "answer": "오징어",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "shrimp",
+  "answer": "새우",
+  "category": "animal",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "dandelion",
+  "answer": "민들레",
+  "category": "nature",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "lotus",
+  "answer": "연꽃",
+  "category": "nature",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "bamboo",
+  "answer": "대나무",
+  "category": "nature",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "clover",
+  "answer": "클로버",
+  "category": "nature",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "acorn",
+  "answer": "도토리",
+  "category": "nature",
+  "group": 8,
+  "reserve": false
+ },
+ {
+  "key": "gorilla",
+  "answer": "고릴라",
+  "category": "animal",
+  "group": 8,
+  "reserve": true
+ },
+ {
+  "key": "seal",
+  "answer": "물개",
+  "category": "animal",
+  "group": 8,
+  "reserve": true
+ },
+ {
+  "key": "moss",
+  "answer": "이끼",
+  "category": "nature",
+  "group": 8,
+  "reserve": true
+ }
+]

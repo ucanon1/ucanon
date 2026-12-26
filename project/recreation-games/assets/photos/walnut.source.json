@@ -1,0 +1,17 @@
+{
+  "id": "photo-walnut",
+  "kind": "image",
+  "answer": "호두",
+  "category": "food",
+  "src": "./assets/photos/walnut.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:3_walnuts.jpg",
+  "title": "File:3 walnuts.jpg",
+  "author": "J.Dncsn",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "3 Walnuts"
+}

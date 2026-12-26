@@ -1,0 +1,17 @@
+{
+  "id": "photo-flamingo",
+  "kind": "image",
+  "answer": "홍학",
+  "category": "animal",
+  "src": "./assets/photos/flamingo.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Flamant_rose009_thyna.jpg",
+  "title": "File:Flamant rose009 thyna.jpg",
+  "author": "El Golli Mohamed",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Flamant rose"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-lotus",
+  "kind": "image",
+  "answer": "연꽃",
+  "category": "nature",
+  "src": "./assets/photos/lotus.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Nelumno_nucifera_open_flower_-_botanic_garden_adelaide2.jpg",
+  "title": "File:Nelumno nucifera open flower - botanic garden adelaide2.jpg",
+  "author": "Peripitus",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "flower of Nelumbo nucifera at Botanic Garden, Adelaide, South Australia."
+}

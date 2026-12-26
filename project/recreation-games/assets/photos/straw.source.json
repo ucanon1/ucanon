@@ -1,0 +1,17 @@
+{
+  "id": "photo-straw",
+  "kind": "image",
+  "answer": "빨대",
+  "category": "home",
+  "src": "./assets/photos/straw.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Eight_drinking_straws_(4273846588).jpg",
+  "title": "File:Eight drinking straws (4273846588).jpg",
+  "author": "Horia Varlan from Bucharest, Romania",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "Eight long drinking straws made from plastic and having flexible heads positioned next to each other in order to look like the color gradation of the rainbow. They are standing against a white background."
+}

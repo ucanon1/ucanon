@@ -1,0 +1,17 @@
+{
+  "id": "photo-scarf",
+  "kind": "image",
+  "answer": "목도리",
+  "category": "home",
+  "src": "./assets/photos/scarf.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Small_Homemade_Knitted_Scarf_-_DPLA_-_fcde1f6bb3c41863d0b2f99f6d5379b3_(page_1).jpg",
+  "title": "File:Small Homemade Knitted Scarf - DPLA - fcde1f6bb3c41863d0b2f99f6d5379b3 (page 1).jpg",
+  "author": "Missouri Historical Society",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "Small, red homemade knitted scarf."
+}

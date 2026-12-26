@@ -1,0 +1,17 @@
+{
+  "id": "photo-basket",
+  "kind": "image",
+  "answer": "바구니",
+  "category": "home",
+  "src": "./assets/photos/basket.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Looking_inside_a_wicker_laundry_basket_in_Tuntorp,_Brastad.jpg",
+  "title": "File:Looking inside a wicker laundry basket in Tuntorp, Brastad.jpg",
+  "author": "W.carter",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "description": "The inside of a wicker laundry basket in Tuntorp, Brastad, Lysekil Municipality, Sweden."
+}

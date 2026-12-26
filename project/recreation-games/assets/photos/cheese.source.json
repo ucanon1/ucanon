@@ -1,0 +1,17 @@
+{
+  "id": "photo-cheese",
+  "kind": "image",
+  "answer": "치즈",
+  "category": "food",
+  "src": "./assets/photos/cheese.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Cheese.jpg",
+  "title": "File:Cheese.jpg",
+  "author": "Renee Comet (Photographer)",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "Title Cheese Description A single wedge of swiss cheese. Topics/Categories Food and Drink Type Color, Photo Source National Cancer Institute"
+}

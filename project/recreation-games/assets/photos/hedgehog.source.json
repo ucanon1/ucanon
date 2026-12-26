@@ -1,0 +1,17 @@
+{
+  "id": "photo-hedgehog",
+  "kind": "image",
+  "answer": "고슴도치",
+  "category": "animal",
+  "src": "./assets/photos/hedgehog.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:2010-07_je%C5%BC_(1).jpg",
+  "title": "File:2010-07 jeż (1).jpg",
+  "author": "Marek Mróz",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "description": "Jeż zachodni w województwie dolnośląskim (Polska)"
+}

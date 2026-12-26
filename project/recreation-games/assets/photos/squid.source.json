@@ -1,0 +1,17 @@
+{
+  "id": "photo-squid",
+  "kind": "image",
+  "answer": "오징어",
+  "category": "animal",
+  "src": "./assets/photos/squid.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Loligo_vulgaris.jpg",
+  "title": "File:Loligo vulgaris.jpg",
+  "author": "Hans Hillewaert",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Common squid from the Belgian continental shelf. Picture taken in the lab on board of the RV Belgica, of a live specimen to preserve colour and structure of chromophores. Mantle: length= 138 mm, width= 39 mm."
+}

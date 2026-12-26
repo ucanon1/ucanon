@@ -1,0 +1,17 @@
+{
+  "id": "photo-piano",
+  "kind": "image",
+  "answer": "피아노",
+  "category": "home",
+  "src": "./assets/photos/piano.png",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Steinway_%26_Sons_concert_grand_piano,_model_D-274,_manufactured_at_Steinway%27s_factory_in_Hamburg,_Germany.png",
+  "title": "File:Steinway & Sons concert grand piano, model D-274, manufactured at Steinway's factory in Hamburg, Germany.png",
+  "author": "Steinway & Sons, 10 Rondenbarg, Hamburg D-22525, Germany, eu.steinway.com.Steinway & Sons, 1 Steinway Place, Long Island City, New York 11105, The United States, www.steinway.com.",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Steinway & Sons concert grand piano in high polish polyester finish, model D-274 (length: 274 cm / 107.9 in, width: 156 cm / 61.4 in, weight: approx. 480 kg / 1056 lb), manufactured at Steinway's factory in Hamburg, Germany."
+}

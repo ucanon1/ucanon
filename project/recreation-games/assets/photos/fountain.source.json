@@ -1,0 +1,17 @@
+{
+  "id": "photo-fountain",
+  "kind": "image",
+  "answer": "분수",
+  "category": "home",
+  "src": "./assets/photos/fountain.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Water_jets,_John_Park_Memorial_Fountain.jpg",
+  "title": "File:Water jets, John Park Memorial Fountain.jpg",
+  "author": "Bjankuloski06",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "description": "Water jets against the sunlight. John Park Memorial Fountain, Jellcoe Park, Onehunga, Auckland."
+}

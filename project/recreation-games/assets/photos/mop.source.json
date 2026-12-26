@@ -1,0 +1,17 @@
+{
+  "id": "photo-mop",
+  "kind": "image",
+  "answer": "대걸레",
+  "category": "home",
+  "src": "./assets/photos/mop.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:A_mop_Stick.jpg",
+  "title": "File:A mop Stick.jpg",
+  "author": "Kid Keen 47",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "A mop Stick"
+}

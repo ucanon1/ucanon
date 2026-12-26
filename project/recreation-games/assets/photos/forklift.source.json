@@ -1,0 +1,17 @@
+{
+  "id": "photo-forklift",
+  "kind": "image",
+  "answer": "지게차",
+  "category": "vehicle",
+  "src": "./assets/photos/forklift.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Toyota_Forklift_in_Trondheim_Harbour.jpg",
+  "title": "File:Toyota Forklift in Trondheim Harbour.jpg",
+  "author": "Trondheim Havn from Trondheim, Norway",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "description": "Forklift lifting a pallet"
+}

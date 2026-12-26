@@ -1,0 +1,17 @@
+{
+  "id": "photo-paprika",
+  "kind": "image",
+  "answer": "파프리카",
+  "category": "food",
+  "src": "./assets/photos/paprika.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Red,_Yellow,_and_Green_bell_peppers.jpg",
+  "title": "File:Red, Yellow, and Green bell peppers.jpg",
+  "author": "Jiafei Slay Queen",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "The peppers maybe uhm... different?"
+}

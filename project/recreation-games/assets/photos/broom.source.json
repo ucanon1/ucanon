@@ -1,0 +1,17 @@
+{
+  "id": "photo-broom",
+  "kind": "image",
+  "answer": "빗자루",
+  "category": "home",
+  "src": "./assets/photos/broom.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Broom-in-C%C3%A0n-Th%C3%A0nh-Palace-01.jpg",
+  "title": "File:Hue Vietnam Broom-in-Càn-Thành-Palace-01.jpg",
+  "author": "CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Hue, Vietnam: A broom in the Càn Thành Palace within the Citadel of Huế."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-gloves",
+  "kind": "image",
+  "answer": "장갑",
+  "category": "home",
+  "src": "./assets/photos/gloves.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Two_pairs_of_mens_leather_gloves_from_Randers_Handsker.jpg",
+  "title": "File:Two pairs of mens leather gloves from Randers Handsker.jpg",
+  "author": "Toxophilus",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Two pairs of mens leather gloves from Randers Handsker"
+}

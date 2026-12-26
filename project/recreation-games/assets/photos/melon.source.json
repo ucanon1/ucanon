@@ -1,0 +1,17 @@
+{
+  "id": "photo-melon",
+  "kind": "image",
+  "answer": "멜론",
+  "category": "food",
+  "src": "./assets/photos/melon.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Cantaloupe.jpg",
+  "title": "File:Cantaloupe.jpg",
+  "author": "Renee Comet (Photographer)",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "Title Cantaloupe Description A whole melon with a slice of cantaloupe. Topics/Categories Food and Drink Type Color, Photo Source National Cancer Institute"
+}

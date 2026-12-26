@@ -1,0 +1,17 @@
+{
+  "id": "photo-donut",
+  "kind": "image",
+  "answer": "도넛",
+  "category": "food",
+  "src": "./assets/photos/donut.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Glazed_doughnut_(1330900).jpg",
+  "title": "File:Glazed doughnut (1330900).jpg",
+  "author": "Unknown authorUnknown author",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "Glazed doughnut"
+}

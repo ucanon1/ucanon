@@ -1,0 +1,17 @@
+{
+  "id": "photo-mailbox",
+  "kind": "image",
+  "answer": "우체통",
+  "category": "home",
+  "src": "./assets/photos/mailbox.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Korea_Post_2010_Mungyeong.JPG",
+  "title": "File:Korea Post 2010 Mungyeong.JPG",
+  "author": "hyolee2",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "한국의 우체통 (경북 문경시에서 촬영)"
+}

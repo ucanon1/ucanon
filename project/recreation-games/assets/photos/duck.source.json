@@ -1,0 +1,17 @@
+{
+  "id": "photo-duck",
+  "kind": "image",
+  "answer": "오리",
+  "category": "animal",
+  "src": "./assets/photos/duck.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:(MAD)_A._platyrhynchos-2.jpg",
+  "title": "File:(MAD) A. platyrhynchos-2.jpg",
+  "author": "Philmarin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Anas platyrhynchos (ánade real, azulón) - Macho nadando en el Estanque del Parque del Buen Retiro, Madrid (España)."
+}

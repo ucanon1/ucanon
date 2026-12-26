@@ -1,0 +1,17 @@
+{
+  "id": "photo-owl",
+  "kind": "image",
+  "answer": "부엉이",
+  "category": "animal",
+  "src": "./assets/photos/owl.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_winter_1.jpg",
+  "title": "File:Bubo bubo winter 1.jpg",
+  "author": "Kamil. Corrections: Piotr_J",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "Eurasian Eagle Owl (Bubo bubo), Poland"
+}

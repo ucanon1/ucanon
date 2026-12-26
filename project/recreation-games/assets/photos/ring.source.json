@@ -1,0 +1,17 @@
+{
+  "id": "photo-ring",
+  "kind": "image",
+  "answer": "반지",
+  "category": "home",
+  "src": "./assets/photos/ring.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Ad_Astra_-_gold_ring_with_diamonds.jpg",
+  "title": "File:Ad Astra - gold ring with diamonds.jpg",
+  "author": "W.carter",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Ad Astra, 18K gold ring with five diamonds; from the design series of that name. Jewelry designed and handmade by Ann-Sophie Qvarnström. With the company having closed down and me being retired, I'm releasing the copyright of some of the designs and photos of the pieces. Studio photography made in the shop/workshop of Sophies Silver (Swedish spelling), Gåseberg, Lysekil Municipality, Sweden. The piece was photographed shortly after it was made (see EXIF date)."
+}

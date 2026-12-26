@@ -1,0 +1,17 @@
+{
+  "id": "photo-kimbap",
+  "kind": "image",
+  "answer": "김밥",
+  "category": "food",
+  "src": "./assets/photos/kimbap.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:202408191835_IMG_1993.jpg",
+  "title": "File:202408191835 IMG 1993.jpg",
+  "author": "ウィ貴公子",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "ベジタブルキンパ ソナム中目黒店にて （2024年8月19日18時35分） This photo was taken with iPhone 12 Pro"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-scooter",
+  "kind": "image",
+  "answer": "킥보드",
+  "category": "vehicle",
+  "src": "./assets/photos/scooter.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Blitz_Pro_H4_Trick_Freestyle_scooter_Blue.jpg",
+  "title": "File:Blitz Pro H4 Trick Freestyle scooter Blue.jpg",
+  "author": "INDIYSK8SNAIKS",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "INDIYSK8SNAIKS EVERYDAY TRANSPORTATION"
+}

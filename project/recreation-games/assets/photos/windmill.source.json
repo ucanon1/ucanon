@@ -1,0 +1,17 @@
+{
+  "id": "photo-windmill",
+  "kind": "image",
+  "answer": "풍차",
+  "category": "home",
+  "src": "./assets/photos/windmill.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Dutch_Windmill,_Golden_Gate_Park,_San_Francisco.jpg",
+  "title": "File:Dutch Windmill, Golden Gate Park, San Francisco.jpg",
+  "author": "Hu Nhu",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Dutch Windmill, Golden Gate Park, San Francisco, California with tulips and Iceland poppies in bloom during April."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-blender",
+  "kind": "image",
+  "answer": "믹서",
+  "category": "home",
+  "src": "./assets/photos/blender.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:2023030201_KOENIC-Mixer_Hochformat_2023.jpg",
+  "title": "File:2023030201 KOENIC-Mixer Hochformat 2023.jpg",
+  "author": "VSchagow",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Püriermaschine/ Mixer von KOENIG"
+}

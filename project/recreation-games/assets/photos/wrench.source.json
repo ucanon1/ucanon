@@ -1,0 +1,17 @@
+{
+  "id": "photo-wrench",
+  "kind": "image",
+  "answer": "스패너",
+  "category": "home",
+  "src": "./assets/photos/wrench.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:A_mechanical_tool.jpg",
+  "title": "File:A mechanical tool.jpg",
+  "author": "Goodymeraj",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "A spanner, an engineering tool for tightening and loosening bolts and nuts"
+}

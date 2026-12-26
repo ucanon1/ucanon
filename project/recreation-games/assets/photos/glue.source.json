@@ -1,0 +1,17 @@
+{
+  "id": "photo-glue",
+  "kind": "image",
+  "answer": "풀",
+  "category": "home",
+  "src": "./assets/photos/glue.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:FABER-CASTELL_glue_stick.jpg",
+  "title": "File:FABER-CASTELL glue stick.jpg",
+  "author": "Nalinc3",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "This is a glue stick manufactured by FABER-CASTELL senza solventi 20g Made in Korea"
+}

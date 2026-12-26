@@ -1,0 +1,17 @@
+{
+  "id": "photo-table",
+  "kind": "image",
+  "answer": "식탁",
+  "category": "home",
+  "src": "./assets/photos/table.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Markedshallen_(Dining_table).jpg",
+  "title": "File:Markedshallen (Dining table).jpg",
+  "author": "RhinoMind",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Dining table"
+}

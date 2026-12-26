@@ -1,0 +1,17 @@
+{
+  "id": "photo-bee",
+  "kind": "image",
+  "answer": "벌",
+  "category": "animal",
+  "src": "./assets/photos/bee.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Honey_Bee_on_Gaillardia_Flower_-_Flickr_-_Swallowtail_Garden_Seeds.jpg",
+  "title": "File:Honey Bee on Gaillardia Flower - Flickr - Swallowtail Garden Seeds.jpg",
+  "author": "Swallowtail Garden Seeds from Santa Rosa, California, United States",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "Gaillardia and honeybee close-up taken on June 18th in Santa Rosa, Ca. Find exceptional gaillardia seeds at: www.swallowtailgardenseeds.com/perennials/gaillardia.html From the Swallowtail Garden Seeds collection of botanical photographs and illustrations. We hope you will enjoy these images as much as we do."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-dolphin",
+  "kind": "image",
+  "answer": "돌고래",
+  "category": "animal",
+  "src": "./assets/photos/dolphin.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:010_Atlantic_bottlenose_dolphin_jumping_at_Pelican_point_Photo_by_Giles_Laurent.jpg",
+  "title": "File:010 Atlantic bottlenose dolphin jumping at Pelican point Photo by Giles Laurent.jpg",
+  "author": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Atlantic bottlenose dolphin jumping at Pelican point, Namibia"
+}

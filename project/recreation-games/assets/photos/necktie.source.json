@@ -1,0 +1,17 @@
+{
+  "id": "photo-necktie",
+  "kind": "image",
+  "answer": "넥타이",
+  "category": "home",
+  "src": "./assets/photos/necktie.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Valentino_tie_(19).jpg",
+  "title": "File:Valentino tie (19).jpg",
+  "author": "Toxophilus",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Valentino silk tie"
+}

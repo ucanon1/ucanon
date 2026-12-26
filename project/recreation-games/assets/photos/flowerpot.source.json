@@ -1,0 +1,17 @@
+{
+  "id": "photo-flowerpot",
+  "kind": "image",
+  "answer": "화분",
+  "category": "home",
+  "src": "./assets/photos/flowerpot.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Flowerpot_at_Gamla_Strandgatan_25,_Gamlestan,_Lysekil.jpg",
+  "title": "File:Flowerpot at Gamla Strandgatan 25, Gamlestan, Lysekil.jpg",
+  "author": "W.carter",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "Pelargonium in a flowerpot made from an old hot water pot with tap at Gamla Strandgatan 25, Gamlestan, Lysekil, Sweden."
+}

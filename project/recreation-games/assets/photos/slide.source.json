@@ -1,0 +1,17 @@
+{
+  "id": "photo-slide",
+  "kind": "image",
+  "answer": "미끄럼틀",
+  "category": "home",
+  "src": "./assets/photos/slide.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Playground_Slide_Metal.jpg",
+  "title": "File:Playground Slide Metal.jpg",
+  "author": "Stilfehler",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Playground slide, metal"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-nail",
+  "kind": "image",
+  "answer": "못",
+  "category": "home",
+  "src": "./assets/photos/nail.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Clou_rouill%C3%A9_plant%C3%A9_dans_un_piquet.jpg",
+  "title": "File:Clou rouillé planté dans un piquet.jpg",
+  "author": "VerboseDreamer",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Clou rouillé, planté dans un piquet et tordu de sorte que la partie à l'air libre soit ramenée à l'horizontale. Photo prise à Grez-Doiceau."
+}

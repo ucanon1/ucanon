@@ -1,0 +1,17 @@
+{
+  "id": "photo-soap",
+  "kind": "image",
+  "answer": "비누",
+  "category": "home",
+  "src": "./assets/photos/soap.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Soap_in_blue_dish.JPG",
+  "title": "File:Soap in blue dish.JPG",
+  "author": "TheLewisRepublic",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "A white bar of soap in a light blue plastic soap dish."
+}

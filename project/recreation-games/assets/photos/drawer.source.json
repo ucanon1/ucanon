@@ -1,0 +1,17 @@
+{
+  "id": "photo-drawer",
+  "kind": "image",
+  "answer": "서랍장",
+  "category": "home",
+  "src": "./assets/photos/drawer.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Chest_of_Drawers_MET_85J_ACF3111R7.jpg",
+  "title": "File:Chest of Drawers MET 85J ACF3111R7.jpg",
+  "author": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "American; Chest of drawers; Furniture"
+}

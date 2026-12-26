@@ -1,0 +1,17 @@
+{
+  "id": "photo-screwdriver",
+  "kind": "image",
+  "answer": "드라이버",
+  "category": "home",
+  "src": "./assets/photos/screwdriver.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:09_CacciaviteTaglionero.JPG",
+  "title": "File:09 CacciaviteTaglionero.JPG",
+  "author": "Elkouriomar",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "cacciavite: attrezzo attribuito a un azione rotatoria dedicata alla manutenzione meccanica."
+}

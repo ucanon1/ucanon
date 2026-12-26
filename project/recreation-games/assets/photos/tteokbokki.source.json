@@ -1,0 +1,17 @@
+{
+  "id": "photo-tteokbokki",
+  "kind": "image",
+  "answer": "떡볶이",
+  "category": "food",
+  "src": "./assets/photos/tteokbokki.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:2020-04-09_14.48.23_%EC%97%84%EC%B2%AD%EB%82%9C%EB%96%A1%EB%B3%B6%EC%9D%B4_%EB%96%A1%EB%B3%B6%EC%9D%B4.jpg",
+  "title": "File:2020-04-09 14.48.23 엄청난떡볶이 떡볶이.jpg",
+  "author": "Choi Kwang-mo",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "Tteokbokki"
+}

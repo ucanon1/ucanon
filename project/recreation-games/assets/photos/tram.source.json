@@ -1,0 +1,17 @@
+{
+  "id": "photo-tram",
+  "kind": "image",
+  "answer": "트램",
+  "category": "vehicle",
+  "src": "./assets/photos/tram.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:C_Class_Tram,_Melbourne_-_Jan_2008.jpg",
+  "title": "File:C Class Tram, Melbourne - Jan 2008.jpg",
+  "author": "Diliff",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "description": "C class tram number 3017 at the St Vincent's Plaza stop in East Melbourne. Taken by myself with a Canon 5D and 17-40mm f/4L IS lens."
+}

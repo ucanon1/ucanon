@@ -1,0 +1,17 @@
+{
+  "id": "photo-crayon",
+  "kind": "image",
+  "answer": "크레파스",
+  "category": "home",
+  "src": "./assets/photos/crayon.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Crayons_with_colors.JPG",
+  "title": "File:Crayons with colors.JPG",
+  "author": "Ks.mini",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "കടലാസിൽ നിറമുള്ള ചിത്രങ്ങൾ നിർമ്മിക്കാനുള്ള ചായക്കട്ടികൾ"
+}

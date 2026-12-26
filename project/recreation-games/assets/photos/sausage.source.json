@@ -1,0 +1,17 @@
+{
+  "id": "photo-sausage",
+  "kind": "image",
+  "answer": "소시지",
+  "category": "food",
+  "src": "./assets/photos/sausage.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Sausages_on_a_Grill.jpg",
+  "title": "File:Sausages on a Grill.jpg",
+  "author": "Adrian Scottow from London, England",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "description": "3 sausages cooking on a grill"
+}

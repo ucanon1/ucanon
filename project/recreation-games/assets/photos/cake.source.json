@@ -1,0 +1,17 @@
+{
+  "id": "photo-cake",
+  "kind": "image",
+  "answer": "케이크",
+  "category": "food",
+  "src": "./assets/photos/cake.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:(Artisan_Pastry)_En_Dulce,_Quito_pic04.JPG",
+  "title": "File:(Artisan Pastry) En Dulce, Quito pic04.JPG",
+  "author": "David Adam Kess",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "(Artisan Pastry) En Dulce, Quito Photography by David Adam Kess"
+}

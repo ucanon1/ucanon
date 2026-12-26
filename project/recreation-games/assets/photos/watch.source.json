@@ -1,0 +1,17 @@
+{
+  "id": "photo-watch",
+  "kind": "image",
+  "answer": "손목시계",
+  "category": "home",
+  "src": "./assets/photos/watch.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Citizen_wristwatch.jpg",
+  "title": "File:Citizen wristwatch.jpg",
+  "author": "Petar Milošević",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Citizen wristwatch, front side. Stacked image."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-flute",
+  "kind": "image",
+  "answer": "플루트",
+  "category": "home",
+  "src": "./assets/photos/flute.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Flute_d%27amour.jpg",
+  "title": "File:Flute d'amour.jpg",
+  "author": "Powerhouse Museum",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "description": "Flute d'Amour, Radcliff system, Alto flute in B-flat, silver, used by John Amadio, made by Rudall Carte & Co Ltd, London, England, 1923"
+}

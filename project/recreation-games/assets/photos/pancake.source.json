@@ -1,0 +1,17 @@
+{
+  "id": "photo-pancake",
+  "kind": "image",
+  "answer": "팬케이크",
+  "category": "food",
+  "src": "./assets/photos/pancake.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Pancakes_with_Berries_(Unsplash).jpg",
+  "title": "File:Pancakes with Berries (Unsplash).jpg",
+  "author": "Herson Rodriguez hero",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "Herson Rodriguez 2016-05-25"
+}

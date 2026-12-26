@@ -1,0 +1,17 @@
+{
+  "id": "photo-firetruck",
+  "kind": "image",
+  "answer": "소방차",
+  "category": "vehicle",
+  "src": "./assets/photos/firetruck.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Dennis_F8_fire_engine_at_the_Cheshire_Show_(geograph_3004277).jpg",
+  "title": "File:Dennis F8 fire engine at the Cheshire Show (geograph 3004277).jpg",
+  "author": "Jeff Buck",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "description": "1953 Dennis fire engine at the Cheshire Show"
+}

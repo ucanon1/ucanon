@@ -1,0 +1,17 @@
+{
+  "id": "photo-submarine",
+  "kind": "image",
+  "answer": "잠수함",
+  "category": "vehicle",
+  "src": "./assets/photos/submarine.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:US_Navy_111212-N-GU530-103_The_Royal_Canadian_Navy_long-range_patrol_submarine_HMCS_Victoria_(SSK_876)_arrives_at_Naval_Base_Kitsap-Bangor_for_a_po.jpg",
+  "title": "File:US Navy 111212-N-GU530-103 The Royal Canadian Navy long-range patrol submarine HMCS Victoria (SSK 876) arrives at Naval Base Kitsap-Bangor for a po.jpg",
+  "author": "U.S. Navy photo by Lt. Ed Early",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "BANGOR, Wash. (Dec. 12, 2011) The Royal Canadian Navy long-range patrol submarine HMCS Victoria (SSK 876) arrives at Naval Base Kitsap-Bangor for a port call and routine maintenance. The visit is Victoria's first to Bangor since 2004. (U.S. Navy photo by Lt. Ed Early/Released)"
+}

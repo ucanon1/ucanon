@@ -1,0 +1,17 @@
+{
+  "id": "photo-lettuce",
+  "kind": "image",
+  "answer": "상추",
+  "category": "food",
+  "src": "./assets/photos/lettuce.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:60_Jahre_DNA_38.jpg",
+  "title": "File:60 Jahre DNA 38.jpg",
+  "author": "Hwaja Götz",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Berlin Museum of Natural History, \"Developments – 60 Years Discovery of the Structure of DNA\", salad"
+}

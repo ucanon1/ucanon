@@ -1,0 +1,17 @@
+{
+  "id": "photo-snake",
+  "kind": "image",
+  "answer": "뱀",
+  "category": "animal",
+  "src": "./assets/photos/snake.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Ahaetulla_prasina,_oriental_whipsnake_-_Kaeng_Krachan_National_Park.jpg",
+  "title": "File:Ahaetulla prasina, oriental whipsnake - Kaeng Krachan National Park.jpg",
+  "author": "www.thainationalparks.com/kaeng-krachan-national-park Thai National Parks Rushen",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "description": "Ahaetulla prasina, also known as Asian vine snake, Kaeng Krachan National Park, Thailand"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-bench",
+  "kind": "image",
+  "answer": "벤치",
+  "category": "home",
+  "src": "./assets/photos/bench.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Garden_bench_001.jpg",
+  "title": "File:Garden bench 001.jpg",
+  "author": "James F. Perry",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "description": ""
+}

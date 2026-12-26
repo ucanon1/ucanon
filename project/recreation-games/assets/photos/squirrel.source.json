@@ -1,0 +1,17 @@
+{
+  "id": "photo-squirrel",
+  "kind": "image",
+  "answer": "다람쥐",
+  "category": "animal",
+  "src": "./assets/photos/squirrel.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:0340_-_Nordkorea_2015_-_Kumgang_Gebirge_(22340275304)_(cropped).jpg",
+  "title": "File:0340 - Nordkorea 2015 - Kumgang Gebirge (22340275304) (cropped).jpg",
+  "author": "Uwe Brodrecht",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "description": "Nordkorea 2015 - Kumgang Gebirge"
+}

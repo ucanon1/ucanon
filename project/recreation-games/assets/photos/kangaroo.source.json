@@ -1,0 +1,17 @@
+{
+  "id": "photo-kangaroo",
+  "kind": "image",
+  "answer": "캥거루",
+  "category": "animal",
+  "src": "./assets/photos/kangaroo.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Black_Hill_Conservation_Park_on_27_June_2025_15.jpg",
+  "title": "File:Black Hill Conservation Park on 27 June 2025 15.jpg",
+  "author": "Yu Chu Chin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Black Hill Conservation Park on 27 June 2025."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-guitar",
+  "kind": "image",
+  "answer": "기타",
+  "category": "home",
+  "src": "./assets/photos/guitar.png",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Ibanez_Artist_noBG.png",
+  "title": "File:Ibanez Artist noBG.png",
+  "author": "NSX-Racer",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Ibanez Artist AS 200 AV semi hollowbody guitar, built April 1980 in Japan"
+}

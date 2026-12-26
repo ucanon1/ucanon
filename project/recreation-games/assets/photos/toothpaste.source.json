@@ -1,0 +1,17 @@
+{
+  "id": "photo-toothpaste",
+  "kind": "image",
+  "answer": "치약",
+  "category": "home",
+  "src": "./assets/photos/toothpaste.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Toothbrush,_Toothpaste,_Dental_Care_(571741)_(cropped).jpg",
+  "title": "File:Toothbrush, Toothpaste, Dental Care (571741) (cropped).jpg",
+  "author": "Steve Buissinne, South Africa",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "Toothbrush with toothpaste"
+}

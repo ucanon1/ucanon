@@ -1,0 +1,17 @@
+{
+  "id": "photo-trumpet",
+  "kind": "image",
+  "answer": "트럼펫",
+  "category": "home",
+  "src": "./assets/photos/trumpet.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Yamaha_Trumpet_YTR-8335LA_crop.jpg",
+  "title": "File:Yamaha Trumpet YTR-8335LA crop.jpg",
+  "author": "Yamaha Corporation",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Yamaha trumpet model YTR-8335LA in B♭ with three piston valves. This is a crop of File:Yamaha_Trumpet_YTR-8335LA.tif made to satisfy criteria for Page Preview card images, for use with trumpet Wikipedia articles."
+}

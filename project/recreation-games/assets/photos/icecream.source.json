@@ -1,0 +1,17 @@
+{
+  "id": "photo-icecream",
+  "kind": "image",
+  "answer": "아이스크림",
+  "category": "food",
+  "src": "./assets/photos/icecream.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Ice_cream_cone_-_superman_flavor.jpg",
+  "title": "File:Ice cream cone - superman flavor.jpg",
+  "author": "Ben Dominguez-Benner",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "Man holding an ice cream cone containing superman flavor ice cream. Photograph taken in Bellaire, Michigan."
+}

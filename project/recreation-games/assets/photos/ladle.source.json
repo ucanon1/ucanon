@@ -1,0 +1,17 @@
+{
+  "id": "photo-ladle",
+  "kind": "image",
+  "answer": "국자",
+  "category": "home",
+  "src": "./assets/photos/ladle.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:69_-IMG_20150811_121112.jpg",
+  "title": "File:69 -IMG 20150811 121112.jpg",
+  "author": "Susan Slater",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "ladle"
+}

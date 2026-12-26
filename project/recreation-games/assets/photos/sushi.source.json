@@ -1,0 +1,17 @@
+{
+  "id": "photo-sushi",
+  "kind": "image",
+  "answer": "초밥",
+  "category": "food",
+  "src": "./assets/photos/sushi.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Uramaki_and_nigiri_plate.jpeg",
+  "title": "File:Uramaki and nigiri plate.jpeg",
+  "author": "User:BryanDavis",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Sushi plate from Hana Zen in San Francisco CA. 2013-07-09"
+}

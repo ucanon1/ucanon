@@ -1,0 +1,17 @@
+{
+  "id": "photo-zucchini",
+  "kind": "image",
+  "answer": "애호박",
+  "category": "food",
+  "src": "./assets/photos/zucchini.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Zucchini_Erdverschmutzung-Josef_Schlaghecken.jpg",
+  "title": "File:Zucchini Erdverschmutzung-Josef Schlaghecken.jpg",
+  "author": "Schlaghecken Josef",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Zucchini fruits with such contamination should not be offered on the market."
+}

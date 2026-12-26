@@ -1,0 +1,17 @@
+{
+  "id": "photo-wolf",
+  "kind": "image",
+  "answer": "늑대",
+  "category": "animal",
+  "src": "./assets/photos/wolf.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg",
+  "title": "File:Eurasian wolf 2.jpg",
+  "author": "User:Mas3cf",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Eurasian wolf at Polar Zoo in Bardu, Norway"
+}

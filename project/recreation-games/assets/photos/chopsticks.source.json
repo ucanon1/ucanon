@@ -1,0 +1,17 @@
+{
+  "id": "photo-chopsticks",
+  "kind": "image",
+  "answer": "젓가락",
+  "category": "home",
+  "src": "./assets/photos/chopsticks.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:99_-_IMG_20150831_171710.jpg",
+  "title": "File:99 - IMG 20150831 171710.jpg",
+  "author": "Susan Slater",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "chopsticks"
+}

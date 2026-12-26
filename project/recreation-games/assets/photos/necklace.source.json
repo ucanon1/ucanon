@@ -1,0 +1,17 @@
+{
+  "id": "photo-necklace",
+  "kind": "image",
+  "answer": "목걸이",
+  "category": "home",
+  "src": "./assets/photos/necklace.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Perlas-Joyer%C3%ADa.JPG",
+  "title": "File:Perlas-Joyería.JPG",
+  "author": "Tamorlan",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "description": "Muestrario perlas"
+}

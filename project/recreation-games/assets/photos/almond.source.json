@@ -1,0 +1,17 @@
+{
+  "id": "photo-almond",
+  "kind": "image",
+  "answer": "아몬드",
+  "category": "food",
+  "src": "./assets/photos/almond.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:2020-06-10_16_35_35_Roasted_salted_almonds_from_Giant_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+  "title": "File:2020-06-10 16 35 35 Roasted salted almonds from Giant in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg",
+  "author": "Famartin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Roasted salted almonds from Giant in the Franklin Farm section of Oak Hill, Fairfax County, Virginia"
+}

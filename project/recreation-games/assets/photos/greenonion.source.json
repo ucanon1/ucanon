@@ -1,0 +1,17 @@
+{
+  "id": "photo-greenonion",
+  "kind": "image",
+  "answer": "대파",
+  "category": "food",
+  "src": "./assets/photos/greenonion.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:100_-_CIMG1604.jpg",
+  "title": "File:100 - CIMG1604.jpg",
+  "author": "Susan Slater",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "spring onion (Aust./UK), green onion/scallion (US), shallot (Australia)"
+}

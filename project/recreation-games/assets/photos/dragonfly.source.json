@@ -1,0 +1,17 @@
+{
+  "id": "photo-dragonfly",
+  "kind": "image",
+  "answer": "잠자리",
+  "category": "animal",
+  "src": "./assets/photos/dragonfly.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Red-Veined_Dragonfly_Perched_for_Prey.jpg",
+  "title": "File:Red-Veined Dragonfly Perched for Prey.jpg",
+  "author": "Patolocosi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "This live dragonfly, known as the Red Veined Dragonfly, was observed to be using the same perch over a shallow swamp area to observe and capture flying insects. He returned to the same perch after a catch. This was a second approach shot as I moved in to capture an even closer photograph. 35mm SLR fitted with an extension tube and 105mm lens. This is a digitized scan of the original 35mm Kodachrome 64 color transparency."
+}

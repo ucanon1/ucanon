@@ -1,0 +1,17 @@
+{
+  "id": "photo-parrot",
+  "kind": "image",
+  "answer": "앵무새",
+  "category": "animal",
+  "src": "./assets/photos/parrot.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Scarlet_macaw_Zoo_Karlsruhe_2025-09-01T15-12-10.jpg",
+  "title": "File:Scarlet macaw Zoo Karlsruhe 2025-09-01T15-12-10.jpg",
+  "author": "R. J. Mathar",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "description": "Scarlet macaw Zoo Karlsruhe"
+}

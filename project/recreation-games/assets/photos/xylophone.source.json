@@ -1,0 +1,17 @@
+{
+  "id": "photo-xylophone",
+  "kind": "image",
+  "answer": "실로폰",
+  "category": "home",
+  "src": "./assets/photos/xylophone.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Toy_xylophone.jpg",
+  "title": "File:Toy xylophone.jpg",
+  "author": "Frédérique Voisin-Demery from Grenoble, France",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "Xylophone - 2013-190"
+}

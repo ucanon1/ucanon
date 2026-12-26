@@ -1,0 +1,17 @@
+{
+  "id": "photo-yoyo",
+  "kind": "image",
+  "answer": "요요",
+  "category": "home",
+  "src": "./assets/photos/yoyo.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Yo-Yo-Plastic-Toy-Green.jpg",
+  "title": "File:Yo-Yo-Plastic-Toy-Green.jpg",
+  "author": "Evan-Amos",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "A green plastic yo-yo, an old fashioned toy that used a string attached to two discs that could be spun and used to perform tricks."
+}

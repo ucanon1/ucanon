@@ -1,0 +1,17 @@
+{
+  "id": "photo-sheep",
+  "kind": "image",
+  "answer": "양",
+  "category": "animal",
+  "src": "./assets/photos/sheep.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Aue_Deutsches_schwarzk%C3%B6pfiges_Fleischschaf.jpg",
+  "title": "File:Aue Deutsches schwarzköpfiges Fleischschaf.jpg",
+  "author": "4028mdk09",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Deutsches schwarzköpfiges Fleischschaf, Aue mit kupiertem Schwanz auf der ostfriesischen Nordseeinsel Juist"
+}

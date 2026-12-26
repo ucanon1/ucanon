@@ -1,0 +1,17 @@
+{
+  "id": "photo-toilet",
+  "kind": "image",
+  "answer": "변기",
+  "category": "home",
+  "src": "./assets/photos/toilet.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Valdres_videreg%C3%A5ende_skole_(secondary_school_Norway)_2025-04-09_Toalett_bad_funksjonshemmede_(toilet_bathroom_for_people_with_disabilities)_fliser_dosk%C3%A5l_armst%C3%B8tter_dob%C3%B8rste_papir_(wall_tiles_toilet_bowl_armrests_paper_towels)_D.jpg",
+  "title": "File:Valdres videregående skole (secondary school Norway) 2025-04-09 Toalett bad funksjonshemmede (toilet bathroom for people with disabilities) fliser doskål armstøtter dobørste papir (wall tiles toilet bowl armrests paper towels) D.jpg",
+  "author": "Wolfmann",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Photograph taken on April 9th, 2025, in an accessible toilet (for people with disabilities), changing, and shower room adjacent to the gymnasium/sports hall at Valdres Upper Secondary School, Norway. The facility is equipped with a toilet fitted with support arms, toilet paper and paper towel dispensers (one on a floor stand), a wall-mounted washbasin, mirror, shower unit, and a wooden bench. Additional items include waste bins, a toilet brush, and a long-handled floor squeegee. Walls are clad in white ceramic tiles."
+}

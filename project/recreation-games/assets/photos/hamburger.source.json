@@ -1,0 +1,17 @@
+{
+  "id": "photo-hamburger",
+  "kind": "image",
+  "answer": "햄버거",
+  "category": "food",
+  "src": "./assets/photos/hamburger.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Cultivated_hamburger,_2013.jpg",
+  "title": "File:Cultivated hamburger, 2013.jpg",
+  "author": "Mosa Meat",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "description": "First cultivated hamburger, 2013"
+}

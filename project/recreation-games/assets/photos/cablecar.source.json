@@ -1,0 +1,17 @@
+{
+  "id": "photo-cablecar",
+  "kind": "image",
+  "answer": "케이블카",
+  "category": "vehicle",
+  "src": "./assets/photos/cablecar.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Alanya_Gondola_20241015_%E2%80%93_2.jpg",
+  "title": "File:Alanya Gondola 20241015 – 2.jpg",
+  "author": "VynedJ",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "description": "Cabin of the Alanya Gondola."
+}

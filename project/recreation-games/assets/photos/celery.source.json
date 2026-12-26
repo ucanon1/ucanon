@@ -1,0 +1,17 @@
+{
+  "id": "photo-celery",
+  "kind": "image",
+  "answer": "셀러리",
+  "category": "food",
+  "src": "./assets/photos/celery.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Celery_(1).jpg",
+  "title": "File:Celery (1).jpg",
+  "author": "Renee Comet (Photographer)",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "Title Celery Description One stalk of raw celery with leaves. Topics/Categories Food and Drink Type Color, Photo Source National Cancer Institute"
+}

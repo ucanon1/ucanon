@@ -1,0 +1,17 @@
+{
+  "id": "photo-pizza",
+  "kind": "image",
+  "answer": "피자",
+  "category": "food",
+  "src": "./assets/photos/pizza.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Pepperoni_Pizza_from_Fellini%E2%80%99s_Pizza.jpg",
+  "title": "File:Pepperoni Pizza from Fellini’s Pizza.jpg",
+  "author": "BullDawg2021",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "description": "A large pepperoni pizza from Fellini’s Pizza in Atlanta, Georgia"
+}

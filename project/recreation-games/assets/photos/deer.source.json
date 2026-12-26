@@ -1,0 +1,17 @@
+{
+  "id": "photo-deer",
+  "kind": "image",
+  "answer": "사슴",
+  "category": "animal",
+  "src": "./assets/photos/deer.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:At_Dunham_Massey_2024_096.jpg",
+  "title": "File:At Dunham Massey 2024 096.jpg",
+  "author": "Photograph by Mike Peel (www.mikepeel.net).",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Deer at Dunham Massey"
+}

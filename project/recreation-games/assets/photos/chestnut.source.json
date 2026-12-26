@@ -1,0 +1,17 @@
+{
+  "id": "photo-chestnut",
+  "kind": "image",
+  "answer": "밤",
+  "category": "food",
+  "src": "./assets/photos/chestnut.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:American_Chestnut.JPG",
+  "title": "File:American Chestnut.JPG",
+  "author": "The original uploader was Peatcher at German Wikipedia.",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "American Chestnut Nuts with Burrs and Leaves. Photo by myself: Timothy Van Vliet 2004 from my Orchard in New Jersey"
+}

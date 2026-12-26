@@ -1,0 +1,17 @@
+{
+  "id": "photo-fox",
+  "kind": "image",
+  "answer": "여우",
+  "category": "animal",
+  "src": "./assets/photos/fox.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog.jpg",
+  "title": "File:Portrait of a red fox in Rautas fjällurskog.jpg",
+  "author": "ClaudiaTen",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Portrait of a red fox in Rautas fjällurskog nature reserve, Sweden."
+}

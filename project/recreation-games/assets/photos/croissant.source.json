@@ -1,0 +1,17 @@
+{
+  "id": "photo-croissant",
+  "kind": "image",
+  "answer": "크루아상",
+  "category": "food",
+  "src": "./assets/photos/croissant.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:00_Croissant._Yum.jpg",
+  "title": "File:00 Croissant. Yum.jpg",
+  "author": "Mark Mitchell",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "This is a picture of a Croissant."
+}

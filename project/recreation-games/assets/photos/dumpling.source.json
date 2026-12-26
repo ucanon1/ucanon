@@ -1,0 +1,17 @@
+{
+  "id": "photo-dumpling",
+  "kind": "image",
+  "answer": "만두",
+  "category": "food",
+  "src": "./assets/photos/dumpling.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Casa_Ou_-_Jiaozi_02.jpg",
+  "title": "File:Casa Ou - Jiaozi 02.jpg",
+  "author": "Francesc Fort",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Casa Ou - Jiaozi"
+}

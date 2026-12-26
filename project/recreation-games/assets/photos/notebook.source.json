@@ -1,0 +1,17 @@
+{
+  "id": "photo-notebook",
+  "kind": "image",
+  "answer": "공책",
+  "category": "home",
+  "src": "./assets/photos/notebook.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Spiral-bound_notebooks.JPG",
+  "title": "File:Spiral-bound notebooks.JPG",
+  "author": "Mk2010",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Two A7 (2.9\" X 4.1\") form factor spiral-bound notebooks on top of an A5 (5.8\" X 8.3\") form factor spiral-bound notebook."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-sandwich",
+  "kind": "image",
+  "answer": "샌드위치",
+  "category": "food",
+  "src": "./assets/photos/sandwich.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Sandwich_on_a_cutting_board.jpg",
+  "title": "File:Sandwich on a cutting board.jpg",
+  "author": "Revital Salomon",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "A sandwich made out of bread, cut into a triangle, filled with deli meat. The sandwich is on a wooden cutting board."
+}

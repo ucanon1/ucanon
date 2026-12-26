@@ -1,0 +1,17 @@
+{
+  "id": "photo-horse",
+  "kind": "image",
+  "answer": "말",
+  "category": "animal",
+  "src": "./assets/photos/horse.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Horse_posing_in_the_grass.jpg",
+  "title": "File:Horse posing in the grass.jpg",
+  "author": "Joselodos",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "Horse posing in the grass"
+}

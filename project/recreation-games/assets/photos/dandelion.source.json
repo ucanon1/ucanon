@@ -1,0 +1,17 @@
+{
+  "id": "photo-dandelion",
+  "kind": "image",
+  "answer": "민들레",
+  "category": "nature",
+  "src": "./assets/photos/dandelion.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Dandelion_Flower_close_up.jpg",
+  "title": "File:Dandelion Flower close up.jpg",
+  "author": "Sanjay Acharya",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Close up macro image of a Dandelion (Taraxacum officinale) flower. Hand-held photographed with focus stacking"
+}

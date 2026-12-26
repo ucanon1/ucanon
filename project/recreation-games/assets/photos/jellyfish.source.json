@@ -1,0 +1,17 @@
+{
+  "id": "photo-jellyfish",
+  "kind": "image",
+  "answer": "해파리",
+  "category": "animal",
+  "src": "./assets/photos/jellyfish.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Jellyfish_in_a_tank.jpg",
+  "title": "File:Jellyfish in a tank.jpg",
+  "author": "Mtheletter",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Photo taken at the Vancouver aquarium of 2 jellyfish swimming in a tank"
+}

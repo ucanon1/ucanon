@@ -1,0 +1,17 @@
+{
+  "id": "photo-hippo",
+  "kind": "image",
+  "answer": "하마",
+  "category": "animal",
+  "src": "./assets/photos/hippo.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Hipop%C3%B3tamo_(Hippopotamus_amphibius),_parque_nacional_de_Chobe,_Botsuana,_2018-07-28,_DD_82.jpg",
+  "title": "File:Hipopótamo (Hippopotamus amphibius), parque nacional de Chobe, Botsuana, 2018-07-28, DD 82.jpg",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Hippopotamus (Hippopotamus amphibius) with a Western Cattle Egret (Ardea ibis), Chobe National Park, Botswana."
+}

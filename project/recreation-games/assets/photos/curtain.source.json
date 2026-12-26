@@ -1,0 +1,17 @@
+{
+  "id": "photo-curtain",
+  "kind": "image",
+  "answer": "커튼",
+  "category": "home",
+  "src": "./assets/photos/curtain.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Windows_Curtains_Tbilisi_(Unsplash).jpg",
+  "title": "File:Windows Curtains Tbilisi (Unsplash).jpg",
+  "author": "Orlova Maria orlovamaria",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "Tbilisi, Georgia"
+}

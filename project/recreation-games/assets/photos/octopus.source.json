@@ -1,0 +1,17 @@
+{
+  "id": "photo-octopus",
+  "kind": "image",
+  "answer": "문어",
+  "category": "animal",
+  "src": "./assets/photos/octopus.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:2025-04-12_12_12_23_A_Giant_Pacific_Octopus_at_the_Adventure_Aquarium_in_Camden,_Camden_County,_New_Jersey.jpg",
+  "title": "File:2025-04-12 12 12 23 A Giant Pacific Octopus at the Adventure Aquarium in Camden, Camden County, New Jersey.jpg",
+  "author": "Famartin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "A Giant Pacific Octopus at the Adventure Aquarium in Camden, Camden County, New Jersey"
+}

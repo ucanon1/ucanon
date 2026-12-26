@@ -1,0 +1,17 @@
+{
+  "id": "photo-vase",
+  "kind": "image",
+  "answer": "꽃병",
+  "category": "home",
+  "src": "./assets/photos/vase.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Vase_of_Flowers_and_Refraction.jpg",
+  "title": "File:Vase of Flowers and Refraction.jpg",
+  "author": "MsFrazzle",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "This is a vase of flowers with outdoor trees and sky refracted, then reflected on the table."
+}

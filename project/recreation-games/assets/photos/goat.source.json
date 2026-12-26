@@ -1,0 +1,17 @@
+{
+  "id": "photo-goat",
+  "kind": "image",
+  "answer": "염소",
+  "category": "animal",
+  "src": "./assets/photos/goat.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Domestic_goat_002.jpg",
+  "title": "File:Domestic goat 002.jpg",
+  "author": "Jairo S. Feris Delgado (ia:User:Jasef)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "Domestic goat."
+}

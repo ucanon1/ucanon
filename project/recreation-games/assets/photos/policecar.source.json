@@ -1,0 +1,17 @@
+{
+  "id": "photo-policecar",
+  "kind": "image",
+  "answer": "경찰차",
+  "category": "vehicle",
+  "src": "./assets/photos/policecar.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Police_Car_Bulgaria_Sofia_IMG_0379.jpg",
+  "title": "File:Police Car Bulgaria Sofia IMG 0379.jpg",
+  "author": "Apostel8",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "Police Car Bulgaria Sofia 2"
+}

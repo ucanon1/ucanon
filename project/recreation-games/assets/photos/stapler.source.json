@@ -1,0 +1,17 @@
+{
+  "id": "photo-stapler",
+  "kind": "image",
+  "answer": "스테이플러",
+  "category": "home",
+  "src": "./assets/photos/stapler.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:A_green_stapler.jpg",
+  "title": "File:A green stapler.jpg",
+  "author": "Jiafei Slay Queen",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "Used my new flashlight to take photographs of things."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-fig",
+  "kind": "image",
+  "answer": "무화과",
+  "category": "food",
+  "src": "./assets/photos/fig.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Fresh_Figs_(156741031).jpeg",
+  "title": "File:Fresh Figs (156741031).jpeg",
+  "author": "Marie Clémence Feldman",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "description": "500px provided description: Fresh figs, blue platter, distressed table [#tree ,#fruit ,#organic ,#figs ,#fig ,#France]"
+}

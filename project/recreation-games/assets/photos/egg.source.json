@@ -1,0 +1,17 @@
+{
+  "id": "photo-egg",
+  "kind": "image",
+  "answer": "달걀",
+  "category": "food",
+  "src": "./assets/photos/egg.png",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:A_brown_chicken_egg_on_white_background.png",
+  "title": "File:A brown chicken egg on white background.png",
+  "author": "Leo219",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "This image features a single brown chicken egg placed on a white surface, casting a soft shadow to the lower right."
+}

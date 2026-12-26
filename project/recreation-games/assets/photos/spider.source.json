@@ -1,0 +1,17 @@
+{
+  "id": "photo-spider",
+  "kind": "image",
+  "answer": "거미",
+  "category": "animal",
+  "src": "./assets/photos/spider.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Araneus_diadematus_MHNT_Femelle_Fronton.jpg",
+  "title": "File:Araneus diadematus MHNT Femelle Fronton.jpg",
+  "author": "Didier Descouens",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "European garden spider"
+}

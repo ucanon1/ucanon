@@ -1,0 +1,17 @@
+{
+  "id": "photo-ladybug",
+  "kind": "image",
+  "answer": "무당벌레",
+  "category": "animal",
+  "src": "./assets/photos/ladybug.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:P1170487_Coccinella_septempunctata.jpg",
+  "title": "File:P1170487 Coccinella septempunctata.jpg",
+  "author": "Darius Baužys",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "description": "The seven-spot ladybird (Coccinella septempunctata). Taken in Vilnius, Lithuania"
+}

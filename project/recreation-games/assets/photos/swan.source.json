@@ -1,0 +1,17 @@
+{
+  "id": "photo-swan",
+  "kind": "image",
+  "answer": "백조",
+  "category": "animal",
+  "src": "./assets/photos/swan.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:093_Wild_Mute_swan_at_Lake_Geneva_during_sunset_Photo_by_Giles_Laurent.jpg",
+  "title": "File:093 Wild Mute swan at Lake Geneva during sunset Photo by Giles Laurent.jpg",
+  "author": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Sun setting behind a wild mute swan at Lake Geneva"
+}

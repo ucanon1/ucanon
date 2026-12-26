@@ -1,0 +1,17 @@
+{
+  "id": "photo-knife",
+  "kind": "image",
+  "answer": "칼",
+  "category": "home",
+  "src": "./assets/photos/knife.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:2020_No%C5%BCe_kuchenne_Gerlach.jpg",
+  "title": "File:2020 Noże kuchenne Gerlach.jpg",
+  "author": "Jacek Halicki",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Gerlach kitchen knives"
+}

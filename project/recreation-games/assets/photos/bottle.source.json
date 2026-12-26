@@ -1,0 +1,17 @@
+{
+  "id": "photo-bottle",
+  "kind": "image",
+  "answer": "병",
+  "category": "home",
+  "src": "./assets/photos/bottle.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Beer_bottles_2018_G1.jpg",
+  "title": "File:Beer bottles 2018 G1.jpg",
+  "author": "George Chernilevsky",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "Beer bottles of different colors. From left to right: brown 0.5 l, yellow-green 0.5 l, green 0.4 l, blue 0.46 l."
+}

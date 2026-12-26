@@ -1,0 +1,1202 @@
+[
+ {
+  "key": "blueberry",
+  "answer": "블루베리",
+  "category": "food",
+  "subject": "a small cluster of blueberries"
+ },
+ {
+  "key": "pomegranate",
+  "answer": "석류",
+  "category": "food",
+  "subject": "a pomegranate with one cut wedge showing red seeds"
+ },
+ {
+  "key": "persimmon",
+  "answer": "감",
+  "category": "food",
+  "subject": "an orange persimmon with its green calyx"
+ },
+ {
+  "key": "tangerine",
+  "answer": "귤",
+  "category": "food",
+  "subject": "a tangerine with a leaf"
+ },
+ {
+  "key": "melon",
+  "answer": "멜론",
+  "category": "food",
+  "subject": "a netted green melon"
+ },
+ {
+  "key": "plum",
+  "answer": "자두",
+  "category": "food",
+  "subject": "a purple plum"
+ },
+ {
+  "key": "fig",
+  "answer": "무화과",
+  "category": "food",
+  "subject": "a fig with one half cut open"
+ },
+ {
+  "key": "chestnut",
+  "answer": "밤",
+  "category": "food",
+  "subject": "a brown chestnut with its spiky burr"
+ },
+ {
+  "key": "walnut",
+  "answer": "호두",
+  "category": "food",
+  "subject": "a walnut in its shell"
+ },
+ {
+  "key": "peanut",
+  "answer": "땅콩",
+  "category": "food",
+  "subject": "a peanut in its shell"
+ },
+ {
+  "key": "almond",
+  "answer": "아몬드",
+  "category": "food",
+  "subject": "a few almonds"
+ },
+ {
+  "key": "radish",
+  "answer": "무",
+  "category": "food",
+  "subject": "a white Korean radish with green leaves"
+ },
+ {
+  "key": "spinach",
+  "answer": "시금치",
+  "category": "food",
+  "subject": "a bunch of spinach"
+ },
+ {
+  "key": "lettuce",
+  "answer": "상추",
+  "category": "food",
+  "subject": "a head of lettuce"
+ },
+ {
+  "key": "greenonion",
+  "answer": "대파",
+  "category": "food",
+  "subject": "a bundle of green onions"
+ },
+ {
+  "key": "ginger",
+  "answer": "생강",
+  "category": "food",
+  "subject": "a ginger root"
+ },
+ {
+  "key": "paprika",
+  "answer": "파프리카",
+  "category": "food",
+  "subject": "a yellow bell pepper"
+ },
+ {
+  "key": "zucchini",
+  "answer": "애호박",
+  "category": "food",
+  "subject": "a green zucchini"
+ },
+ {
+  "key": "lotusroot",
+  "answer": "연근",
+  "category": "food",
+  "subject": "a lotus root with a sliced round showing holes"
+ },
+ {
+  "key": "cauliflower",
+  "answer": "콜리플라워",
+  "category": "food",
+  "subject": "a cauliflower"
+ },
+ {
+  "key": "asparagus",
+  "answer": "아스파라거스",
+  "category": "food",
+  "subject": "a bundle of asparagus"
+ },
+ {
+  "key": "celery",
+  "answer": "셀러리",
+  "category": "food",
+  "subject": "a celery stalk bunch"
+ },
+ {
+  "key": "lime",
+  "answer": "라임",
+  "category": "food",
+  "subject": "a lime with a cut half"
+ },
+ {
+  "key": "grapefruit",
+  "answer": "자몽",
+  "category": "food",
+  "subject": "a grapefruit with a cut pink half"
+ },
+ {
+  "key": "pumpkin",
+  "answer": "호박",
+  "category": "food",
+  "subject": "an orange pumpkin"
+ },
+ {
+  "key": "cabbage",
+  "answer": "양배추",
+  "category": "food",
+  "subject": "a green cabbage"
+ },
+ {
+  "key": "pea",
+  "answer": "완두콩",
+  "category": "food",
+  "subject": "an open pea pod with peas"
+ },
+ {
+  "key": "sweetpotato",
+  "answer": "고구마",
+  "category": "food",
+  "subject": "a purple-skinned sweet potato"
+ },
+ {
+  "key": "pizza",
+  "answer": "피자",
+  "category": "food",
+  "subject": "a whole round pizza with one slice pulled out"
+ },
+ {
+  "key": "hamburger",
+  "answer": "햄버거",
+  "category": "food",
+  "subject": "a hamburger"
+ },
+ {
+  "key": "hotdog",
+  "answer": "핫도그",
+  "category": "food",
+  "subject": "a hot dog in a bun"
+ },
+ {
+  "key": "sandwich",
+  "answer": "샌드위치",
+  "category": "food",
+  "subject": "a triangle sandwich"
+ },
+ {
+  "key": "donut",
+  "answer": "도넛",
+  "category": "food",
+  "subject": "a pink glazed donut with sprinkles"
+ },
+ {
+  "key": "cake",
+  "answer": "케이크",
+  "category": "food",
+  "subject": "a round strawberry cream cake"
+ },
+ {
+  "key": "icecream",
+  "answer": "아이스크림",
+  "category": "food",
+  "subject": "an ice cream cone"
+ },
+ {
+  "key": "chocolate",
+  "answer": "초콜릿",
+  "category": "food",
+  "subject": "a chocolate bar with one corner unwrapped and no lettering"
+ },
+ {
+  "key": "candy",
+  "answer": "사탕",
+  "category": "food",
+  "subject": "a wrapped candy and a lollipop"
+ },
+ {
+  "key": "popcorn",
+  "answer": "팝콘",
+  "category": "food",
+  "subject": "a striped bucket of popcorn with no lettering"
+ },
+ {
+  "key": "kimbap",
+  "answer": "김밥",
+  "category": "food",
+  "subject": "a roll of Korean kimbap with sliced pieces"
+ },
+ {
+  "key": "kimchi",
+  "answer": "김치",
+  "category": "food",
+  "subject": "a bowl of Korean napa cabbage kimchi"
+ },
+ {
+  "key": "ramen",
+  "answer": "라면",
+  "category": "food",
+  "subject": "a bowl of ramen noodles"
+ },
+ {
+  "key": "tteokbokki",
+  "answer": "떡볶이",
+  "category": "food",
+  "subject": "a bowl of Korean tteokbokki rice cakes in red sauce"
+ },
+ {
+  "key": "dumpling",
+  "answer": "만두",
+  "category": "food",
+  "subject": "a few dumplings in a bamboo steamer"
+ },
+ {
+  "key": "sushi",
+  "answer": "초밥",
+  "category": "food",
+  "subject": "a pair of nigiri sushi"
+ },
+ {
+  "key": "spaghetti",
+  "answer": "스파게티",
+  "category": "food",
+  "subject": "a plate of spaghetti with tomato sauce"
+ },
+ {
+  "key": "pancake",
+  "answer": "팬케이크",
+  "category": "food",
+  "subject": "a stack of pancakes with butter"
+ },
+ {
+  "key": "waffle",
+  "answer": "와플",
+  "category": "food",
+  "subject": "a square waffle"
+ },
+ {
+  "key": "croissant",
+  "answer": "크루아상",
+  "category": "food",
+  "subject": "a croissant"
+ },
+ {
+  "key": "sausage",
+  "answer": "소시지",
+  "category": "food",
+  "subject": "a string of sausages"
+ },
+ {
+  "key": "toothpaste",
+  "answer": "치약",
+  "category": "home",
+  "subject": "a toothpaste tube with no lettering"
+ },
+ {
+  "key": "towel",
+  "answer": "수건",
+  "category": "home",
+  "subject": "a folded towel"
+ },
+ {
+  "key": "mirror",
+  "answer": "거울",
+  "category": "home",
+  "subject": "a hand mirror"
+ },
+ {
+  "key": "bathtub",
+  "answer": "욕조",
+  "category": "home",
+  "subject": "a bathtub"
+ },
+ {
+  "key": "broom",
+  "answer": "빗자루",
+  "category": "home",
+  "subject": "a broom"
+ },
+ {
+  "key": "mop",
+  "answer": "대걸레",
+  "category": "home",
+  "subject": "a mop"
+ },
+ {
+  "key": "trashcan",
+  "answer": "쓰레기통",
+  "category": "home",
+  "subject": "a pedal trash can"
+ },
+ {
+  "key": "iron",
+  "answer": "다리미",
+  "category": "home",
+  "subject": "a clothes iron"
+ },
+ {
+  "key": "hanger",
+  "answer": "옷걸이",
+  "category": "home",
+  "subject": "a clothes hanger"
+ },
+ {
+  "key": "clothespin",
+  "answer": "빨래집게",
+  "category": "home",
+  "subject": "a wooden clothespin"
+ },
+ {
+  "key": "basket",
+  "answer": "바구니",
+  "category": "home",
+  "subject": "a woven basket"
+ },
+ {
+  "key": "vase",
+  "answer": "꽃병",
+  "category": "home",
+  "subject": "a vase with flowers"
+ },
+ {
+  "key": "lamp",
+  "answer": "램프",
+  "category": "home",
+  "subject": "a desk lamp"
+ },
+ {
+  "key": "blanket",
+  "answer": "이불",
+  "category": "home",
+  "subject": "a folded quilted blanket"
+ },
+ {
+  "key": "curtain",
+  "answer": "커튼",
+  "category": "home",
+  "subject": "a pair of window curtains on a rod"
+ },
+ {
+  "key": "drawer",
+  "answer": "서랍장",
+  "category": "home",
+  "subject": "a chest of drawers"
+ },
+ {
+  "key": "bookshelf",
+  "answer": "책장",
+  "category": "home",
+  "subject": "a bookshelf with books"
+ },
+ {
+  "key": "desk",
+  "answer": "책상",
+  "category": "home",
+  "subject": "a study desk"
+ },
+ {
+  "key": "table",
+  "answer": "식탁",
+  "category": "home",
+  "subject": "a dining table"
+ },
+ {
+  "key": "bench",
+  "answer": "벤치",
+  "category": "home",
+  "subject": "a park bench"
+ },
+ {
+  "key": "mailbox",
+  "answer": "우체통",
+  "category": "home",
+  "subject": "a red post box"
+ },
+ {
+  "key": "knife",
+  "answer": "칼",
+  "category": "home",
+  "subject": "a kitchen knife"
+ },
+ {
+  "key": "chopsticks",
+  "answer": "젓가락",
+  "category": "home",
+  "subject": "a pair of chopsticks"
+ },
+ {
+  "key": "ladle",
+  "answer": "국자",
+  "category": "home",
+  "subject": "a soup ladle"
+ },
+ {
+  "key": "fryingpan",
+  "answer": "프라이팬",
+  "category": "home",
+  "subject": "a frying pan"
+ },
+ {
+  "key": "cuttingboard",
+  "answer": "도마",
+  "category": "home",
+  "subject": "a wooden cutting board"
+ },
+ {
+  "key": "bowl",
+  "answer": "그릇",
+  "category": "home",
+  "subject": "a ceramic bowl"
+ },
+ {
+  "key": "bottle",
+  "answer": "병",
+  "category": "home",
+  "subject": "a glass bottle"
+ },
+ {
+  "key": "can",
+  "answer": "캔",
+  "category": "home",
+  "subject": "a drink can with no lettering"
+ },
+ {
+  "key": "straw",
+  "answer": "빨대",
+  "category": "home",
+  "subject": "a striped drinking straw in a cup"
+ },
+ {
+  "key": "toaster",
+  "answer": "토스터",
+  "category": "home",
+  "subject": "a toaster with two slices of toast"
+ },
+ {
+  "key": "blender",
+  "answer": "믹서",
+  "category": "home",
+  "subject": "a kitchen blender"
+ },
+ {
+  "key": "ricecooker",
+  "answer": "밥솥",
+  "category": "home",
+  "subject": "an electric rice cooker"
+ },
+ {
+  "key": "eraser",
+  "answer": "지우개",
+  "category": "home",
+  "subject": "a pencil eraser"
+ },
+ {
+  "key": "ruler",
+  "answer": "자",
+  "category": "home",
+  "subject": "a ruler with tick marks"
+ },
+ {
+  "key": "crayon",
+  "answer": "크레파스",
+  "category": "home",
+  "subject": "a few crayons"
+ },
+ {
+  "key": "notebook",
+  "answer": "공책",
+  "category": "home",
+  "subject": "a spiral notebook"
+ },
+ {
+  "key": "stapler",
+  "answer": "스테이플러",
+  "category": "home",
+  "subject": "a stapler"
+ },
+ {
+  "key": "tape",
+  "answer": "테이프",
+  "category": "home",
+  "subject": "a tape dispenser with a roll of tape"
+ },
+ {
+  "key": "glue",
+  "answer": "풀",
+  "category": "home",
+  "subject": "a glue stick"
+ },
+ {
+  "key": "magnet",
+  "answer": "자석",
+  "category": "home",
+  "subject": "a red horseshoe magnet"
+ },
+ {
+  "key": "magnifier",
+  "answer": "돋보기",
+  "category": "home",
+  "subject": "a magnifying glass"
+ },
+ {
+  "key": "screwdriver",
+  "answer": "드라이버",
+  "category": "home",
+  "subject": "a screwdriver"
+ },
+ {
+  "key": "saw",
+  "answer": "톱",
+  "category": "home",
+  "subject": "a hand saw"
+ },
+ {
+  "key": "nail",
+  "answer": "못",
+  "category": "home",
+  "subject": "a steel nail"
+ },
+ {
+  "key": "wrench",
+  "answer": "스패너",
+  "category": "home",
+  "subject": "a wrench"
+ },
+ {
+  "key": "scarf",
+  "answer": "목도리",
+  "category": "home",
+  "subject": "a knitted scarf"
+ },
+ {
+  "key": "necktie",
+  "answer": "넥타이",
+  "category": "home",
+  "subject": "a necktie"
+ },
+ {
+  "key": "belt",
+  "answer": "벨트",
+  "category": "home",
+  "subject": "a leather belt"
+ },
+ {
+  "key": "ring",
+  "answer": "반지",
+  "category": "home",
+  "subject": "a gold ring with a gem"
+ },
+ {
+  "key": "necklace",
+  "answer": "목걸이",
+  "category": "home",
+  "subject": "a pendant necklace"
+ },
+ {
+  "key": "button",
+  "answer": "단추",
+  "category": "home",
+  "subject": "a four-hole button"
+ },
+ {
+  "key": "zipper",
+  "answer": "지퍼",
+  "category": "home",
+  "subject": "a zipper"
+ },
+ {
+  "key": "piano",
+  "answer": "피아노",
+  "category": "home",
+  "subject": "a grand piano"
+ },
+ {
+  "key": "guitar",
+  "answer": "기타",
+  "category": "home",
+  "subject": "an acoustic guitar"
+ },
+ {
+  "key": "violin",
+  "answer": "바이올린",
+  "category": "home",
+  "subject": "a violin with bow"
+ },
+ {
+  "key": "drum",
+  "answer": "드럼",
+  "category": "home",
+  "subject": "a snare drum with drumsticks"
+ },
+ {
+  "key": "trumpet",
+  "answer": "트럼펫",
+  "category": "home",
+  "subject": "a trumpet"
+ },
+ {
+  "key": "flute",
+  "answer": "플루트",
+  "category": "home",
+  "subject": "a flute"
+ },
+ {
+  "key": "xylophone",
+  "answer": "실로폰",
+  "category": "home",
+  "subject": "a colorful xylophone with mallets"
+ },
+ {
+  "key": "basketball",
+  "answer": "농구공",
+  "category": "home",
+  "subject": "a basketball"
+ },
+ {
+  "key": "kite",
+  "answer": "연",
+  "category": "home",
+  "subject": "a diamond kite with a tail"
+ },
+ {
+  "key": "dice",
+  "answer": "주사위",
+  "category": "home",
+  "subject": "a pair of dice"
+ },
+ {
+  "key": "yoyo",
+  "answer": "요요",
+  "category": "home",
+  "subject": "a yo-yo"
+ },
+ {
+  "key": "top",
+  "answer": "팽이",
+  "category": "home",
+  "subject": "a spinning top"
+ },
+ {
+  "key": "fridge",
+  "answer": "냉장고",
+  "category": "home",
+  "subject": "a refrigerator"
+ },
+ {
+  "key": "microwave",
+  "answer": "전자레인지",
+  "category": "home",
+  "subject": "a microwave oven"
+ },
+ {
+  "key": "washer",
+  "answer": "세탁기",
+  "category": "home",
+  "subject": "a front-loading washing machine"
+ },
+ {
+  "key": "vacuum",
+  "answer": "청소기",
+  "category": "home",
+  "subject": "a vacuum cleaner"
+ },
+ {
+  "key": "calculator",
+  "answer": "계산기",
+  "category": "home",
+  "subject": "a calculator"
+ },
+ {
+  "key": "fork",
+  "answer": "포크",
+  "category": "home",
+  "subject": "a fork"
+ },
+ {
+  "key": "pot",
+  "answer": "냄비",
+  "category": "home",
+  "subject": "a cooking pot with lid"
+ },
+ {
+  "key": "plate",
+  "answer": "접시",
+  "category": "home",
+  "subject": "a dinner plate"
+ },
+ {
+  "key": "pillow",
+  "answer": "베개",
+  "category": "home",
+  "subject": "a pillow"
+ },
+ {
+  "key": "sofa",
+  "answer": "소파",
+  "category": "home",
+  "subject": "a sofa"
+ },
+ {
+  "key": "stairs",
+  "answer": "계단",
+  "category": "home",
+  "subject": "a short staircase"
+ },
+ {
+  "key": "trafficlight",
+  "answer": "신호등",
+  "category": "home",
+  "subject": "a traffic light"
+ },
+ {
+  "key": "lighthouse",
+  "answer": "등대",
+  "category": "home",
+  "subject": "a lighthouse"
+ },
+ {
+  "key": "windmill",
+  "answer": "풍차",
+  "category": "home",
+  "subject": "a windmill"
+ },
+ {
+  "key": "bridge",
+  "answer": "다리",
+  "category": "home",
+  "subject": "an arched bridge"
+ },
+ {
+  "key": "tent",
+  "answer": "텐트",
+  "category": "home",
+  "subject": "a camping tent"
+ },
+ {
+  "key": "swing",
+  "answer": "그네",
+  "category": "home",
+  "subject": "a playground swing"
+ },
+ {
+  "key": "taxi",
+  "answer": "택시",
+  "category": "vehicle",
+  "subject": "a yellow taxi with no lettering"
+ },
+ {
+  "key": "ambulance",
+  "answer": "구급차",
+  "category": "vehicle",
+  "subject": "an ambulance with no lettering"
+ },
+ {
+  "key": "firetruck",
+  "answer": "소방차",
+  "category": "vehicle",
+  "subject": "a fire truck"
+ },
+ {
+  "key": "policecar",
+  "answer": "경찰차",
+  "category": "vehicle",
+  "subject": "a police car with no lettering"
+ },
+ {
+  "key": "excavator",
+  "answer": "굴착기",
+  "category": "vehicle",
+  "subject": "an excavator"
+ },
+ {
+  "key": "forklift",
+  "answer": "지게차",
+  "category": "vehicle",
+  "subject": "a forklift"
+ },
+ {
+  "key": "subway",
+  "answer": "지하철",
+  "category": "vehicle",
+  "subject": "a subway train car"
+ },
+ {
+  "key": "tram",
+  "answer": "트램",
+  "category": "vehicle",
+  "subject": "a tram"
+ },
+ {
+  "key": "sailboat",
+  "answer": "돛단배",
+  "category": "vehicle",
+  "subject": "a sailboat"
+ },
+ {
+  "key": "submarine",
+  "answer": "잠수함",
+  "category": "vehicle",
+  "subject": "a submarine"
+ },
+ {
+  "key": "hotairballoon",
+  "answer": "열기구",
+  "category": "vehicle",
+  "subject": "a hot air balloon"
+ },
+ {
+  "key": "cablecar",
+  "answer": "케이블카",
+  "category": "vehicle",
+  "subject": "a cable car gondola"
+ },
+ {
+  "key": "scooter",
+  "answer": "킥보드",
+  "category": "vehicle",
+  "subject": "a kick scooter"
+ },
+ {
+  "key": "skateboard",
+  "answer": "스케이트보드",
+  "category": "vehicle",
+  "subject": "a skateboard"
+ },
+ {
+  "key": "sled",
+  "answer": "썰매",
+  "category": "vehicle",
+  "subject": "a wooden sled"
+ },
+ {
+  "key": "wheelchair",
+  "answer": "휠체어",
+  "category": "vehicle",
+  "subject": "a wheelchair"
+ },
+ {
+  "key": "stroller",
+  "answer": "유모차",
+  "category": "vehicle",
+  "subject": "a baby stroller"
+ },
+ {
+  "key": "canoe",
+  "answer": "카누",
+  "category": "vehicle",
+  "subject": "a canoe with a paddle"
+ },
+ {
+  "key": "cow",
+  "answer": "소",
+  "category": "animal",
+  "subject": "a cow"
+ },
+ {
+  "key": "pig",
+  "answer": "돼지",
+  "category": "animal",
+  "subject": "a pig"
+ },
+ {
+  "key": "sheep",
+  "answer": "양",
+  "category": "animal",
+  "subject": "a sheep"
+ },
+ {
+  "key": "goat",
+  "answer": "염소",
+  "category": "animal",
+  "subject": "a goat"
+ },
+ {
+  "key": "chicken",
+  "answer": "닭",
+  "category": "animal",
+  "subject": "a hen"
+ },
+ {
+  "key": "goldfish",
+  "answer": "금붕어",
+  "category": "animal",
+  "subject": "a goldfish"
+ },
+ {
+  "key": "monkey",
+  "answer": "원숭이",
+  "category": "animal",
+  "subject": "a monkey"
+ },
+ {
+  "key": "bear",
+  "answer": "곰",
+  "category": "animal",
+  "subject": "a brown bear"
+ },
+ {
+  "key": "fox",
+  "answer": "여우",
+  "category": "animal",
+  "subject": "a red fox"
+ },
+ {
+  "key": "wolf",
+  "answer": "늑대",
+  "category": "animal",
+  "subject": "a gray wolf"
+ },
+ {
+  "key": "deer",
+  "answer": "사슴",
+  "category": "animal",
+  "subject": "a deer with antlers"
+ },
+ {
+  "key": "squirrel",
+  "answer": "다람쥐",
+  "category": "animal",
+  "subject": "a squirrel"
+ },
+ {
+  "key": "hedgehog",
+  "answer": "고슴도치",
+  "category": "animal",
+  "subject": "a hedgehog"
+ },
+ {
+  "key": "camel",
+  "answer": "낙타",
+  "category": "animal",
+  "subject": "a camel"
+ },
+ {
+  "key": "kangaroo",
+  "answer": "캥거루",
+  "category": "animal",
+  "subject": "a kangaroo"
+ },
+ {
+  "key": "koala",
+  "answer": "코알라",
+  "category": "animal",
+  "subject": "a koala"
+ },
+ {
+  "key": "panda",
+  "answer": "판다",
+  "category": "animal",
+  "subject": "a giant panda"
+ },
+ {
+  "key": "hippo",
+  "answer": "하마",
+  "category": "animal",
+  "subject": "a hippopotamus"
+ },
+ {
+  "key": "rhino",
+  "answer": "코뿔소",
+  "category": "animal",
+  "subject": "a rhinoceros"
+ },
+ {
+  "key": "crocodile",
+  "answer": "악어",
+  "category": "animal",
+  "subject": "a crocodile"
+ },
+ {
+  "key": "snake",
+  "answer": "뱀",
+  "category": "animal",
+  "subject": "a coiled green snake"
+ },
+ {
+  "key": "owl",
+  "answer": "부엉이",
+  "category": "animal",
+  "subject": "an owl"
+ },
+ {
+  "key": "eagle",
+  "answer": "독수리",
+  "category": "animal",
+  "subject": "an eagle"
+ },
+ {
+  "key": "parrot",
+  "answer": "앵무새",
+  "category": "animal",
+  "subject": "a red macaw parrot"
+ },
+ {
+  "key": "peacock",
+  "answer": "공작새",
+  "category": "animal",
+  "subject": "a peacock with open tail"
+ },
+ {
+  "key": "flamingo",
+  "answer": "홍학",
+  "category": "animal",
+  "subject": "a flamingo"
+ },
+ {
+  "key": "swan",
+  "answer": "백조",
+  "category": "animal",
+  "subject": "a swan"
+ },
+ {
+  "key": "shark",
+  "answer": "상어",
+  "category": "animal",
+  "subject": "a shark"
+ },
+ {
+  "key": "whale",
+  "answer": "고래",
+  "category": "animal",
+  "subject": "a blue whale"
+ },
+ {
+  "key": "jellyfish",
+  "answer": "해파리",
+  "category": "animal",
+  "subject": "a jellyfish"
+ },
+ {
+  "key": "ladybug",
+  "answer": "무당벌레",
+  "category": "animal",
+  "subject": "a ladybug"
+ },
+ {
+  "key": "dragonfly",
+  "answer": "잠자리",
+  "category": "animal",
+  "subject": "a dragonfly"
+ },
+ {
+  "key": "ant",
+  "answer": "개미",
+  "category": "animal",
+  "subject": "an ant"
+ },
+ {
+  "key": "spider",
+  "answer": "거미",
+  "category": "animal",
+  "subject": "a friendly-looking spider"
+ },
+ {
+  "key": "squid",
+  "answer": "오징어",
+  "category": "animal",
+  "subject": "a squid"
+ },
+ {
+  "key": "shrimp",
+  "answer": "새우",
+  "category": "animal",
+  "subject": "a shrimp"
+ },
+ {
+  "key": "dandelion",
+  "answer": "민들레",
+  "category": "nature",
+  "subject": "a dandelion flower with a seed head"
+ },
+ {
+  "key": "lotus",
+  "answer": "연꽃",
+  "category": "nature",
+  "subject": "a pink lotus flower"
+ },
+ {
+  "key": "bamboo",
+  "answer": "대나무",
+  "category": "nature",
+  "subject": "bamboo stalks with leaves"
+ },
+ {
+  "key": "clover",
+  "answer": "클로버",
+  "category": "nature",
+  "subject": "a four-leaf clover"
+ },
+ {
+  "key": "acorn",
+  "answer": "도토리",
+  "category": "nature",
+  "subject": "an acorn"
+ },
+ {
+  "key": "rose",
+  "answer": "장미",
+  "category": "nature",
+  "subject": "a red rose"
+ },
+ {
+  "key": "sunflower",
+  "answer": "해바라기",
+  "category": "nature",
+  "subject": "a sunflower"
+ },
+ {
+  "key": "tulip",
+  "answer": "튤립",
+  "category": "nature",
+  "subject": "a tulip"
+ },
+ {
+  "key": "cactus",
+  "answer": "선인장",
+  "category": "nature",
+  "subject": "a cactus in a pot"
+ },
+ {
+  "key": "pine",
+  "answer": "소나무",
+  "category": "nature",
+  "subject": "a pine tree"
+ },
+ {
+  "key": "maple",
+  "answer": "단풍",
+  "category": "nature",
+  "subject": "a red maple leaf"
+ },
+ {
+  "key": "seashell",
+  "answer": "조개",
+  "category": "nature",
+  "subject": "a scallop seashell"
+ },
+ {
+  "key": "starfish",
+  "answer": "불가사리",
+  "category": "nature",
+  "subject": "a starfish"
+ },
+ {
+  "key": "coral",
+  "answer": "산호",
+  "category": "nature",
+  "subject": "a branch of coral"
+ },
+ {
+  "key": "pinecone",
+  "answer": "솔방울",
+  "category": "nature",
+  "subject": "a pine cone"
+ }
+]

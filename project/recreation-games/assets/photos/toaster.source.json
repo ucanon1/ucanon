@@ -1,0 +1,17 @@
+{
+  "id": "photo-toaster",
+  "kind": "image",
+  "answer": "토스터",
+  "category": "home",
+  "src": "./assets/photos/toaster.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Bread_sticking_out_of_toaster.jpg",
+  "title": "File:Bread sticking out of toaster.jpg",
+  "author": "Kansattica",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "description": "Slice of white \"hawaiian-style\" bread sticking out of a cheap red toaster."
+}

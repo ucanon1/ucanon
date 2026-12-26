@@ -1,0 +1,17 @@
+{
+  "id": "photo-bookshelf",
+  "kind": "image",
+  "answer": "책장",
+  "category": "home",
+  "src": "./assets/photos/bookshelf.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Part_of_a_bookshelf_containing_books_by_ancient_philosophers_(1.1).jpg",
+  "title": "File:Part of a bookshelf containing books by ancient philosophers (1.1).jpg",
+  "author": "Roman Eisele",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Part of my bookshelf containing books by ancient philosophers (mostly Plato and Aristotle) and some Greek dictionaries and grammars.Also a sample photo for the Zeiss Loxia 85mm F2.4 lens. Brightness and colours have been adjusted a bit and the usual sharpening has been applied, but the distortion has been preserved (to show its amount) and no additional CA removal was done."
+}

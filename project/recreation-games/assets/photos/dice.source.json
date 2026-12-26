@@ -1,0 +1,17 @@
+{
+  "id": "photo-dice",
+  "kind": "image",
+  "answer": "주사위",
+  "category": "home",
+  "src": "./assets/photos/dice.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Red_Casino-Style_Die.jpg",
+  "title": "File:Red Casino-Style Die.jpg",
+  "author": "Anemonemma",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Red Casino-Style Die on a white background, with the 5, 3, and 1 sides visible"
+}

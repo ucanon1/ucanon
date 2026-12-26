@@ -1,0 +1,17 @@
+{
+  "id": "photo-chocolate",
+  "kind": "image",
+  "answer": "초콜릿",
+  "category": "food",
+  "src": "./assets/photos/chocolate.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:2019-11-28_14_28_05_An_unwrapped_bar_of_Gertrude_Hawk_Chocolates_Milk_Chocolate_Caramel_in_the_Parkway_Village_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+  "title": "File:2019-11-28 14 28 05 An unwrapped bar of Gertrude Hawk Chocolates Milk Chocolate Caramel in the Parkway Village section of Ewing Township, Mercer County, New Jersey.jpg",
+  "author": "Famartin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "An unwrapped bar of Gertrude Hawk Chocolates Milk Chocolate Caramel in the Parkway Village section of Ewing Township, Mercer County, New Jersey"
+}

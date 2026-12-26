@@ -1,0 +1,17 @@
+{
+  "id": "photo-fryingpan",
+  "kind": "image",
+  "answer": "프라이팬",
+  "category": "home",
+  "src": "./assets/photos/fryingpan.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Frying_pan_with_black_handle.jpg",
+  "title": "File:Frying pan with black handle.jpg",
+  "author": "User:Lcarsdata",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "A red frying pan with a black handle."
+}

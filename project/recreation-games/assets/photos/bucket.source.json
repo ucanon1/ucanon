@@ -1,0 +1,17 @@
+{
+  "id": "photo-bucket",
+  "kind": "image",
+  "answer": "양동이",
+  "category": "home",
+  "src": "./assets/photos/bucket.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:One_red_bucket.jpg",
+  "title": "File:One red bucket.jpg",
+  "author": "DracoEssentialis",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "description": "A red plastic bucket"
+}

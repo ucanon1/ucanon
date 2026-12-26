@@ -1,0 +1,17 @@
+{
+  "id": "photo-spinach",
+  "kind": "image",
+  "answer": "시금치",
+  "category": "food",
+  "src": "./assets/photos/spinach.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Cal_Mart_spinach_bun_(33511606462).jpg",
+  "title": "File:Cal Mart spinach bun (33511606462).jpg",
+  "author": "Willis Lam",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "description": "March 26th is National Spinach Day!"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-frog",
+  "kind": "image",
+  "answer": "개구리",
+  "category": "animal",
+  "src": "./assets/photos/frog.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Northern_Green_Frog_-_Tewksbury,_NJ.jpg",
+  "title": "File:Northern Green Frog - Tewksbury, NJ.jpg",
+  "author": "Contrabaroness",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "The Northern Green Frog, a subspecies of the Green Frog, on a moss bed next to a pond in Tewksbury Township, New Jersey."
+}

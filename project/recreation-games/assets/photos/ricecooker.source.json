@@ -1,0 +1,17 @@
+{
+  "id": "photo-ricecooker",
+  "kind": "image",
+  "answer": "밥솥",
+  "category": "home",
+  "src": "./assets/photos/ricecooker.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:20151008_%EC%B5%9C%EA%B4%91%EB%AA%A8_SONY_DSC-RX10_DSC03777_20151024.JPG",
+  "title": "File:20151008 최광모 SONY DSC-RX10 DSC03777 20151024.JPG",
+  "author": "최광모",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "SONY DSC-RX10. Choe Kwangmo."
+}

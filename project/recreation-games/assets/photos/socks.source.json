@@ -1,0 +1,17 @@
+{
+  "id": "photo-socks",
+  "kind": "image",
+  "answer": "양말",
+  "category": "home",
+  "src": "./assets/photos/socks.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Villased_sokid,_STM_1998.jpg",
+  "title": "File:Villased sokid, STM 1998.jpg",
+  "author": "Venemaa; Petseri rajoon, Põrste küla; valmistaja: Helü, Linda; fotograaf: Tuul, Toomas",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "Varrastel kootud sokid on silmuskoes sibulakoorepruuni ja sinise triibulised, villasest lõngast. Säär soonikkoes, kand topeltkoes ja tugevdusniidiga."
+}

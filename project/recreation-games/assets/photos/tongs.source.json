@@ -1,0 +1,17 @@
+{
+  "id": "photo-tongs",
+  "kind": "image",
+  "answer": "집게",
+  "category": "home",
+  "src": "./assets/photos/tongs.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Cucina_036.jpg",
+  "title": "File:Cucina 036.jpg",
+  "author": "Kagor",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "кухонне начиння: кухонні щипці"
+}

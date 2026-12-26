@@ -1,0 +1,17 @@
+{
+  "id": "photo-bamboo",
+  "kind": "image",
+  "answer": "대나무",
+  "category": "nature",
+  "src": "./assets/photos/bamboo.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Bamboo_Forest,_Arashiyama,_Kyoto,_Japan.jpg",
+  "title": "File:Bamboo Forest, Arashiyama, Kyoto, Japan.jpg",
+  "author": "Basile Morin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Bamboo Forest, Arashiyama, Kyoto, Japan. Focus stacking from 6 pictures (long exposure photography)."
+}

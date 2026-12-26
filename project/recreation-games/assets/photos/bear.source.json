@@ -1,0 +1,17 @@
+{
+  "id": "photo-bear",
+  "kind": "image",
+  "answer": "곰",
+  "category": "animal",
+  "src": "./assets/photos/bear.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg",
+  "title": "File:Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg",
+  "author": "Robert F. Tobler",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "A Kamchatka Brown Bear near Dvuhyurtochnoe taken on July 23rd, 2015."
+}

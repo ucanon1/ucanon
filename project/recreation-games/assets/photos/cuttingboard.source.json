@@ -1,0 +1,17 @@
+{
+  "id": "photo-cuttingboard",
+  "kind": "image",
+  "answer": "도마",
+  "category": "home",
+  "src": "./assets/photos/cuttingboard.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Wooden_cutting_board_2017.jpg",
+  "title": "File:Wooden cutting board 2017.jpg",
+  "author": "Fructibus",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "Wooden cutting board"
+}

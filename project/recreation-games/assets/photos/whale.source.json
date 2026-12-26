@@ -1,0 +1,17 @@
+{
+  "id": "photo-whale",
+  "kind": "image",
+  "answer": "고래",
+  "category": "animal",
+  "src": "./assets/photos/whale.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Humpback_Whale_Breaching_in_Hervey_Bay,_Alaska.jpg",
+  "title": "File:Humpback Whale Breaching in Hervey Bay, Alaska.jpg",
+  "author": "NPS / Kaitlin Thoreson",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "Breaching is one of the visually exciting cetacean surfacing behaviour with the entire body of the whale being airborne for a few seconds before thundering into the waters spraying all around."
+}

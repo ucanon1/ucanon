@@ -1,0 +1,17 @@
+{
+  "id": "photo-kite",
+  "kind": "image",
+  "answer": "연",
+  "category": "home",
+  "src": "./assets/photos/kite.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Aufsteigender_Drache_01.jpg",
+  "title": "File:Aufsteigender Drache 01.jpg",
+  "author": "Huhu Uet",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "description": "Aufsteigender Drachen beim Neujahrsfliegen in Tornesch"
+}

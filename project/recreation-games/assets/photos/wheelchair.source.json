@@ -1,0 +1,17 @@
+{
+  "id": "photo-wheelchair",
+  "kind": "image",
+  "answer": "휠체어",
+  "category": "vehicle",
+  "src": "./assets/photos/wheelchair.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Medline_F-1_manual_wheelchair_2.JPG",
+  "title": "File:Medline F-1 manual wheelchair 2.JPG",
+  "author": "Stephen B Calvert Clariosophic",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Medline F-1 lightweight manual wheelchair with removable desk-length arm rests. Removal foot rests are not shown"
+}

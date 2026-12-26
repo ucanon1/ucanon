@@ -1,0 +1,17 @@
+{
+  "id": "photo-panda",
+  "kind": "image",
+  "answer": "판다",
+  "category": "animal",
+  "src": "./assets/photos/panda.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG",
+  "title": "File:Grosser Panda.JPG",
+  "author": "J. Patrick Fischer",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Giant Panda at Ocean Park Hong Kong"
+}

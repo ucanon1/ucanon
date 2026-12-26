@@ -1,0 +1,17 @@
+{
+  "id": "photo-peacock",
+  "kind": "image",
+  "answer": "공작새",
+  "category": "animal",
+  "src": "./assets/photos/peacock.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Paonroue.JPG",
+  "title": "File:Paonroue.JPG",
+  "author": "Jebulon",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "A Peafowl flaring his feathers."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-popcorn",
+  "kind": "image",
+  "answer": "팝콘",
+  "category": "food",
+  "src": "./assets/photos/popcorn.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:104_365_Popcorn_(3520531694).jpg",
+  "title": "File:104 365 Popcorn (3520531694).jpg",
+  "author": "jon collier from waltham, ma, usa",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "description": "104/365 : Popcorn"
+}

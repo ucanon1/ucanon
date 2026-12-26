@@ -1,0 +1,17 @@
+{
+  "id": "photo-shark",
+  "kind": "image",
+  "answer": "상어",
+  "category": "animal",
+  "src": "./assets/photos/shark.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Guadalupe_Island_Great_White_Shark_Underwater.jpg",
+  "title": "File:Guadalupe Island Great White Shark Underwater.jpg",
+  "author": "Sharkcrew",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Great White Shark chasing prey underwater"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-rhino",
+  "kind": "image",
+  "answer": "코뿔소",
+  "category": "animal",
+  "src": "./assets/photos/rhino.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg",
+  "title": "File:109 Male White rhinoceros walking in the Kalahari Desert of Namibia Photo by Giles Laurent.jpg",
+  "author": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Male White rhinoceros walking in the Kalahari Desert of Namibia"
+}

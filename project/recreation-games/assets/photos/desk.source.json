@@ -1,0 +1,17 @@
+{
+  "id": "photo-desk",
+  "kind": "image",
+  "answer": "책상",
+  "category": "home",
+  "src": "./assets/photos/desk.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Inlaid_writing_desk_(23169045765).jpg",
+  "title": "File:Inlaid writing desk (23169045765).jpg",
+  "author": "Thomas Quine",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "Schloss Oranienburg"
+}

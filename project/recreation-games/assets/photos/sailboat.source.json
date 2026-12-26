@@ -1,0 +1,17 @@
+{
+  "id": "photo-sailboat",
+  "kind": "image",
+  "answer": "돛단배",
+  "category": "vehicle",
+  "src": "./assets/photos/sailboat.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Catalina_34_Mark_II_sailboat_Vagabond_5765.jpg",
+  "title": "File:Catalina 34 Mark II sailboat Vagabond 5765.jpg",
+  "author": "Ahunt",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "A Catalina 34 Mark II sailboat named Vagabond."
+}

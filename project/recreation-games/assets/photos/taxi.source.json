@@ -1,0 +1,17 @@
+{
+  "id": "photo-taxi",
+  "kind": "image",
+  "answer": "택시",
+  "category": "vehicle",
+  "src": "./assets/photos/taxi.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Yellow_Cab_taxi_Memphis_TN_001.jpg",
+  "title": "File:Yellow Cab taxi Memphis TN 001.jpg",
+  "author": "Thomas R Machnitzki (thomas@machnitzki.com)",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "description": "Taxis in Memphis, Tennessee. Yellow Cab"
+}

@@ -1,0 +1,1202 @@
+[
+ {
+  "key": "chick",
+  "answer": "병아리",
+  "category": "animal",
+  "prompt": "baby chicks peeping"
+ },
+ {
+  "key": "whale",
+  "answer": "고래",
+  "category": "animal",
+  "prompt": "a humpback whale singing underwater"
+ },
+ {
+  "key": "bear",
+  "answer": "곰",
+  "category": "animal",
+  "prompt": "a bear growling and roaring"
+ },
+ {
+  "key": "fox",
+  "answer": "여우",
+  "category": "animal",
+  "prompt": "a red fox barking and screaming at night"
+ },
+ {
+  "key": "hyena",
+  "answer": "하이에나",
+  "category": "animal",
+  "prompt": "a hyena laughing"
+ },
+ {
+  "key": "gorilla",
+  "answer": "고릴라",
+  "category": "animal",
+  "prompt": "a gorilla grunting and beating its chest"
+ },
+ {
+  "key": "chimpanzee",
+  "answer": "침팬지",
+  "category": "animal",
+  "prompt": "a chimpanzee hooting and screeching"
+ },
+ {
+  "key": "camel",
+  "answer": "낙타",
+  "category": "animal",
+  "prompt": "a camel groaning"
+ },
+ {
+  "key": "hippo",
+  "answer": "하마",
+  "category": "animal",
+  "prompt": "a hippopotamus honking and grunting"
+ },
+ {
+  "key": "leopard",
+  "answer": "표범",
+  "category": "animal",
+  "prompt": "a leopard sawing growl"
+ },
+ {
+  "key": "rattlesnake",
+  "answer": "방울뱀",
+  "category": "animal",
+  "prompt": "a rattlesnake rattling its tail"
+ },
+ {
+  "key": "snake",
+  "answer": "뱀",
+  "category": "animal",
+  "prompt": "a snake hissing"
+ },
+ {
+  "key": "crocodile",
+  "answer": "악어",
+  "category": "animal",
+  "prompt": "a crocodile hissing and bellowing"
+ },
+ {
+  "key": "squirrel",
+  "answer": "다람쥐",
+  "category": "animal",
+  "prompt": "a squirrel chattering and chirping"
+ },
+ {
+  "key": "rat",
+  "answer": "생쥐",
+  "category": "animal",
+  "prompt": "a small mouse squeaking"
+ },
+ {
+  "key": "bat",
+  "answer": "박쥐",
+  "category": "animal",
+  "prompt": "bats squeaking and fluttering wings in a cave"
+ },
+ {
+  "key": "deer",
+  "answer": "사슴",
+  "category": "animal",
+  "prompt": "a deer stag bellowing"
+ },
+ {
+  "key": "buffalo",
+  "answer": "물소",
+  "category": "animal",
+  "prompt": "a water buffalo lowing and snorting"
+ },
+ {
+  "key": "llama",
+  "answer": "라마",
+  "category": "animal",
+  "prompt": "a llama humming and bleating"
+ },
+ {
+  "key": "boar",
+  "answer": "멧돼지",
+  "category": "animal",
+  "prompt": "a wild boar grunting and snorting"
+ },
+ {
+  "key": "raccoon",
+  "answer": "너구리",
+  "category": "animal",
+  "prompt": "a raccoon chittering"
+ },
+ {
+  "key": "otter",
+  "answer": "수달",
+  "category": "animal",
+  "prompt": "an otter squeaking and chirping"
+ },
+ {
+  "key": "sealion",
+  "answer": "바다사자",
+  "category": "animal",
+  "prompt": "sea lions barking loudly on a pier"
+ },
+ {
+  "key": "walrus",
+  "answer": "바다코끼리",
+  "category": "animal",
+  "prompt": "a walrus bellowing"
+ },
+ {
+  "key": "penguin",
+  "answer": "펭귄",
+  "category": "animal",
+  "prompt": "a colony of penguins braying"
+ },
+ {
+  "key": "parrot",
+  "answer": "앵무새",
+  "category": "animal",
+  "prompt": "a parrot squawking"
+ },
+ {
+  "key": "magpie",
+  "answer": "까치",
+  "category": "animal",
+  "prompt": "a magpie chattering"
+ },
+ {
+  "key": "swallow",
+  "answer": "제비",
+  "category": "animal",
+  "prompt": "swallows twittering"
+ },
+ {
+  "key": "swan",
+  "answer": "백조",
+  "category": "animal",
+  "prompt": "a swan honking and trumpeting"
+ },
+ {
+  "key": "crane",
+  "answer": "두루미",
+  "category": "animal",
+  "prompt": "cranes trumpeting calls"
+ },
+ {
+  "key": "hawk",
+  "answer": "매",
+  "category": "animal",
+  "prompt": "a hawk screeching"
+ },
+ {
+  "key": "pheasant",
+  "answer": "꿩",
+  "category": "animal",
+  "prompt": "a pheasant crowing call with wing flaps"
+ },
+ {
+  "key": "quail",
+  "answer": "메추라기",
+  "category": "animal",
+  "prompt": "a quail calling"
+ },
+ {
+  "key": "fly",
+  "answer": "파리",
+  "category": "animal",
+  "prompt": "a housefly buzzing around"
+ },
+ {
+  "key": "grasshopper",
+  "answer": "메뚜기",
+  "category": "animal",
+  "prompt": "a grasshopper chirping in a field"
+ },
+ {
+  "key": "katydid",
+  "answer": "여치",
+  "category": "animal",
+  "prompt": "loud bush cricket insect chirping zit-zit-zit in summer grass, close microphone"
+ },
+ {
+  "key": "toad",
+  "answer": "두꺼비",
+  "category": "animal",
+  "prompt": "a toad trilling"
+ },
+ {
+  "key": "canary",
+  "answer": "카나리아",
+  "category": "animal",
+  "prompt": "a canary singing"
+ },
+ {
+  "key": "oriole",
+  "answer": "꾀꼬리",
+  "category": "animal",
+  "prompt": "an oriole whistling a melodic song"
+ },
+ {
+  "key": "lark",
+  "answer": "종달새",
+  "category": "animal",
+  "prompt": "a skylark singing continuously"
+ },
+ {
+  "key": "piano",
+  "answer": "피아노",
+  "category": "music",
+  "prompt": "a piano playing a short simple melody"
+ },
+ {
+  "key": "guitar",
+  "answer": "기타",
+  "category": "music",
+  "prompt": "an acoustic guitar strumming chords"
+ },
+ {
+  "key": "violin",
+  "answer": "바이올린",
+  "category": "music",
+  "prompt": "a solo violin playing a short melody"
+ },
+ {
+  "key": "cello",
+  "answer": "첼로",
+  "category": "music",
+  "prompt": "a solo cello playing slow low notes"
+ },
+ {
+  "key": "drum",
+  "answer": "드럼",
+  "category": "music",
+  "prompt": "a drum kit playing a beat with a fill"
+ },
+ {
+  "key": "trumpet",
+  "answer": "트럼펫",
+  "category": "music",
+  "prompt": "a trumpet playing a fanfare"
+ },
+ {
+  "key": "flute",
+  "answer": "플루트",
+  "category": "music",
+  "prompt": "a flute playing a gentle melody"
+ },
+ {
+  "key": "saxophone",
+  "answer": "색소폰",
+  "category": "music",
+  "prompt": "a saxophone playing a jazzy phrase"
+ },
+ {
+  "key": "harmonica",
+  "answer": "하모니카",
+  "category": "music",
+  "prompt": "a harmonica playing a tune"
+ },
+ {
+  "key": "xylophone",
+  "answer": "실로폰",
+  "category": "music",
+  "prompt": "a xylophone playing a scale up and down"
+ },
+ {
+  "key": "tambourine",
+  "answer": "탬버린",
+  "category": "music",
+  "prompt": "a tambourine being shaken and hit"
+ },
+ {
+  "key": "castanets",
+  "answer": "캐스터네츠",
+  "category": "music",
+  "prompt": "castanets clicking a rhythm"
+ },
+ {
+  "key": "triangle",
+  "answer": "트라이앵글",
+  "category": "music",
+  "prompt": "a musical triangle ringing several times"
+ },
+ {
+  "key": "cymbals",
+  "answer": "심벌즈",
+  "category": "music",
+  "prompt": "a pair of crash cymbals clashing"
+ },
+ {
+  "key": "recorder",
+  "answer": "리코더",
+  "category": "music",
+  "prompt": "a school recorder playing a simple tune"
+ },
+ {
+  "key": "ocarina",
+  "answer": "오카리나",
+  "category": "music",
+  "prompt": "an ocarina playing a soft melody"
+ },
+ {
+  "key": "ukulele",
+  "answer": "우쿨렐레",
+  "category": "music",
+  "prompt": "a ukulele strumming a cheerful rhythm"
+ },
+ {
+  "key": "harp",
+  "answer": "하프",
+  "category": "music",
+  "prompt": "a harp playing glissandos"
+ },
+ {
+  "key": "organ",
+  "answer": "오르간",
+  "category": "music",
+  "prompt": "a church pipe organ playing chords"
+ },
+ {
+  "key": "accordion",
+  "answer": "아코디언",
+  "category": "music",
+  "prompt": "an accordion playing a folk tune"
+ },
+ {
+  "key": "clarinet",
+  "answer": "클라리넷",
+  "category": "music",
+  "prompt": "a clarinet playing a melody"
+ },
+ {
+  "key": "trombone",
+  "answer": "트롬본",
+  "category": "music",
+  "prompt": "a trombone playing slides"
+ },
+ {
+  "key": "tuba",
+  "answer": "튜바",
+  "category": "music",
+  "prompt": "a tuba playing low oom-pah notes"
+ },
+ {
+  "key": "banjo",
+  "answer": "밴조",
+  "category": "music",
+  "prompt": "a banjo picking a fast tune"
+ },
+ {
+  "key": "bagpipe",
+  "answer": "백파이프",
+  "category": "music",
+  "prompt": "bagpipes playing with drone"
+ },
+ {
+  "key": "janggu",
+  "answer": "장구",
+  "category": "music",
+  "prompt": "a Korean janggu hourglass drum playing a traditional rhythm"
+ },
+ {
+  "key": "jing",
+  "answer": "징",
+  "category": "music",
+  "prompt": "a large Korean gong struck and resonating"
+ },
+ {
+  "key": "kkwaenggwari",
+  "answer": "꽹과리",
+  "category": "music",
+  "prompt": "a small Korean brass hand gong playing a fast bright rhythm"
+ },
+ {
+  "key": "gayageum",
+  "answer": "가야금",
+  "category": "music",
+  "prompt": "a Korean gayageum zither plucked melody"
+ },
+ {
+  "key": "buk",
+  "answer": "북",
+  "category": "music",
+  "prompt": "a large barrel drum beaten slowly with deep booms"
+ },
+ {
+  "key": "bell",
+  "answer": "종",
+  "category": "music",
+  "prompt": "a large bronze temple or church bell tolling"
+ },
+ {
+  "key": "musicbox",
+  "answer": "오르골",
+  "category": "music",
+  "prompt": "a wind-up music box playing a lullaby"
+ },
+ {
+  "key": "electricguitar",
+  "answer": "일렉기타",
+  "category": "music",
+  "prompt": "a distorted electric guitar riff"
+ },
+ {
+  "key": "timpani",
+  "answer": "팀파니",
+  "category": "music",
+  "prompt": "timpani kettle drums rolling"
+ },
+ {
+  "key": "maracas",
+  "answer": "마라카스",
+  "category": "music",
+  "prompt": "maracas shaking a rhythm"
+ },
+ {
+  "key": "hail",
+  "answer": "우박",
+  "category": "nature",
+  "prompt": "hailstones pelting a roof and ground"
+ },
+ {
+  "key": "blizzard",
+  "answer": "눈보라",
+  "category": "nature",
+  "prompt": "a howling blizzard snowstorm"
+ },
+ {
+  "key": "typhoon",
+  "answer": "태풍",
+  "category": "nature",
+  "prompt": "a violent typhoon with roaring wind and lashing rain"
+ },
+ {
+  "key": "volcano",
+  "answer": "화산",
+  "category": "nature",
+  "prompt": "a volcano erupting with deep rumbling explosions"
+ },
+ {
+  "key": "earthquake",
+  "answer": "지진",
+  "category": "nature",
+  "prompt": "an earthquake rumbling with rattling objects"
+ },
+ {
+  "key": "avalanche",
+  "answer": "눈사태",
+  "category": "nature",
+  "prompt": "an avalanche of snow thundering down a mountain"
+ },
+ {
+  "key": "cave",
+  "answer": "동굴",
+  "category": "nature",
+  "prompt": "water dripping with echo inside a large cave"
+ },
+ {
+  "key": "echo",
+  "answer": "메아리",
+  "category": "nature",
+  "prompt": "a shout of hello echoing across a mountain valley"
+ },
+ {
+  "key": "forest",
+  "answer": "숲",
+  "category": "nature",
+  "prompt": "a calm forest with many birds singing"
+ },
+ {
+  "key": "jungle",
+  "answer": "정글",
+  "category": "nature",
+  "prompt": "a tropical jungle with insects exotic birds and monkeys"
+ },
+ {
+  "key": "swamp",
+  "answer": "늪",
+  "category": "nature",
+  "prompt": "a swamp at night with bubbling mud frogs and insects"
+ },
+ {
+  "key": "geyser",
+  "answer": "간헐천",
+  "category": "nature",
+  "prompt": "a geyser erupting with hissing steam and water"
+ },
+ {
+  "key": "fountain",
+  "answer": "분수",
+  "category": "nature",
+  "prompt": "a park fountain splashing water"
+ },
+ {
+  "key": "gravel",
+  "answer": "자갈",
+  "category": "nature",
+  "prompt": "footsteps walking on gravel"
+ },
+ {
+  "key": "mud",
+  "answer": "진흙",
+  "category": "nature",
+  "prompt": "boots squelching through sticky mud"
+ },
+ {
+  "key": "policecar",
+  "answer": "경찰차",
+  "category": "vehicle",
+  "prompt": "a police car siren wailing"
+ },
+ {
+  "key": "excavator",
+  "answer": "굴착기",
+  "category": "vehicle",
+  "prompt": "an excavator digging with engine and hydraulic sounds"
+ },
+ {
+  "key": "bulldozer",
+  "answer": "불도저",
+  "category": "vehicle",
+  "prompt": "a bulldozer with clanking tracks pushing earth"
+ },
+ {
+  "key": "forklift",
+  "answer": "지게차",
+  "category": "vehicle",
+  "prompt": "a forklift with reverse beeping alarm"
+ },
+ {
+  "key": "garbagetruck",
+  "answer": "청소차",
+  "category": "vehicle",
+  "prompt": "a garbage truck lifting and emptying bins"
+ },
+ {
+  "key": "motorboat",
+  "answer": "모터보트",
+  "category": "vehicle",
+  "prompt": "a motorboat speeding across water"
+ },
+ {
+  "key": "jetski",
+  "answer": "제트스키",
+  "category": "vehicle",
+  "prompt": "a jet ski racing and bouncing on waves"
+ },
+ {
+  "key": "submarine",
+  "answer": "잠수함",
+  "category": "vehicle",
+  "prompt": "a submarine sonar ping underwater"
+ },
+ {
+  "key": "rocket",
+  "answer": "로켓",
+  "category": "vehicle",
+  "prompt": "a rocket launch with countdown rumble and roar"
+ },
+ {
+  "key": "fighterjet",
+  "answer": "전투기",
+  "category": "vehicle",
+  "prompt": "a fighter jet flying past very fast"
+ },
+ {
+  "key": "drone",
+  "answer": "드론",
+  "category": "vehicle",
+  "prompt": "a small quadcopter drone hovering and buzzing"
+ },
+ {
+  "key": "hotairballoon",
+  "answer": "열기구",
+  "category": "vehicle",
+  "prompt": "a hot air balloon burner blasting flame in bursts"
+ },
+ {
+  "key": "steamtrain",
+  "answer": "증기기관차",
+  "category": "vehicle",
+  "prompt": "a steam locomotive chugging and whistling"
+ },
+ {
+  "key": "bullettrain",
+  "answer": "고속열차",
+  "category": "vehicle",
+  "prompt": "a high speed train rushing past a platform"
+ },
+ {
+  "key": "tram",
+  "answer": "트램",
+  "category": "vehicle",
+  "prompt": "a tram rolling on rails ringing its bell"
+ },
+ {
+  "key": "carriage",
+  "answer": "마차",
+  "category": "vehicle",
+  "prompt": "a horse-drawn carriage with hooves and wooden wheels"
+ },
+ {
+  "key": "sleigh",
+  "answer": "썰매",
+  "category": "vehicle",
+  "prompt": "a sleigh with jingling sleigh bells gliding on snow"
+ },
+ {
+  "key": "skateboard",
+  "answer": "스케이트보드",
+  "category": "vehicle",
+  "prompt": "a skateboard rolling on pavement and doing a trick"
+ },
+ {
+  "key": "cart",
+  "answer": "카트",
+  "category": "vehicle",
+  "prompt": "a metal shopping cart rattling along"
+ },
+ {
+  "key": "cultivator",
+  "answer": "경운기",
+  "category": "vehicle",
+  "prompt": "a farm walking tractor diesel engine putt-putting"
+ },
+ {
+  "key": "shiphorn",
+  "answer": "뱃고동",
+  "category": "vehicle",
+  "prompt": "a large ship horn blasting in a harbor"
+ },
+ {
+  "key": "carhorn",
+  "answer": "경적",
+  "category": "vehicle",
+  "prompt": "a car horn honking several times"
+ },
+ {
+  "key": "crossing",
+  "answer": "건널목",
+  "category": "vehicle",
+  "prompt": "a railroad crossing warning bell ringing"
+ },
+ {
+  "key": "elevator",
+  "answer": "엘리베이터",
+  "category": "vehicle",
+  "prompt": "an elevator arriving with a ding and doors sliding open"
+ },
+ {
+  "key": "spaceship",
+  "answer": "우주선",
+  "category": "vehicle",
+  "prompt": "a science fiction spaceship humming and whooshing past"
+ },
+ {
+  "key": "airconditioner",
+  "answer": "에어컨",
+  "category": "home",
+  "prompt": "an air conditioner beeping on and blowing air"
+ },
+ {
+  "key": "humidifier",
+  "answer": "가습기",
+  "category": "home",
+  "prompt": "a humidifier bubbling and hissing mist"
+ },
+ {
+  "key": "dishwasher",
+  "answer": "식기세척기",
+  "category": "home",
+  "prompt": "a dishwasher spraying and sloshing water"
+ },
+ {
+  "key": "ricecooker",
+  "answer": "밥솥",
+  "category": "home",
+  "prompt": "an electric rice cooker releasing steam then beeping"
+ },
+ {
+  "key": "pressurecooker",
+  "answer": "압력솥",
+  "category": "home",
+  "prompt": "a pressure cooker valve rattling and hissing"
+ },
+ {
+  "key": "fryingpan",
+  "answer": "프라이팬",
+  "category": "home",
+  "prompt": "food sizzling in a hot frying pan"
+ },
+ {
+  "key": "pot",
+  "answer": "냄비",
+  "category": "home",
+  "prompt": "a pot of water boiling and bubbling with lid rattling"
+ },
+ {
+  "key": "coffeemachine",
+  "answer": "커피머신",
+  "category": "home",
+  "prompt": "an espresso coffee machine grinding and brewing"
+ },
+ {
+  "key": "cuttingboard",
+  "answer": "도마",
+  "category": "home",
+  "prompt": "a knife chopping vegetables rapidly on a wooden cutting board"
+ },
+ {
+  "key": "plate",
+  "answer": "접시",
+  "category": "home",
+  "prompt": "ceramic plates clinking and being stacked"
+ },
+ {
+  "key": "cup",
+  "answer": "컵",
+  "category": "home",
+  "prompt": "water being poured into a glass cup"
+ },
+ {
+  "key": "gasstove",
+  "answer": "가스레인지",
+  "category": "home",
+  "prompt": "a gas stove clicking igniter then flame whoosh"
+ },
+ {
+  "key": "match",
+  "answer": "성냥",
+  "category": "home",
+  "prompt": "a match being struck and flaring"
+ },
+ {
+  "key": "lighter",
+  "answer": "라이터",
+  "category": "home",
+  "prompt": "a cigarette lighter flicking several times"
+ },
+ {
+  "key": "grandfatherclock",
+  "answer": "괘종시계",
+  "category": "home",
+  "prompt": "a grandfather clock ticking and chiming the hour"
+ },
+ {
+  "key": "camera",
+  "answer": "카메라",
+  "category": "home",
+  "prompt": "a camera shutter clicking several photos"
+ },
+ {
+  "key": "vibration",
+  "answer": "진동",
+  "category": "home",
+  "prompt": "a mobile phone vibrating on a wooden table"
+ },
+ {
+  "key": "lock",
+  "answer": "자물쇠",
+  "category": "home",
+  "prompt": "a padlock clicking shut and a key turning in a lock"
+ },
+ {
+  "key": "key",
+  "answer": "열쇠",
+  "category": "home",
+  "prompt": "a bunch of keys jingling"
+ },
+ {
+  "key": "drawer",
+  "answer": "서랍",
+  "category": "home",
+  "prompt": "a wooden drawer sliding open and shut"
+ },
+ {
+  "key": "curtain",
+  "answer": "커튼",
+  "category": "home",
+  "prompt": "curtains being pulled along a metal rail"
+ },
+ {
+  "key": "blinds",
+  "answer": "블라인드",
+  "category": "home",
+  "prompt": "window blinds being raised and lowered"
+ },
+ {
+  "key": "bed",
+  "answer": "침대",
+  "category": "home",
+  "prompt": "a bed with creaking springs as someone bounces on it"
+ },
+ {
+  "key": "chair",
+  "answer": "의자",
+  "category": "home",
+  "prompt": "a wooden chair creaking and scraping on the floor"
+ },
+ {
+  "key": "stairs",
+  "answer": "계단",
+  "category": "home",
+  "prompt": "footsteps climbing wooden stairs"
+ },
+ {
+  "key": "heels",
+  "answer": "구두",
+  "category": "home",
+  "prompt": "high heel shoes walking on a hard floor"
+ },
+ {
+  "key": "rainboots",
+  "answer": "장화",
+  "category": "home",
+  "prompt": "rubber boots splashing in puddles"
+ },
+ {
+  "key": "broom",
+  "answer": "빗자루",
+  "category": "home",
+  "prompt": "a broom sweeping a floor"
+ },
+ {
+  "key": "spraybottle",
+  "answer": "분무기",
+  "category": "home",
+  "prompt": "a spray bottle squirting several times"
+ },
+ {
+  "key": "pencil",
+  "answer": "연필",
+  "category": "home",
+  "prompt": "a pencil writing and scribbling on paper"
+ },
+ {
+  "key": "pencilsharpener",
+  "answer": "연필깎이",
+  "category": "home",
+  "prompt": "a hand-crank pencil sharpener grinding a pencil"
+ },
+ {
+  "key": "stapler",
+  "answer": "스테이플러",
+  "category": "home",
+  "prompt": "a stapler stapling papers several times"
+ },
+ {
+  "key": "book",
+  "answer": "책",
+  "category": "home",
+  "prompt": "pages of a book being turned and the book closed"
+ },
+ {
+  "key": "box",
+  "answer": "상자",
+  "category": "home",
+  "prompt": "a cardboard box being opened and torn"
+ },
+ {
+  "key": "bubblewrap",
+  "answer": "뽁뽁이",
+  "category": "home",
+  "prompt": "bubble wrap being popped"
+ },
+ {
+  "key": "sewingmachine",
+  "answer": "재봉틀",
+  "category": "home",
+  "prompt": "a sewing machine stitching"
+ },
+ {
+  "key": "iron",
+  "answer": "다리미",
+  "category": "home",
+  "prompt": "a steam iron hissing steam"
+ },
+ {
+  "key": "bathtub",
+  "answer": "욕조",
+  "category": "home",
+  "prompt": "a bathtub filling with water then draining"
+ },
+ {
+  "key": "manualtoothbrush",
+  "answer": "칫솔",
+  "category": "home",
+  "prompt": "someone brushing teeth with a manual toothbrush"
+ },
+ {
+  "key": "shaver",
+  "answer": "면도기",
+  "category": "home",
+  "prompt": "an electric shaver buzzing"
+ },
+ {
+  "key": "umbrella",
+  "answer": "우산",
+  "category": "home",
+  "prompt": "an umbrella popping open and rain pattering on it"
+ },
+ {
+  "key": "coins",
+  "answer": "동전",
+  "category": "home",
+  "prompt": "coins dropping and jingling on a table"
+ },
+ {
+  "key": "windchime",
+  "answer": "풍경",
+  "category": "home",
+  "prompt": "a wind chime tinkling in a breeze"
+ },
+ {
+  "key": "typewriter",
+  "answer": "타자기",
+  "category": "home",
+  "prompt": "a typewriter typing with a carriage return ding"
+ },
+ {
+  "key": "pen",
+  "answer": "볼펜",
+  "category": "home",
+  "prompt": "a retractable ballpoint pen clicking repeatedly"
+ },
+ {
+  "key": "pingpong",
+  "answer": "탁구",
+  "category": "play",
+  "prompt": "a ping pong table tennis rally"
+ },
+ {
+  "key": "basketball",
+  "answer": "농구",
+  "category": "play",
+  "prompt": "a basketball dribbling on a gym floor and swishing the net"
+ },
+ {
+  "key": "baseball",
+  "answer": "야구",
+  "category": "play",
+  "prompt": "a baseball bat cracking a hit followed by a crowd cheer"
+ },
+ {
+  "key": "tennis",
+  "answer": "테니스",
+  "category": "play",
+  "prompt": "a tennis rally with racket hits and ball bounces"
+ },
+ {
+  "key": "bowling",
+  "answer": "볼링",
+  "category": "play",
+  "prompt": "a bowling ball rolling down a lane and striking pins"
+ },
+ {
+  "key": "golf",
+  "answer": "골프",
+  "category": "play",
+  "prompt": "a golf club swing hitting a ball then ball dropping in the cup"
+ },
+ {
+  "key": "billiards",
+  "answer": "당구",
+  "category": "play",
+  "prompt": "billiard pool balls breaking and clacking"
+ },
+ {
+  "key": "swimming",
+  "answer": "수영",
+  "category": "play",
+  "prompt": "a swimmer splashing strokes in a pool"
+ },
+ {
+  "key": "jumprope",
+  "answer": "줄넘기",
+  "category": "play",
+  "prompt": "a jump rope whipping the ground with rhythmic jumps"
+ },
+ {
+  "key": "iceskating",
+  "answer": "스케이트",
+  "category": "play",
+  "prompt": "ice skates gliding and scraping on ice"
+ },
+ {
+  "key": "boxing",
+  "answer": "권투",
+  "category": "play",
+  "prompt": "boxing gloves punching a heavy bag then a ring bell"
+ },
+ {
+  "key": "archery",
+  "answer": "양궁",
+  "category": "play",
+  "prompt": "a bow string twang and an arrow thudding into a target"
+ },
+ {
+  "key": "fireworks",
+  "answer": "폭죽",
+  "category": "play",
+  "prompt": "fireworks whistling up and bursting with crackles"
+ },
+ {
+  "key": "marbles",
+  "answer": "구슬",
+  "category": "play",
+  "prompt": "glass marbles rolling and clicking together"
+ },
+ {
+  "key": "dice",
+  "answer": "주사위",
+  "category": "play",
+  "prompt": "dice shaken in a cup and rolled on a table"
+ },
+ {
+  "key": "blocks",
+  "answer": "블록",
+  "category": "play",
+  "prompt": "plastic toy building bricks being poured out and rummaged"
+ },
+ {
+  "key": "trampoline",
+  "answer": "트램펄린",
+  "category": "play",
+  "prompt": "someone bouncing on a trampoline with springs"
+ },
+ {
+  "key": "swing",
+  "answer": "그네",
+  "category": "play",
+  "prompt": "a playground swing creaking back and forth"
+ },
+ {
+  "key": "squeakytoy",
+  "answer": "삑삑이",
+  "category": "play",
+  "prompt": "a rubber squeaky toy being squeezed"
+ },
+ {
+  "key": "rattle",
+  "answer": "딸랑이",
+  "category": "play",
+  "prompt": "a baby rattle shaking"
+ },
+ {
+  "key": "whistling",
+  "answer": "휘파람",
+  "category": "play",
+  "prompt": "a person whistling a tune with their lips"
+ },
+ {
+  "key": "laughter",
+  "answer": "웃음",
+  "category": "play",
+  "prompt": "a group of children laughing"
+ },
+ {
+  "key": "knock",
+  "answer": "노크",
+  "category": "home",
+  "prompt": "knuckles knocking on a wooden door several times"
+ },
+ {
+  "key": "cough",
+  "answer": "기침",
+  "category": "play",
+  "prompt": "a person coughing"
+ },
+ {
+  "key": "yawn",
+  "answer": "하품",
+  "category": "play",
+  "prompt": "a person yawning loudly"
+ },
+ {
+  "key": "hiccup",
+  "answer": "딸꾹질",
+  "category": "play",
+  "prompt": "a person hiccuping repeatedly"
+ },
+ {
+  "key": "fart",
+  "answer": "방귀",
+  "category": "play",
+  "prompt": "a comical fart sound"
+ },
+ {
+  "key": "burp",
+  "answer": "트림",
+  "category": "play",
+  "prompt": "a comical burp"
+ },
+ {
+  "key": "heartbeat",
+  "answer": "심장",
+  "category": "play",
+  "prompt": "a steady human heartbeat"
+ },
+ {
+  "key": "cheer",
+  "answer": "환호",
+  "category": "play",
+  "prompt": "a stadium crowd cheering and roaring"
+ },
+ {
+  "key": "humming",
+  "answer": "콧노래",
+  "category": "play",
+  "prompt": "a person humming a tune"
+ },
+ {
+  "key": "shovel",
+  "answer": "삽",
+  "category": "play",
+  "prompt": "a shovel digging into soil and tossing dirt"
+ },
+ {
+  "key": "axe",
+  "answer": "도끼",
+  "category": "play",
+  "prompt": "an axe chopping wood"
+ },
+ {
+  "key": "chainsaw",
+  "answer": "전기톱",
+  "category": "play",
+  "prompt": "a chainsaw revving and cutting wood"
+ },
+ {
+  "key": "tapemeasure",
+  "answer": "줄자",
+  "category": "play",
+  "prompt": "a metal tape measure extending and snapping back"
+ },
+ {
+  "key": "welding",
+  "answer": "용접",
+  "category": "play",
+  "prompt": "arc welding crackling and sparking"
+ },
+ {
+  "key": "lawnmower",
+  "answer": "잔디깎이",
+  "category": "play",
+  "prompt": "a lawn mower starting and mowing"
+ },
+ {
+  "key": "pump",
+  "answer": "펌프",
+  "category": "play",
+  "prompt": "a bicycle hand pump pumping air into a tire"
+ },
+ {
+  "key": "whip",
+  "answer": "채찍",
+  "category": "play",
+  "prompt": "a whip cracking several times"
+ },
+ {
+  "key": "moktak",
+  "answer": "목탁",
+  "category": "play",
+  "prompt": "a Korean Buddhist wooden fish moktak struck in steady rhythm"
+ }
+]

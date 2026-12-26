@@ -1,0 +1,17 @@
+{
+  "id": "photo-trashcan",
+  "kind": "image",
+  "answer": "쓰레기통",
+  "category": "home",
+  "src": "./assets/photos/trashcan.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Recycling_Bin_and_Trash_Can,_Mid-City_New_Orleans.jpg",
+  "title": "File:Recycling Bin and Trash Can, Mid-City New Orleans.jpg",
+  "author": "Bart Everson",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "Public Recycling Bin and Trash Can, Mid-City New Orleans"
+}

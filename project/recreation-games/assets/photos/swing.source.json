@@ -1,0 +1,17 @@
+{
+  "id": "photo-swing",
+  "kind": "image",
+  "answer": "그네",
+  "category": "home",
+  "src": "./assets/photos/swing.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Sign_closing_playground_in_swing_set.jpg",
+  "title": "File:Sign closing playground in swing set.jpg",
+  "author": "Sarahlibrarina",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Sign closing children’s playground during COVID19 pandemic at Chingford Park, North East Valley Dunedin, New Zealand"
+}

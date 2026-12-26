@@ -1,0 +1,17 @@
+{
+  "id": "photo-cauliflower",
+  "kind": "image",
+  "answer": "콜리플라워",
+  "category": "food",
+  "src": "./assets/photos/cauliflower.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:A_cauliflower_over_a_dining_table.jpg",
+  "title": "File:A cauliflower over a dining table.jpg",
+  "author": "Ahammed Saad",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "A cauliflower over a dining table"
+}

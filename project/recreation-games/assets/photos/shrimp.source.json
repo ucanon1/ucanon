@@ -1,0 +1,17 @@
+{
+  "id": "photo-shrimp",
+  "kind": "image",
+  "answer": "새우",
+  "category": "animal",
+  "src": "./assets/photos/shrimp.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Penaeus_monodon.jpg",
+  "title": "File:Penaeus monodon.jpg",
+  "author": "self",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Penaeus monodon(ウシエビ・ブラックタイガー)・フィリピン産・養殖"
+}

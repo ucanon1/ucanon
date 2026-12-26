@@ -1,0 +1,17 @@
+{
+  "id": "photo-bridge",
+  "kind": "image",
+  "answer": "다리",
+  "category": "home",
+  "src": "./assets/photos/bridge.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+  "title": "File:Golden Gate Bridge as seen from Battery East.jpg",
+  "author": "Frank Schulenburg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "The Golden Gate Bridge in San Francisco, California, as seen from Battery East"
+}

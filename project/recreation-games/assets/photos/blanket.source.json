@@ -1,0 +1,17 @@
+{
+  "id": "photo-blanket",
+  "kind": "image",
+  "answer": "이불",
+  "category": "home",
+  "src": "./assets/photos/blanket.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:White-duvet.jpg",
+  "title": "File:White-duvet.jpg",
+  "author": "Wikicanadashawn",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "A photo of a white duvet."
+}

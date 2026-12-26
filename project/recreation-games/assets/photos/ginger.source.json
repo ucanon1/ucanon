@@ -1,0 +1,17 @@
+{
+  "id": "photo-ginger",
+  "kind": "image",
+  "answer": "생강",
+  "category": "food",
+  "src": "./assets/photos/ginger.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:06014jfBacood_Santa_Mesa_Bridge_San_Juan_River_Kalentong_Mandaluyong_Cityfvf_03.jpg",
+  "title": "File:06014jfBacood Santa Mesa Bridge San Juan River Kalentong Mandaluyong Cityfvf 03.jpg",
+  "author": "Judgefloro",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "Sevilla Bridge (San Juan River, Shaw Boulevard Mandaluyong City) Load Limit 20 metric tons K0008+846 K0008+783 length 63 meters P. Sanchez Street 14°35'38\"N 121°1'35\"E to Shaw Boulevard Santa Mesa District and Barangay Daang Bakal 14.595367°N 121.028065°E interconnecting with the Bacood-Mandaluyong Bridge (Manila) 14°35'23\"N 121°1'19\"E is nearby to Pag-Asa, Bacood and Harapin Ang Bukas close to Market Place Shopping Mall, Sevilla Bridge and Estero de Pandacan Latitude: 14° 35' 23.2\" (14.5898°) north Longitude: 121° 1' 20\" (121.0222°) east Average elevation: 8 meters (26 feet) Kalentong, Santa Ana, Manila - Bacood, Santa Mesa, Manila Bridge - Pasig River along Pasig River in the List of baran"
+}

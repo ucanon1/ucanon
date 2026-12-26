@@ -1,0 +1,17 @@
+{
+  "id": "photo-cookie",
+  "kind": "image",
+  "answer": "쿠키",
+  "category": "food",
+  "src": "./assets/photos/cookie.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Chocolate_chip_cookie,_Massachusetts.jpg",
+  "title": "File:Chocolate chip cookie, Massachusetts.jpg",
+  "author": "Daderot",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "Chocolate chip cookie, Massachusetts, USA."
+}

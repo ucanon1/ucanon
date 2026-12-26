@@ -1,0 +1,17 @@
+{
+  "id": "photo-ambulance",
+  "kind": "image",
+  "answer": "구급차",
+  "category": "vehicle",
+  "src": "./assets/photos/ambulance.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:NSW_Ambulance_361.jpg",
+  "title": "File:NSW Ambulance 361.jpg",
+  "author": "Helitak430",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "New South Wales Ambulance Mercedes Sprinter Ambulance 361"
+}

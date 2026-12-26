@@ -1,0 +1,17 @@
+{
+  "id": "photo-acorn",
+  "kind": "image",
+  "answer": "도토리",
+  "category": "nature",
+  "src": "./assets/photos/acorn.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Acorn_(2881856339).jpg",
+  "title": "File:Acorn (2881856339).jpg",
+  "author": "Randi Hausken from Bærum, Norway",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "description": "Thanks to diesmali for the right name in English - acorn :)"
+}

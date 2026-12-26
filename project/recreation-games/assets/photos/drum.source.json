@@ -1,0 +1,17 @@
+{
+  "id": "photo-drum",
+  "kind": "image",
+  "answer": "드럼",
+  "category": "home",
+  "src": "./assets/photos/drum.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Drum_kit_STS_20250925_162638.jpg",
+  "title": "File:Drum kit STS 20250925 162638.jpg",
+  "author": "Ka23 13",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "description": "Pearl drum kit Session Studio Select. Released in 2018."
+}

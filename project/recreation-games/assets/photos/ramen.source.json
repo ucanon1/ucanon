@@ -1,0 +1,17 @@
+{
+  "id": "photo-ramen",
+  "kind": "image",
+  "answer": "라면",
+  "category": "food",
+  "src": "./assets/photos/ramen.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Bikkuri-rahmen.jpg",
+  "title": "File:Bikkuri-rahmen.jpg",
+  "author": "Inoue-hiro",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "ラーメン一番 びっくりラーメ（税込189円）の一例 2007年09月02日 投稿者自身による撮影。"
+}

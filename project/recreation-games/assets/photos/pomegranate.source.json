@@ -1,0 +1,17 @@
+{
+  "id": "photo-pomegranate",
+  "kind": "image",
+  "answer": "석류",
+  "category": "food",
+  "src": "./assets/photos/pomegranate.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Pomegranate_fruit_-_whole_and_piece_with_arils.jpg",
+  "title": "File:Pomegranate fruit - whole and piece with arils.jpg",
+  "author": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Pomegranate fruit – whole and piece with arils"
+}

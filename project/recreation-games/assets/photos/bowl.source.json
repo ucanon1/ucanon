@@ -1,0 +1,17 @@
+{
+  "id": "photo-bowl",
+  "kind": "image",
+  "answer": "그릇",
+  "category": "home",
+  "src": "./assets/photos/bowl.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:(Mokhfia)_Ceramic_Vessel_LACMA_M.2002.1.309_(1_of_2).jpg",
+  "title": "File:(Mokhfia) Ceramic Vessel LACMA M.2002.1.309 (1 of 2).jpg",
+  "author": "Los Angeles County Museum of Art",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "Morocco, Fez, first half of 19th century Furnishings; Serviceware Ceramic The Madina Collection of Islamic Art, gift of Camilla Chandler Frost (M.2002.1.309) Islamic Art"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-ant",
+  "kind": "image",
+  "answer": "개미",
+  "category": "animal",
+  "src": "./assets/photos/ant.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Macro_photograph_of_an_ant_foraging_on_a_flower_bud.jpg",
+  "title": "File:Macro photograph of an ant foraging on a flower bud.jpg",
+  "author": "AswinMaheswaran",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "This macro photograph captures an ant (family Formicidae) foraging on a yellow flower bud in India. The close-up perspective reveals detailed anatomical features including the segmented antennae, mandibles, thorax, and legs. Foraging behaviour is a key aspect of ant ecology. Ants frequently interact with flowers to collect nectar, pollen, or plant secretions, and in many species they participate in mutualistic relationships where both the plant and the ant receive benefits. The image demonstrates the ant’s feeding posture and its interaction with floral structures, contributing to the study of insect–plant interactions, pollination biology, and arthropod behaviour. Captured in natural light "
+}

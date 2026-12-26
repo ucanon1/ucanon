@@ -1,0 +1,17 @@
+{
+  "id": "photo-spaghetti",
+  "kind": "image",
+  "answer": "스파게티",
+  "category": "food",
+  "src": "./assets/photos/spaghetti.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Spaghetti_bolognese_with_peas.jpg",
+  "title": "File:Liat Portal for Foodie Disorder - Spaghetti bolognese with peas.jpg",
+  "author": "HaJunkiyada",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "High-quality photograph by Liat Portal showing a plate of spaghetti bolognese prepared with ground meat sauce and finished with green peas. The dish was cooked and plated by Liat Portal. This image documents a homemade pasta meal as part of the Foodie Disorder global food culture archive."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-persimmon",
+  "kind": "image",
+  "answer": "감",
+  "category": "food",
+  "src": "./assets/photos/persimmon.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Fuyu_Persimmon_(Diospyros_Kaki).jpg",
+  "title": "File:Fuyu Persimmon (Diospyros Kaki).jpg",
+  "author": "Joe Ravi",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "A whole Jiro Persimmon (Diospyros Kaki) and a sliced one."
+}

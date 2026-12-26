@@ -1,0 +1,17 @@
+{
+  "id": "photo-plum",
+  "kind": "image",
+  "answer": "자두",
+  "category": "food",
+  "src": "./assets/photos/plum.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:2019-07-01_20_28_51_Plums_purchased_from_a_Giant_Supermarket_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+  "title": "File:2019-07-01 20 28 51 Plums purchased from a Giant Supermarket in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg",
+  "author": "Famartin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Plums purchased from a Giant Supermarket in the Franklin Farm section of Oak Hill, Fairfax County, Virginia"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-zipper",
+  "kind": "image",
+  "answer": "지퍼",
+  "category": "home",
+  "src": "./assets/photos/zipper.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Coil_plastic_and_metal_zippers.jpg",
+  "title": "File:Coil plastic and metal zippers.jpg",
+  "author": "Woodbine9",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Zippers with coil, plastic or metal teeth. The initials on the pull tab (puller) usually stand for the zipper's brand name."
+}

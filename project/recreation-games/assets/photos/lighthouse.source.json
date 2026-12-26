@@ -1,0 +1,17 @@
+{
+  "id": "photo-lighthouse",
+  "kind": "image",
+  "answer": "등대",
+  "category": "home",
+  "src": "./assets/photos/lighthouse.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Leuchtturm_in_Westerheversand_crop.jpg",
+  "title": "File:Leuchtturm in Westerheversand crop.jpg",
+  "author": "Marco Leiter",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Aerial photograph of Westerheversand Lighthouse."
+}

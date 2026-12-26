@@ -1,0 +1,17 @@
+{
+  "id": "photo-tape",
+  "kind": "image",
+  "answer": "테이프",
+  "category": "home",
+  "src": "./assets/photos/tape.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Adhesive_tapes_clear.JPG",
+  "title": "File:Adhesive tapes clear.JPG",
+  "author": "BarberJP",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "Adhesive tape"
+}

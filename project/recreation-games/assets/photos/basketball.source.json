@@ -1,0 +1,17 @@
+{
+  "id": "photo-basketball",
+  "kind": "image",
+  "answer": "농구공",
+  "category": "home",
+  "src": "./assets/photos/basketball.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Baden_%22Game_Time%22_Basketball_(4227060563).jpg",
+  "title": "File:Baden \"Game Time\" Basketball (4227060563).jpg",
+  "author": "puuikibeach",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "Only $4.61 (plus tax) at Wal-Mart. The same ball costs $8.00 at Target."
+}

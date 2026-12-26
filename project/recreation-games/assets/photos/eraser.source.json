@@ -1,0 +1,17 @@
+{
+  "id": "photo-eraser",
+  "kind": "image",
+  "answer": "지우개",
+  "category": "home",
+  "src": "./assets/photos/eraser.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Pelikan_Radiergummi.jpg",
+  "title": "File:Pelikan Radiergummi.jpg",
+  "author": "Stefan-Xp",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "A Rubber manufactured by \"Pelikan\""
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-saw",
+  "kind": "image",
+  "answer": "톱",
+  "category": "home",
+  "src": "./assets/photos/saw.png",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Arra_01.png",
+  "title": "File:Arra 01.png",
+  "author": "AIDEPCUL",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "description": "Saw — a 20th-century traditional woodworking tool with a toothed metal blade and wooden handle. Used for longitudinal and cross-cutting in carpentry, joinery, construction, and other wood-processing tasks."
+}

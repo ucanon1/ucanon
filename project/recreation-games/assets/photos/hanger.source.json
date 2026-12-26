@@ -1,0 +1,17 @@
+{
+  "id": "photo-hanger",
+  "kind": "image",
+  "answer": "옷걸이",
+  "category": "home",
+  "src": "./assets/photos/hanger.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Wooden_coat_hangers.jpg",
+  "title": "File:Wooden coat hangers.jpg",
+  "author": "Photograph by Mike Peel (www.mikepeel.net).",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Wooden clothes hangers in Tenerife, Spain"
+}

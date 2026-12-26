@@ -1,0 +1,17 @@
+{
+  "id": "photo-asparagus",
+  "kind": "image",
+  "answer": "아스파라거스",
+  "category": "food",
+  "src": "./assets/photos/asparagus.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Asparagus-Bundle.jpg",
+  "title": "File:Asparagus-Bundle.jpg",
+  "author": "Evan-Amos",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "A bundle of asparagus spears as bought from a grocery store."
+}

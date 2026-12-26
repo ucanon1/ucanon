@@ -1,0 +1,17 @@
+{
+  "id": "photo-excavator",
+  "kind": "image",
+  "answer": "굴착기",
+  "category": "vehicle",
+  "src": "./assets/photos/excavator.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Caterpillar_330_excavator_on_a_pile_of_dirt.jpg",
+  "title": "File:Caterpillar 330 excavator on a pile of dirt.jpg",
+  "author": "Matthew T Rader",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "A Caterpillar 330 excavator on a pile of dirt"
+}

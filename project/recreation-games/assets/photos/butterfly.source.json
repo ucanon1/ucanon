@@ -1,0 +1,17 @@
+{
+  "id": "photo-butterfly",
+  "kind": "image",
+  "answer": "나비",
+  "category": "animal",
+  "src": "./assets/photos/butterfly.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Koningspage_(18367270713).jpg",
+  "title": "File:Koningspage (18367270713).jpg",
+  "author": "rob Stoeltje from loenen, netherlands",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "Koningspage"
+}

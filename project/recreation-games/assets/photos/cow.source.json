@@ -1,0 +1,17 @@
+{
+  "id": "photo-cow",
+  "kind": "image",
+  "answer": "소",
+  "category": "animal",
+  "src": "./assets/photos/cow.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:15-1_%EC%95%84%EC%B9%A8%EB%A7%88%EB%8B%B9_%EC%98%81%EB%86%8D%EC%A1%B0%ED%95%A9%EB%B2%95%EC%9D%B8.jpg",
+  "title": "File:15-1 아침마당 영농조합법인.jpg",
+  "author": "TreeGTL",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "15-1 아침마당 영농조합법인"
+}

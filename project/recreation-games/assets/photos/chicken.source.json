@@ -1,0 +1,17 @@
+{
+  "id": "photo-chicken",
+  "kind": "image",
+  "answer": "닭",
+  "category": "animal",
+  "src": "./assets/photos/chicken.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Hen_on_street.jpg",
+  "title": "File:Hen on street.jpg",
+  "author": "Just chaos",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "A Rhode Island Red hen"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "photo-grapefruit",
+  "kind": "image",
+  "answer": "자몽",
+  "category": "food",
+  "src": "./assets/photos/grapefruit.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Citrus_paradisi_(Grapefruit,_pink)_white_bg.jpg",
+  "title": "File:Citrus paradisi (Grapefruit, pink) white bg.jpg",
+  "author": "Citrus_paradisi_(Grapefruit,_pink).jpg: א (Aleph) derivative work: — raeky",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "description": "Diese Fotografie zeigt zwei Grapefruits (Citrus ×paradisi) mit rotem Fruchtfleisch, eine davon in Stücke geschnitten."
+}

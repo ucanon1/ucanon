@@ -1,0 +1,17 @@
+{
+  "id": "photo-trafficlight",
+  "kind": "image",
+  "answer": "신호등",
+  "category": "home",
+  "src": "./assets/photos/trafficlight.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Red-Orange_Light_Israel.jpg",
+  "title": "File:Red-Orange Light Israel.jpg",
+  "author": "SuperJew",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "A red-orange light in Israel, indicating that the light is about to change to green."
+}

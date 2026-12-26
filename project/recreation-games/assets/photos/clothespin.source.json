@@ -1,0 +1,17 @@
+{
+  "id": "photo-clothespin",
+  "kind": "image",
+  "answer": "빨래집게",
+  "category": "home",
+  "src": "./assets/photos/clothespin.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Red_clothespin.JPG",
+  "title": "File:Red clothespin.JPG",
+  "author": "Włodzimierz Wysocki",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "description": "Red clothespin"
+}

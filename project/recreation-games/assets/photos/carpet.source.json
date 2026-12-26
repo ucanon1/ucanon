@@ -1,0 +1,17 @@
+{
+  "id": "photo-carpet",
+  "kind": "image",
+  "answer": "카펫",
+  "category": "home",
+  "src": "./assets/photos/carpet.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Carpet_with_geometric_patterns_on_the_floor_in_kindergarten._Buryatia,_Russia.jpg",
+  "title": "File:Carpet with geometric patterns on the floor in kindergarten. Buryatia, Russia.jpg",
+  "author": "Newspaper \"Number One\" (photographer Petr Sanzhiev)",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "Carpet with geometric patterns on the floor in kindergarten. Buryatia, Russia"
+}

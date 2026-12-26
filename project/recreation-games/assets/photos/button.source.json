@@ -1,0 +1,17 @@
+{
+  "id": "photo-button",
+  "kind": "image",
+  "answer": "단추",
+  "category": "home",
+  "src": "./assets/photos/button.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Plastic_buttons_20190306.jpg",
+  "title": "File:Plastic buttons 20190306.jpg",
+  "author": "Santeri Viinamäki",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Plastic buttons."
+}

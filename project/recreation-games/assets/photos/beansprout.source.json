@@ -1,0 +1,17 @@
+{
+  "id": "photo-beansprout",
+  "kind": "image",
+  "answer": "콩나물",
+  "category": "food",
+  "src": "./assets/photos/beansprout.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Kongnamul_(soybean_sprout)_2.jpg",
+  "title": "File:Kongnamul (soybean sprout) 2.jpg",
+  "author": "Hyeon-Jeong Suk",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "Kongnamul (soybean sprout)"
+}

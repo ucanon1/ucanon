@@ -1,0 +1,17 @@
+{
+  "id": "photo-camel",
+  "kind": "image",
+  "answer": "낙타",
+  "category": "animal",
+  "src": "./assets/photos/camel.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:07._Camel_Profile,_near_Silverton,_NSW,_07.07.2007.jpg",
+  "title": "File:07. Camel Profile, near Silverton, NSW, 07.07.2007.jpg",
+  "author": "Jjron",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "Dromedary camel in outback Australia, near Silverton, NSW."
+}

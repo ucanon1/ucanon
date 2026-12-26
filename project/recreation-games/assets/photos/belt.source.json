@@ -1,0 +1,17 @@
+{
+  "id": "photo-belt",
+  "kind": "image",
+  "answer": "벨트",
+  "category": "home",
+  "src": "./assets/photos/belt.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Leather_Belt_Buckle_(49852168297).jpg",
+  "title": "File:Leather Belt Buckle (49852168297).jpg",
+  "author": "Ajay Suresh from New York, NY, USA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "Leather Belt Buckle"
+}

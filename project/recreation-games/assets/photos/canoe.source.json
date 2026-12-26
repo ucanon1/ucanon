@@ -1,0 +1,17 @@
+{
+  "id": "photo-canoe",
+  "kind": "image",
+  "answer": "카누",
+  "category": "vehicle",
+  "src": "./assets/photos/canoe.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Canoe_in_abandoned_channel,_River_Ljubljanica,_Slovenia.jpg",
+  "title": "File:Canoe in abandoned channel, River Ljubljanica, Slovenia.jpg",
+  "author": "Petar Milošević",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Canoe in abandoned channel, River Ljubljanica, Slovenia"
+}

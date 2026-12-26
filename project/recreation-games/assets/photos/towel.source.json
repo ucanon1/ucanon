@@ -1,0 +1,17 @@
+{
+  "id": "photo-towel",
+  "kind": "image",
+  "answer": "수건",
+  "category": "home",
+  "src": "./assets/photos/towel.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:HSY-_Folded_Towels.jpg",
+  "title": "File:HSY- Folded Towels.jpg",
+  "author": "HanSangYoon",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Folded Towels."
+}

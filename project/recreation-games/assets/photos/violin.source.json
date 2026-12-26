@@ -1,0 +1,17 @@
+{
+  "id": "photo-violin",
+  "kind": "image",
+  "answer": "바이올린",
+  "category": "home",
+  "src": "./assets/photos/violin.jpg",
+  "builtin": true,
+  "modes": [
+    "pieces"
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Violin_front.jpg",
+  "title": "File:Violin front.jpg",
+  "author": "A. Kniesel",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "The front side of a violin."
+}
