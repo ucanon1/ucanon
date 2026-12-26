@@ -70,7 +70,24 @@ export function renderOverlap(stage,question,items){
   const board=document.createElement('div');board.className='image-board overlap-board';
   board.dataset.questionId=question.id;board.dataset.state='loading';board.setAttribute('aria-busy','true');
   const notice=document.createElement('p');notice.className='overlap-loading';notice.setAttribute('role','status');notice.textContent='겹친 문제 이미지를 준비하고 있어요…';
-  const cover=document.createElement('div');cover.className='overlap-cover';cover.setAttribute('role','status');cover.textContent='이미지를 잠시 숨겼어요';
+  const cover=document.createElement('div');cover.className='overlap-cover';cover.setAttribute('role','status');
+  cover.innerHTML=`<span class="sr-only">이미지를 잠시 숨겼어요.</span>
+    <svg class="overlap-cover-art" viewBox="0 0 320 220" aria-hidden="true" focusable="false">
+      <circle cx="158" cy="105" r="94" fill="var(--theme-wash)"/>
+      <ellipse cx="163" cy="193" rx="96" ry="10" fill="var(--theme-primary)" opacity=".06"/>
+      <g transform="rotate(-13 133 103)"><rect x="66" y="45" width="138" height="112" rx="16" fill="var(--theme-tile-two)" stroke="white" stroke-width="5"/></g>
+      <g transform="rotate(10 192 107)"><rect x="125" y="48" width="132" height="116" rx="16" fill="var(--theme-tile-three)" stroke="white" stroke-width="5"/></g>
+      <rect x="77" y="76" width="155" height="110" rx="18" fill="white" stroke="var(--theme-primary)" stroke-width="3"/>
+      <rect x="90" y="89" width="129" height="73" rx="9" fill="var(--theme-wash)"/>
+      <circle cx="184" cy="108" r="9" fill="var(--theme-primary)" opacity=".3"/>
+      <path d="M90 148 124 116Q127 113 130 117L156 143 172 128Q175 125 178 129L211 162H99Q90 162 90 153Z" fill="var(--theme-primary)" opacity=".45"/>
+      <path d="M113 174H156" stroke="var(--theme-border)" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="234" cy="159" r="32" fill="var(--theme-primary)" stroke="white" stroke-width="6"/>
+      <rect x="223" y="146" width="7" height="26" rx="3" fill="white"/><rect x="238" y="146" width="7" height="26" rx="3" fill="white"/>
+      <path d="M48 92V108M40 100H56M269 48V60M263 54H275" stroke="var(--theme-primary)" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+      <circle cx="281" cy="110" r="4" fill="var(--theme-tile-two)"/><circle cx="77" cy="30" r="3" fill="var(--theme-primary)" opacity=".3"/>
+    </svg>
+    <span class="overlap-cover-label" aria-hidden="true">잠시 숨김</span><strong class="overlap-cover-caption">어떤 사물이 보였나요?</strong>`;
   board.append(notice,cover);stage.replaceChildren(board);
   const record={key,board,notice,cover,question,ready:false,images:null,canvas:null,gallery:null,observer:null};
   record.observer=new ResizeObserver(()=>{if(!board.isConnected){record.observer.disconnect();return;}paint(record);});

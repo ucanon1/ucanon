@@ -304,6 +304,11 @@ html:not([data-theme]) .offline-symbol,html[data-theme=studio] .offline-symbol{b
 #teamCount,#settingsTeamCount{display:flex;flex-wrap:wrap;gap:3px;max-width:100%}#teamCount button,#settingsTeamCount button{flex:1 0 42px;padding:8px;white-space:nowrap}#teamCount{margin-left:auto}.setup-heading{flex-wrap:wrap}
 .brand,.brand-mark{flex-shrink:0}.brand strong{white-space:nowrap}.site-header nav{min-width:0}
 #settingsTeamCount{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.overlap-cover{container-type:size;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:12px;background:var(--theme-page);color:#29465d}
+.overlap-cover-art{display:block;width:min(240px,72cqw,calc(60cqh * 320 / 220));height:auto;max-height:60cqh;flex:none}
+.overlap-cover-label{font-size:11px;font-weight:650;letter-spacing:.08em;line-height:1.4;color:var(--theme-primary);background:var(--theme-wash);border:1px solid var(--theme-border);border-radius:20px;padding:5px 12px}
+.overlap-cover-caption{font-size:clamp(12px,4cqh,19px);line-height:1.4;font-weight:650;letter-spacing:-.3px}
+@container(max-height:180px){.overlap-cover-label{display:none}.overlap-cover-art{width:min(150px,65cqw,calc(50cqh * 320 / 220));max-height:50cqh}.overlap-cover-caption{font-size:11px}}
 .score-panel:has(.team-score-card:nth-child(6)) #scoreboard{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .score-panel:has(.team-score-card:nth-child(6)) .team-score-card{margin:0;padding:10px;min-width:0}.score-panel:has(.team-score-card:nth-child(6)) .team-score-top{flex-wrap:wrap;gap:4px}.score-panel:has(.team-score-card:nth-child(6)) .team-number{display:none}
 .score-panel:has(.team-score-card:nth-child(6)) .team-score-name{font-size:12px;overflow-wrap:anywhere}.score-panel:has(.team-score-card:nth-child(6)) .team-score-number{font-size:27px;margin:6px 0}.score-panel:has(.team-score-card:nth-child(6)) .team-score-number small{display:none}.score-panel:has(.team-score-card:nth-child(6)) .team-score-actions{flex-wrap:wrap}.score-panel:has(.team-score-card:nth-child(6)) .award-button{flex:1 0 100%}.score-panel:has(.team-score-card:nth-child(6)) .adjust-button{flex:1}.score-panel:has(.team-score-card:nth-child(6)) .history-wrap{display:none}
