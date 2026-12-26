@@ -7,16 +7,22 @@ service cloud.firestore {
     function validName(name) { return name is string && name.size() >= 1 && name.size() <= 16 && !name.matches('.*[<>].*'); }
     function validTeam(team, id) { return team.keys().hasOnly(['id','name','score']) && team.id == id && validName(team.name) && team.score is int && team.score >= -1000000 && team.score <= 1000000; }
     function validTeams(data) {
-      return data.teams is list && data.teams.size() >= 2 && data.teams.size() <= 5
+      return data.teams is list && data.teams.size() >= 2 && data.teams.size() <= 10
         && data.teamIds is list && data.teamIds.size() == data.teams.size()
         && validTeam(data.teams[0],0) && validTeam(data.teams[1],1)
         && data.teamIds[0] == 0 && data.teamIds[1] == 1
         && (data.teams.size() < 3 || (validTeam(data.teams[2],2) && data.teamIds[2] == 2))
         && (data.teams.size() < 4 || (validTeam(data.teams[3],3) && data.teamIds[3] == 3))
-        && (data.teams.size() < 5 || (validTeam(data.teams[4],4) && data.teamIds[4] == 4));
+        && (data.teams.size() < 5 || (validTeam(data.teams[4],4) && data.teamIds[4] == 4))
+        && (data.teams.size() < 6 || (validTeam(data.teams[5],5) && data.teamIds[5] == 5))
+        && (data.teams.size() < 7 || (validTeam(data.teams[6],6) && data.teamIds[6] == 6))
+        && (data.teams.size() < 8 || (validTeam(data.teams[7],7) && data.teamIds[7] == 7))
+        && (data.teams.size() < 9 || (validTeam(data.teams[8],8) && data.teamIds[8] == 8))
+        && (data.teams.size() < 10 || (validTeam(data.teams[9],9) && data.teamIds[9] == 9));
     }
     function validRoom(data) {
-      return data.keys().hasOnly(['ownerUid','teams','teamIds','status','roundId','round','mode','accepting','createdAt','updatedAt'])
+      return data.keys().hasOnly(['ownerUid','teams','teamIds','status','roundId','round','mode','accepting','createdAt','updatedAt','theme'])
+        && (!('theme' in data) || data.theme in ['studio','ocean','lavender','peach','forest'])
         && validTeams(data) && data.status in ['open','closed']
         && data.roundId is string && data.roundId.size() >= 1 && data.roundId.size() <= 80
         && data.round is int && data.round >= 0 && data.mode in ['sound','overlap','pieces']
@@ -39,7 +45,7 @@ service cloud.firestore {
           && command.id is string && command.id.size() == 36
           && command.action in ['start','resume','next','reveal','piece','image','timer','audio','repeat','award','adjustUp','adjustDown','undo','mode','home','finish','continue']
           && command.revision == resource.data.snapshot.revision && command.questionId == resource.data.snapshot.questionId
-          && command.teamId is int && command.teamId >= -1 && command.teamId <= 4
+          && command.teamId is int && command.teamId >= -1 && command.teamId <= 9
           && command.answerId is string && command.answerId.size() <= 100
           && command.mode in ['','sound','overlap','pieces'] && command.createdAt == request.time;
       }

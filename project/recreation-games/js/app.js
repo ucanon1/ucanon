@@ -1,4 +1,4 @@
-import { STORAGE_KEY, MODES, TEAM_COLORS, initialState, pickItems, uniqueAnswers, makeOverlapLayout, makeTiles, revealOrder, remainingSeconds, award, undo, isOneWord, readState, itemsForMode, selectedItems } from './core.js';
+import { STORAGE_KEY, MODES, MAX_TEAMS, TEAM_COUNTS, TEAM_COLORS, THEMES, initialState, pickItems, uniqueAnswers, makeOverlapLayout, makeTiles, revealOrder, remainingSeconds, award, undo, isOneWord, readState, itemsForMode, selectedItems } from './core.js';
 import { audioItems, modeIcons } from './art.js';
 import { illustrationItems } from './illustrations.js';
 import { photoItems } from './photo-catalog.js';
@@ -6,6 +6,7 @@ import { SOUND_CATEGORIES } from './audio-catalog.js';
 import { getMedia, saveMedia, deleteMedia } from './library.js';
 import { createAudienceSync } from './audience-sync.js';
 import { renderOverlap, clearOverlap } from './overlap-stage.js';
+import { applyTheme } from './theme.js';
 
 const $ = id => document.getElementById(id);
 const escapeHTML = value => String(value).replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
@@ -42,6 +43,7 @@ function renderAudienceBuzzer(){
   $('audienceBuzzTeam').textContent=visible?team.name:'';
 }
 function persist() {
+  applyTheme(state.settings.theme);
   if (audience) return;
   remoteRevision=crypto.randomUUID();
   try { localStorage.setItem(STORAGE_KEY, JSON.stringify(displayState())); storageAvailable = true; }
@@ -61,7 +63,7 @@ function remoteSnapshot(){
   const firstBuzzer=$('firstBuzzer');
   const buzzer=$('liveBuzzPanel')?.hidden?'':firstBuzzer?.children.length?[...firstBuzzer.children].map(element=>element.textContent).join(' · '):firstBuzzer?.textContent||'';
   return structuredClone({revision:remoteRevision,questionId:q?.id||'',phase:$('resultDialog').open?'results':!state.active?'lobby':q?'question':'ready',mode:state.mode,round:state.round,
-    teams:state.teams,points:state.settings.points,showHostAnswers:state.settings.showHostAnswers,timer:state.timer,
+    teams:state.teams,theme:state.settings.theme,points:state.settings.points,showHostAnswers:state.settings.showHostAnswers,timer:state.timer,
     question:q?{id:q.id,mode:q.mode,answers:q.answers,revealed:q.revealed,awards:q.awards,points:q.points,seconds:q.seconds,visible:q.visible,total:q.tiles.length,imageHidden:q.imageHidden===true}:null,
     canUndo:!!state.history.length,audioPlaying:!audio.paused,buzzer});
 }
@@ -115,12 +117,13 @@ function confirmAction(title, message) {
 function renderLobby() {
   $('heroObjectOne').innerHTML = '<img src="./assets/illustrations/camera.webp" alt="" width="140" height="140">'; $('heroObjectTwo').innerHTML = '<img src="./assets/illustrations/umbrella.webp" alt="" width="140" height="140">';
   $('gameCards').innerHTML = Object.entries(MODES).map(([key,mode]) => `<button class="game-card ${mode.color} ${state.mode===key?'selected':''}" data-mode="${key}" aria-pressed="${state.mode===key}"><div class="card-top"><span class="mode-icon">${modeIcons[key]}</span><span class="card-index">GAME ${mode.number}</span></div>${state.mode===key?'<span class="selected-check">✓</span>':''}<strong class="card-title">${mode.title}</strong><p>${mode.subtitle}</p><div class="card-foot"><span class="tag">${key==='sound'?'다시 듣기 가능':key==='overlap'?`${state.settings.overlap}개 사물 · 2–10개 선택`:`${state.settings.pieces}조각 · 5–32조각 선택`}</span><span class="card-arrow">↗</span></div></button>`).join('');
-  $('teamCount').innerHTML = [2,3,4,5].map(n => `<button type="button" data-count="${n}" class="${state.teams.length===n?'active':''}" aria-pressed="${state.teams.length===n}">${n}팀</button>`).join('');
-  $('teamFields').innerHTML = state.teams.map((team,i) => `<label class="team-field" style="--team:${TEAM_COLORS[i]}"><span class="team-number">${i+1}</span><input aria-label="${i+1}팀 이름" data-team-name="${team.id}" maxlength="16" value="${escapeHTML(team.name)}" placeholder="${i+1}팀"></label>`).join('') + (state.teams.length<5?'<button class="team-placeholder" data-add-team>+ 팀 추가</button>':'');
+  $('teamCount').innerHTML = TEAM_COUNTS.map(n => `<button type="button" data-count="${n}" class="${state.teams.length===n?'active':''}" aria-pressed="${state.teams.length===n}">${n}팀</button>`).join('');
+  $('teamFields').innerHTML = state.teams.map((team,i) => `<label class="team-field" style="--team:${TEAM_COLORS[i]}"><span class="team-number">${i+1}</span><input aria-label="${i+1}팀 이름" data-team-name="${team.id}" maxlength="16" value="${escapeHTML(team.name)}" placeholder="${i+1}팀"></label>`).join('') + (state.teams.length<MAX_TEAMS?'<button class="team-placeholder" data-add-team>+ 팀 추가</button>':'');
   $('lobbyPoints').textContent = `${state.settings.points}점`;
   $('resumeButton').hidden = !state.question;
 }
 function setTeamCount(count) {
+  if(!TEAM_COUNTS.includes(count))return;
   state.teams = Array.from({length:count},(_,i) => state.teams[i] || {id:i,name:`${i+1}팀`,score:0});
   persist(); renderLobby();
 }
@@ -159,6 +162,7 @@ function renderReady() {
   renderScores();renderTimer();
 }
 function render() {
+  applyTheme(state.settings.theme);
   if(!state.active||!state.question){document.body.classList.remove('host-overlap-answer');presentedOverlapAnswer=null;}
   if(!state.active||!state.question||state.question.mode!=='overlap')clearOverlap();
   document.body.classList.toggle('audience',audience);
@@ -313,13 +317,14 @@ function renderTimer() {
 }
 function showSettings() {
   settingsTeams=state.teams.map(t=>({...t}));renderSettingsTeams();
+  $('themeChoices').innerHTML=THEMES.map(theme=>`<label class="theme-choice" data-theme-choice="${theme.id}"><input type="radio" name="theme" value="${theme.id}" ${state.settings.theme===theme.id?'checked':''}><span class="theme-swatch" aria-hidden="true"><i></i><i></i><i></i></span><strong>${theme.name}</strong></label>`).join('');
   $('overlapRange').value = state.settings.overlap; $('piecesRange').value = state.settings.pieces;
   $('pointsSelect').value = state.settings.points; $('timeSelect').value = state.settings.seconds;
   if($('showHostAnswers'))$('showHostAnswers').checked=state.settings.showHostAnswers;
   updateRangeOutputs(); openDialog('settingsDialog');
 }
 function renderSettingsTeams(){
-  $('settingsTeamCount').innerHTML=[2,3,4,5].map(n=>`<button type="button" data-settings-count="${n}" class="${settingsTeams.length===n?'active':''}">${n}팀</button>`).join('');
+  $('settingsTeamCount').innerHTML=TEAM_COUNTS.map(n=>`<button type="button" data-settings-count="${n}" class="${settingsTeams.length===n?'active':''}">${n}팀</button>`).join('');
   $('settingsTeamNames').innerHTML=settingsTeams.map((t,i)=>`<label class="team-field" style="--team:${TEAM_COLORS[i]}"><span class="team-number">${i+1}</span><input maxlength="16" aria-label="설정 ${i+1}팀 이름" data-settings-name="${i}" value="${escapeHTML(t.name)}"></label>`).join('');
 }
 function updateRangeOutputs() { $('overlapOutput').textContent = `${$('overlapRange').value}개`; $('piecesOutput').textContent = `${$('piecesRange').value}조각`; }
@@ -360,7 +365,7 @@ function validateFile(file, kind) {
 
 $('gameCards').onclick = event => { const button = event.target.closest('[data-mode]'); if(button){state.mode=button.dataset.mode;persist();renderLobby();} };
 $('teamCount').onclick = event => { const button = event.target.closest('[data-count]'); if(button) setTeamCount(Number(button.dataset.count)); };
-$('teamFields').onclick = event => { if(event.target.closest('[data-add-team]')) setTeamCount(Math.min(5,state.teams.length+1)); };
+$('teamFields').onclick = event => { if(event.target.closest('[data-add-team]')) setTeamCount(Math.min(MAX_TEAMS,state.teams.length+1)); };
 $('teamFields').addEventListener('change',event=>{const id=event.target.dataset.teamName;if(id!==undefined){state.teams[Number(id)].name=event.target.value.trim().slice(0,16)||`${Number(id)+1}팀`;event.target.value=state.teams[Number(id)].name;persist();}});
 $('startButton').onclick = () => enterGame();
 $('resumeButton').onclick = () => { if(state.question){state.mode=state.question.mode;state.active=true;persist();render();} };
@@ -388,7 +393,7 @@ $('settingsForm').onsubmit = async event => {
   if(settingsTeams.length<state.teams.length&&!await confirmAction('팀을 삭제할까요?','삭제하는 팀의 점수와 채점 기록도 삭제됩니다. 참가자는 남은 팀을 다시 선택해야 합니다.'))return;
   state.teams=settingsTeams.map((t,i)=>({...t,name:t.name.trim()||`${i+1}팀`}));state.history=state.history.filter(e=>state.teams.some(t=>t.id===e.teamId));
   if(state.question)for(const [id,teamId]of Object.entries(state.question.awards))if(!state.teams.some(t=>t.id===teamId))delete state.question.awards[id];
-  state.settings = {overlap:Number($('overlapRange').value),pieces:Number($('piecesRange').value),points:Number($('pointsSelect').value),seconds:Number($('timeSelect').value),showHostAnswers:$('showHostAnswers')?.checked??state.settings.showHostAnswers};
+  state.settings = {theme:document.querySelector('[name=theme]:checked').value,overlap:Number($('overlapRange').value),pieces:Number($('piecesRange').value),points:Number($('pointsSelect').value),seconds:Number($('timeSelect').value),showHostAnswers:$('showHostAnswers')?.checked??state.settings.showHostAnswers};
   persist(); renderLobby();renderHostAnswers();if(state.active){if(!state.question&&state.mode==='overlap')renderReady();else renderScores();} $('settingsDialog').close(); toast('설정을 저장했어요. 정답 미리 보기는 바로 적용되며, 문제 설정은 다음 문제부터 적용됩니다.');
 };
 $('helpButton').onclick = () => openDialog('helpDialog');

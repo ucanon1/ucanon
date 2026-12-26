@@ -4,9 +4,13 @@ export const MODES = {
   overlap: { title: '겹쳐도 보인다!', subtitle: '겹쳐진 그림 속 사물을 모두 찾아요.', tag: '겹친 그림 맞히기', number: '02', color: 'orange' },
   pieces: { title: '조각 속 정체는?', subtitle: '조금씩 드러나는 사물의 정체를 맞혀요.', tag: '조각 사진 맞히기', number: '03', color: 'purple' },
 };
-export const TEAM_COLORS = ['#ed6948', '#438c79', '#8173b2', '#d29b29', '#4e83bb'];
+export const MAX_TEAMS = 10;
+export const TEAM_COUNTS = Array.from({length:MAX_TEAMS-1},(_,i)=>i+2);
+export const TEAM_COLORS = ['#ed6948', '#438c79', '#8173b2', '#d29b29', '#4e83bb', '#cc4f88', '#008c9e', '#aa672d', '#697d25', '#5d58bb'];
+export const THEMES = [{id:'studio',name:'클린 스튜디오'},{id:'ocean',name:'파란 바다'},{id:'lavender',name:'보라 별빛'},{id:'peach',name:'복숭아 파티'},{id:'forest',name:'초록 숲속'}];
+export const normalizeTheme = value => THEMES.some(t=>t.id===value)?value:'studio';
 export function initialState() {
-  return { version: 1, active: false, mode: 'sound', settings: { overlap: 3, pieces: 12, points: 10, seconds: 60, showHostAnswers: false }, teams: [0, 1].map(i => ({ id: i, name: `${i + 1}팀`, score: 0 })), question: null, round: 0, history: [], selection:{sound:null,overlap:null,pieces:null}, used: { sound: [], overlap: [], pieces: [] }, timer: { remaining: 60, endsAt: null } };
+  return { version: 1, active: false, mode: 'sound', settings: { overlap: 3, pieces: 12, points: 10, seconds: 60, showHostAnswers: false, theme:'studio' }, teams: [0, 1].map(i => ({ id: i, name: `${i + 1}팀`, score: 0 })), question: null, round: 0, history: [], selection:{sound:null,overlap:null,pieces:null}, used: { sound: [], overlap: [], pieces: [] }, timer: { remaining: 60, endsAt: null } };
 }
 export function itemsForMode(items,mode) {
   return items.filter(item => (item.modes || (item.kind==='audio'?['sound']:['overlap','pieces'])).includes(mode));
@@ -85,12 +89,13 @@ export function isOneWord(answer) { return typeof answer === 'string' && /^[\p{L
 export function readState(value) {
   try {
     const s = JSON.parse(value);
-    if (s.version !== 1 || !MODES[s.mode] || !Array.isArray(s.teams) || s.teams.length < 2 || s.teams.length > 5 || !s.teams.every((t, i) => t.id === i && typeof t.name === 'string' && t.name.trim().length > 0 && t.name.length <= 16 && Number.isFinite(t.score))) return null;
+    if (s.version !== 1 || !MODES[s.mode] || !Array.isArray(s.teams) || s.teams.length < 2 || s.teams.length > MAX_TEAMS || !s.teams.every((t, i) => t.id === i && typeof t.name === 'string' && t.name.trim().length > 0 && t.name.length <= 16 && Number.isFinite(t.score))) return null;
     if (!s.selection) s.selection={sound:null,overlap:null,pieces:null};
     if (!['sound','overlap','pieces'].every(mode=>s.selection[mode]===null||(Array.isArray(s.selection[mode])&&s.selection[mode].every(id=>typeof id==='string')))) return null;
     const c = s.settings;
     if (!c || !Number.isInteger(c.overlap) || c.overlap < 2 || c.overlap > 10 || !Number.isInteger(c.pieces) || c.pieces < 5 || c.pieces > 32 || ![5,10,20,50,100].includes(c.points) || ![0,30,60,90,120].includes(c.seconds)) return null;
     c.showHostAnswers=c.showHostAnswers===true;
+    c.theme=normalizeTheme(c.theme);
     if (!Array.isArray(s.history) || !s.used || !['sound','overlap','pieces'].every(k => Array.isArray(s.used[k])) || !s.timer || !Number.isFinite(s.timer.remaining) || s.timer.remaining < 0 || !(s.timer.endsAt === null || Number.isFinite(s.timer.endsAt)) || !Number.isInteger(s.round) || s.round < 0 || typeof s.active !== 'boolean') return null;
     if (s.question) {
       const q = s.question;

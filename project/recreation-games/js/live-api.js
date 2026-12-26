@@ -25,7 +25,7 @@ export async function createRoom(connection,state){
       await runTransaction(connection.db,async transaction=>{
         const ref=roomRef(connection,code),snapshot=await transaction.get(ref);
         if(snapshot.exists())throw new Error('code-collision');
-        transaction.set(ref,{ownerUid:user.uid,teams:roomTeams(state),teamIds:state.teams.map(t=>t.id),status:'open',roundId:state.active&&state.question?state.question.id:'waiting',round:state.round,mode:state.mode,accepting:!!(state.active&&state.question&&!state.question.revealed),createdAt:serverTimestamp(),updatedAt:serverTimestamp()});
+        transaction.set(ref,{ownerUid:user.uid,teams:roomTeams(state),teamIds:state.teams.map(t=>t.id),status:'open',roundId:state.active&&state.question?state.question.id:'waiting',round:state.round,mode:state.mode,theme:state.settings.theme,accepting:!!(state.active&&state.question&&!state.question.revealed),createdAt:serverTimestamp(),updatedAt:serverTimestamp()});
       });return code;
     }catch(error){if(error.message!=='code-collision')throw error;}
   }throw new Error('새 방 코드를 만들지 못했어요.');

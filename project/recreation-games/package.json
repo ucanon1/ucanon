@@ -16,7 +16,8 @@
     "test:qr": "node tests/qr.test.mjs",
     "stage": "node scripts/stage-hosting.mjs",
     "test:host-layout": "node tests/host-layout.test.mjs",
-    "test:overlap-reveal": "node tests/overlap-reveal.test.mjs"
+    "test:overlap-reveal": "node tests/overlap-reveal.test.mjs",
+    "test:themes-teams": "node tests/themes-teams.test.mjs"
   },
   "devDependencies": {
     "jsqr": "1.4.0"

@@ -73,7 +73,7 @@ export async function initHostLive({getState,toast,onFirstBuzzer=()=>{}}){
   function publishState(state){
     if(!room||room.status!=='open')return;
     const question=state.question;
-    const patch={teams:roomTeams(state),teamIds:state.teams.map(t=>t.id),mode:state.mode,round:state.round,updatedAt:serverTimestamp()};
+    const patch={teams:roomTeams(state),teamIds:state.teams.map(t=>t.id),mode:state.mode,theme:state.settings.theme,round:state.round,updatedAt:serverTimestamp()};
     if(!state.active||!question){patch.accepting=false;patch.roundId='waiting';lastQuestion=null;}
     else if(question.id!==lastQuestion){patch.roundId=question.id;patch.accepting=!question.revealed;lastQuestion=question.id;}
     else if(question.revealed)patch.accepting=false;

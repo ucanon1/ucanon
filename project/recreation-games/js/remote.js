@@ -1,5 +1,6 @@
 import {createConnection,remoteRef,validRemoteId,getDoc,onSnapshot,claimController,sendCommand,freshHost,remoteError} from './remote-api.js';
 import {MODES,TEAM_COLORS,remainingSeconds} from './core.js';
+import {applyTheme} from './theme.js';
 import {renderConnectionQr} from './qr-code.js';
 const $=id=>document.getElementById(id),escape=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let connection=null;
@@ -32,6 +33,7 @@ const control=(action,label,{disabled=false,primary=false,wide=false}={})=>`<but
 function render(){
   if(!data)return;
   const s=data.snapshot,q=s.question,active=s.phase==='question',available=q?.revealed?q.answers.filter(a=>q.awards[a.id]===undefined):[];
+  applyTheme(s.theme);
   $('controls').dataset.revision=s.revision;
   if(!available.some(a=>a.id===selectedAnswer))selectedAnswer=available[0]?.id||'';
   $('controls').hidden=false;$('pairPanel').hidden=true;

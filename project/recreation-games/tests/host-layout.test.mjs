@@ -3,7 +3,7 @@ const {chromium}=await import(process.env.PLAYWRIGHT_MODULE);const browser=await
 const base=process.env.PLAYROOM_URL||'http://127.0.0.1:8765/project/recreation-games/';
 try{
  for(const size of [[1366,768],[1280,720],[1024,768],[800,600],[390,844],[844,390]]){
-  const page=await browser.newPage({viewport:{width:size[0],height:size[1]}});await page.goto(base);
+  const page=await browser.newPage({viewport:{width:size[0],height:size[1]}});await page.goto(base);await page.locator('[data-count="10"]').click();
   await page.locator('#helpButton').click();await page.locator('.help-topic').filter({hasText:'스마트폰 진행 리모컨 연결과 사용'}).locator('summary').click();
   assert.ok(await page.locator('#helpDialog').evaluate(el=>el.scrollWidth<=el.clientWidth+1));await page.locator('#helpDialog .dialog-heading [data-close]').click();
   await page.locator('#settingsButton').click();await page.locator('#overlapRange').fill('10');await page.locator('#settingsForm button[type=submit]').click();

@@ -1,12 +1,14 @@
 import{createConnection,cleanCode,roomRef,memberRef,buzzRef,registerMember,sendBuzz,watchRoom,getDoc,updateDoc,serverTimestamp,onSnapshot}from'./live-api.js';
 import{MODES,TEAM_COLORS}from'./core.js';
-const $=id=>document.getElementById(id),mascots=['🦁','🐬','🐰','🐸','🦄'];
+import {applyTheme} from './theme.js';
+const $=id=>document.getElementById(id),mascots=['🦁','🐬','🐰','🐸','🦄','🦊','🐧','🐻','🐢','🐼'];
 const escape=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const connection=createConnection('participant');let code=null,room=null,member=null,selectedTeam=null,stopRoom,stopBuzz,roundId=null,buzzed=false,sending=false;
 const notice=message=>$('playerNotice').textContent=message;
 function showJoin(){ $('joinPanel').hidden=false;$('buzzerPanel').hidden=true;$('memberForm').hidden=false;$('roomForm').hidden=true;if(member){$('playerName').value=member.name;selectedTeam=member.teamId;}renderTeams(); }
 function renderTeams(){
   if(!room)return;
+  applyTheme(room.theme);
   $('playerTeamChoices').innerHTML=room.teams.map(team=>`<label class="team-choice" style="--team:${TEAM_COLORS[team.id]}"><input type="radio" name="team" value="${team.id}" ${selectedTeam===team.id?'checked':''} required><span>${mascots[team.id]}</span><strong>${escape(team.name)}</strong></label>`).join('');
 }
 function renderBuzzer(){

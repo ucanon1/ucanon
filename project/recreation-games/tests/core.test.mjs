@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { initialState, makeTiles, makeOverlapLayout, revealOrder, pickItems, uniqueAnswers, award, undo, remainingSeconds, isOneWord, readState,itemsForMode,selectedItems } from '../js/core.js';
+import { MAX_TEAMS, TEAM_COLORS, THEMES, initialState, makeTiles, makeOverlapLayout, revealOrder, pickItems, uniqueAnswers, award, undo, remainingSeconds, isOneWord, readState,itemsForMode,selectedItems } from '../js/core.js';
 import { imageItems, audioItems } from '../js/art.js';
 import {illustrationItems}from'../js/illustrations.js';
 import {photoItems}from'../js/photo-catalog.js';
@@ -38,10 +38,20 @@ test('three independent libraries contain all local assets and unique one-word a
  assert.deepEqual(selectedItems(s,all,'sound'),[audioItems[0]]);assert.equal(selectedItems(s,all,'overlap').length,0);assert.equal(selectedItems(s,all,'pieces').length,100);
  s.selection.pieces=[photoItems[0].id];assert.equal(selectedItems(s,all,'pieces').length,1);assert.equal(selectedItems(s,all,'overlap').length,0);
 });
-test('five teams and older saved games are restored with independent selections',()=>{
- const s=initialState();s.teams=Array.from({length:5},(_,id)=>({id,name:`${id+1}팀`,score:0}));delete s.selection;
- const restored=readState(JSON.stringify(s));assert.equal(restored.teams.length,5);assert.deepEqual(restored.selection,{sound:null,overlap:null,pieces:null});
- s.teams.push({id:5,name:'6팀',score:0});assert.equal(readState(JSON.stringify(s)),null);
+test('2–10 teams restore, including old saves; 11 teams are rejected',()=>{
+ assert.equal(TEAM_COLORS.length,MAX_TEAMS);assert.equal(new Set(TEAM_COLORS).size,MAX_TEAMS);
+ for(let count=2;count<=MAX_TEAMS;count++){
+  const s=initialState();s.teams=Array.from({length:count},(_,id)=>({id,name:`${id+1}팀`,score:0}));delete s.selection;delete s.settings.theme;
+  assert.equal(award(s,count-1,null,10),true);
+  const restored=readState(JSON.stringify(s));assert.equal(restored.teams.length,count);assert.equal(restored.teams.at(-1).score,10);assert.equal(restored.settings.theme,'studio');assert.deepEqual(restored.selection,{sound:null,overlap:null,pieces:null});
+  assert.equal(undo(restored),true);assert.equal(restored.teams.at(-1).score,0);
+ }
+ const s=initialState();s.teams=Array.from({length:11},(_,id)=>({id,name:`${id+1}팀`,score:0}));assert.equal(readState(JSON.stringify(s)),null);
+});
+test('five themes persist and unknown themes fall back without losing scores',()=>{
+ assert.equal(THEMES.length,5);
+ for(const {id}of THEMES){const s=initialState();s.settings.theme=id;s.teams[0].score=30;const restored=readState(JSON.stringify(s));assert.equal(restored.settings.theme,id);assert.equal(restored.teams[0].score,30);}
+ const s=initialState();s.settings.theme='unknown';assert.equal(readState(JSON.stringify(s)).settings.theme,'studio');
 });
 test('deck avoids repeats and resets once insufficient objects remain',()=>{
   const first=pickItems(imageItems,10,[]),second=pickItems(imageItems,10,first.used);
