@@ -57,14 +57,15 @@ try{
   assert.equal(await audiencePage.locator('#stageActions').isVisible(),false);
   await page.locator('#pieceButton').click();await audiencePage.waitForFunction(()=>document.querySelectorAll('.tile-cover.open').length===3);
   await page.reload();await page.locator('#pieceButton').waitFor();assert.equal(await page.locator('.tile-cover.open').count(),3);
-  for(let n=5;n<=32;n++){
+  for(let n=5;n<=100;n++){
     await settings({pieces:n});await page.locator('#nextButton').click();assert.equal(await page.locator('.tile-cover').count(),n);
     assert.equal(await page.locator('.tile-cover.open').count(),1);
   }
-  for(let i=1;i<32;i++)await page.locator('#pieceButton').click();
-  assert.equal(await page.locator('.tile-cover.open').count(),32);assert.equal(await page.locator('#pieceButton').isDisabled(),true);
+  for(let i=1;i<100;i++)await page.locator('#pieceButton').click();
+  assert.equal(await page.locator('.tile-cover.open').count(),100);assert.equal(await page.locator('#pieceButton').isDisabled(),true);
   await page.locator('#answerButton').click();await page.locator('[data-award="2"]').click();
   await audiencePage.waitForFunction(()=>document.querySelectorAll('.answer-chip.scored').length===1);
+  await page.reload();await page.locator('#pieceButton').waitFor();assert.equal(await page.locator('.tile-cover').count(),100);assert.equal(await page.locator('.tile-cover.open').count(),100);
   await settings({pieces:12});await page.locator('#nextButton').click();await page.locator('#pieceButton').click();
   await page.screenshot({path:`${out}/pieces-desktop.png`,fullPage:true});
   await audiencePage.screenshot({path:`${out}/audience-desktop.png`,fullPage:true});
@@ -96,6 +97,6 @@ try{
   await page.locator('[data-count="3"]').click();assert.equal((await state()).teams.length,3);
   await page.locator('[data-count="2"]').click();assert.equal((await state()).teams.length,2);
   assert.deepEqual(errors,[]);
-  console.log('PASS: team setup, 3 games, sound playback, 2/10 overlaps, all 5–32 piece counts, scoring/undo, persistence, audience sync, timers, uploads, results, mobile layout.');
+  console.log('PASS: team setup, 3 games, sound playback, 2/10 overlaps, all 5–100 piece counts, scoring/undo, persistence, audience sync, timers, uploads, results, mobile layout.');
   console.log(`Screenshots: ${out}`);
 }finally{await browser.close();}

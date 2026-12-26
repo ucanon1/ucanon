@@ -1,4 +1,4 @@
-import { STORAGE_KEY, MODES, MAX_TEAMS, TEAM_COUNTS, TEAM_COLORS, THEMES, initialState, pickItems, uniqueAnswers, makeOverlapLayout, makeTiles, revealOrder, remainingSeconds, award, undo, isOneWord, readState, itemsForMode, selectedItems } from './core.js';
+import { STORAGE_KEY, MODES, MAX_TEAMS, MAX_PIECES, TEAM_COUNTS, TEAM_COLORS, THEMES, initialState, pickItems, uniqueAnswers, makeOverlapLayout, makeTiles, revealOrder, remainingSeconds, award, undo, isOneWord, readState, itemsForMode, selectedItems } from './core.js';
 import { audioItems, modeIcons } from './art.js';
 import { illustrationItems } from './illustrations.js';
 import { photoItems } from './photo-catalog.js';
@@ -116,7 +116,7 @@ function confirmAction(title, message) {
 }
 function renderLobby() {
   $('heroObjectOne').innerHTML = '<img src="./assets/illustrations/camera.webp" alt="" width="140" height="140">'; $('heroObjectTwo').innerHTML = '<img src="./assets/illustrations/umbrella.webp" alt="" width="140" height="140">';
-  $('gameCards').innerHTML = Object.entries(MODES).map(([key,mode]) => `<button class="game-card ${mode.color} ${state.mode===key?'selected':''}" data-mode="${key}" aria-pressed="${state.mode===key}"><div class="card-top"><span class="mode-icon">${modeIcons[key]}</span><span class="card-index">GAME ${mode.number}</span></div>${state.mode===key?'<span class="selected-check">✓</span>':''}<strong class="card-title">${mode.title}</strong><p>${mode.subtitle}</p><div class="card-foot"><span class="tag">${key==='sound'?'다시 듣기 가능':key==='overlap'?`${state.settings.overlap}개 사물 · 2–10개 선택`:`${state.settings.pieces}조각 · 5–32조각 선택`}</span><span class="card-arrow">↗</span></div></button>`).join('');
+  $('gameCards').innerHTML = Object.entries(MODES).map(([key,mode]) => `<button class="game-card ${mode.color} ${state.mode===key?'selected':''}" data-mode="${key}" aria-pressed="${state.mode===key}"><div class="card-top"><span class="mode-icon">${modeIcons[key]}</span><span class="card-index">GAME ${mode.number}</span></div>${state.mode===key?'<span class="selected-check">✓</span>':''}<strong class="card-title">${mode.title}</strong><p>${mode.subtitle}</p><div class="card-foot"><span class="tag">${key==='sound'?'다시 듣기 가능':key==='overlap'?`${state.settings.overlap}개 사물 · 2–10개 선택`:`${state.settings.pieces}조각 · 5–${MAX_PIECES}조각 선택`}</span><span class="card-arrow">↗</span></div></button>`).join('');
   $('teamCount').innerHTML = TEAM_COUNTS.map(n => `<button type="button" data-count="${n}" class="${state.teams.length===n?'active':''}" aria-pressed="${state.teams.length===n}">${n}팀</button>`).join('');
   $('teamFields').innerHTML = state.teams.map((team,i) => `<label class="team-field" style="--team:${TEAM_COLORS[i]}"><span class="team-number">${i+1}</span><input aria-label="${i+1}팀 이름" data-team-name="${team.id}" maxlength="16" value="${escapeHTML(team.name)}" placeholder="${i+1}팀"></label>`).join('') + (state.teams.length<MAX_TEAMS?'<button class="team-placeholder" data-add-team>+ 팀 추가</button>':'');
   $('lobbyPoints').textContent = `${state.settings.points}점`;
@@ -203,7 +203,7 @@ function renderQuestion() {
   } else {
     if(q.mode==='overlap')renderOverlap(stage,q,q.answers.map(answer=>itemFor(answer.id)));
     else {
-      const board=document.createElement('div');board.className='image-board';
+      const board=document.createElement('div');board.className='image-board pieces-board';board.style.setProperty('--piece-columns',Math.ceil(Math.sqrt(q.tiles.length)));
       const answer=q.answers[0],item=itemFor(answer.id);
       if(item){
         const img=new Image();img.src=item.src;img.alt=q.revealed?answer.answer:'이름을 맞힐 사물';img.draggable=false;

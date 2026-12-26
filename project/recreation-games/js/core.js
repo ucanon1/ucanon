@@ -5,6 +5,7 @@ export const MODES = {
   pieces: { title: '조각 속 정체는?', subtitle: '조금씩 드러나는 사물의 정체를 맞혀요.', tag: '조각 사진 맞히기', number: '03', color: 'purple' },
 };
 export const MAX_TEAMS = 10;
+export const MAX_PIECES = 100;
 export const TEAM_COUNTS = Array.from({length:MAX_TEAMS-1},(_,i)=>i+2);
 export const TEAM_COLORS = ['#ed6948', '#438c79', '#8173b2', '#d29b29', '#4e83bb', '#cc4f88', '#008c9e', '#aa672d', '#697d25', '#5d58bb'];
 export const THEMES = [{id:'studio',name:'클린 스튜디오'},{id:'ocean',name:'파란 바다'},{id:'lavender',name:'보라 별빛'},{id:'peach',name:'복숭아 파티'},{id:'forest',name:'초록 숲속'}];
@@ -45,7 +46,7 @@ export function makeOverlapLayout(count,random=Math.random){
   }));
 }
 export function makeTiles(count) {
-  if (!Number.isInteger(count) || count < 5 || count > 32) throw new Error('조각 수는 5~32이어야 합니다.');
+  if (!Number.isInteger(count) || count < 5 || count > MAX_PIECES) throw new Error(`조각 수는 5~${MAX_PIECES}이어야 합니다.`);
   const rows = Math.floor(Math.sqrt(count));
   const baseColumns = Math.floor(count / rows);
   const extra = count % rows;
@@ -93,7 +94,7 @@ export function readState(value) {
     if (!s.selection) s.selection={sound:null,overlap:null,pieces:null};
     if (!['sound','overlap','pieces'].every(mode=>s.selection[mode]===null||(Array.isArray(s.selection[mode])&&s.selection[mode].every(id=>typeof id==='string')))) return null;
     const c = s.settings;
-    if (!c || !Number.isInteger(c.overlap) || c.overlap < 2 || c.overlap > 10 || !Number.isInteger(c.pieces) || c.pieces < 5 || c.pieces > 32 || ![5,10,20,50,100].includes(c.points) || ![0,30,60,90,120].includes(c.seconds)) return null;
+    if (!c || !Number.isInteger(c.overlap) || c.overlap < 2 || c.overlap > 10 || !Number.isInteger(c.pieces) || c.pieces < 5 || c.pieces > MAX_PIECES || ![5,10,20,50,100].includes(c.points) || ![0,30,60,90,120].includes(c.seconds)) return null;
     c.showHostAnswers=c.showHostAnswers===true;
     c.theme=normalizeTheme(c.theme);
     if (!Array.isArray(s.history) || !s.used || !['sound','overlap','pieces'].every(k => Array.isArray(s.used[k])) || !s.timer || !Number.isFinite(s.timer.remaining) || s.timer.remaining < 0 || !(s.timer.endsAt === null || Number.isFinite(s.timer.endsAt)) || !Number.isInteger(s.round) || s.round < 0 || typeof s.active !== 'boolean') return null;
@@ -104,7 +105,7 @@ export function readState(value) {
       if (q.answers.length !== (q.mode === 'overlap' ? Math.min(10, Math.max(2, q.answers.length)) : 1) || new Set(q.answers.map(a => a.id)).size !== q.answers.length || new Set(q.answers.map(a => a.answer)).size !== q.answers.length) return null;
       if (q.layout.length !== q.answers.length || !q.layout.every(l => ['x','y','rotation','size'].every(k => Number.isFinite(l[k])))) return null;
       if (!Object.entries(q.awards).every(([id,teamId]) => q.answers.some(a => a.id === id) && s.teams.some(t => t.id === teamId))) return null;
-      if (q.mode === 'pieces' && (q.tiles.length < 5 || q.tiles.length > 32 || q.visible < 1 || q.visible > q.tiles.length || q.order.length !== q.tiles.length || new Set(q.order).size !== q.tiles.length || !q.order.every(i => Number.isInteger(i) && i >= 0 && i < q.tiles.length) || !q.tiles.every(t => ['x','y','w','h'].every(k => Number.isFinite(t[k]) && t[k] >= 0 && t[k] <= 1)))) return null;
+      if (q.mode === 'pieces' && (q.tiles.length < 5 || q.tiles.length > MAX_PIECES || q.visible < 1 || q.visible > q.tiles.length || q.order.length !== q.tiles.length || new Set(q.order).size !== q.tiles.length || !q.order.every(i => Number.isInteger(i) && i >= 0 && i < q.tiles.length) || !q.tiles.every(t => ['x','y','w','h'].every(k => Number.isFinite(t[k]) && t[k] >= 0 && t[k] <= 1)))) return null;
     }
     return s;
   } catch { return null; }
