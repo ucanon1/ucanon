@@ -8,6 +8,8 @@
 - 참가자: https://ucanon-playroom.web.app/project/recreation-games/join.html
 - 로컬: 저장소 루트에서 `node serve.js` 실행 후 http://127.0.0.1:8765/project/recreation-games/
 
+`https://ucanon.com/game.html`과 게임 직접 주소 모두 정적 Open Graph 제목·소개·대표 이미지를 제공합니다. `game.html`은 브라우저에서 게임으로 자동 이동하며, JavaScript를 사용하지 않는 경우 시작 링크가 표시됩니다. 공유 이미지는 `assets/share/game-preview-v1.png`(1200×630)이며 `scripts/share-card.html`을 수정한 후 `PLAYWRIGHT_MODULE`을 설정하고 `node scripts/render-share-card.mjs`로 다시 만들 수 있습니다. 이미 배포한 이미지를 바꿀 때는 파일명과 양쪽 페이지의 이미지 URL을 함께 변경합니다.
+
 ## 진행 방법
 
 1. 진행자가 2~10팀과 팀 이름을 정합니다. 진행 중에도 설정에서 바꿀 수 있습니다.

@@ -9,7 +9,7 @@ for(const name of ['index.html','join.html','credits.html','style.css','theme.cs
 await mkdir(path.join(destination,'js'),{recursive:true});
 for(const file of await readdir(path.join(root,'js')))if(file.endsWith('.js'))await copyFile(path.join(root,'js',file),path.join(destination,'js',file));
 await copyFile(path.join(root,'js/qrcode-generator.LICENSE.txt'),path.join(destination,'js/qrcode-generator.LICENSE.txt'));
-for(const dir of ['audio','objects','photos','illustrations']){
+for(const dir of ['audio','objects','photos','illustrations','share']){
  await mkdir(path.join(destination,'assets',dir),{recursive:true});
  const files=await readdir(path.join(root,'assets',dir));
  // Remove previously staged assets that have been replaced in the source library.
