@@ -12,6 +12,7 @@ const escapeHTML = value => String(value).replace(/[&<>"']/g, c => ({ '&':'&amp;
 const audience = new URLSearchParams(location.search).get('display') === '1';
 let state = initialState();
 let displaySync=null;
+let liveBuzzer=null;
 let remoteRevision=crypto.randomUUID();
 let presentedOverlapAnswer = null;
 let customItems = [], selectedAnswer = null, bankMode = 'sound', bankCategory = '', bankSearch = '', toastTimeout, currentAudioId = null, settingsTeams = [];
@@ -23,10 +24,27 @@ const allItems = () => [...illustrationItems, ...photoItems, ...audioItems, ...c
 const itemFor = id => allItems().find(item => item.id === id);
 const openDialog = id => { if (!audience && !$(id).open) $(id).showModal(); };
 const toast = message => { $('toast').textContent = message; $('toast').hidden = false; clearTimeout(toastTimeout); toastTimeout = setTimeout(() => $('toast').hidden = true, 3500); };
+const displayState=()=>({...state,audienceBuzzer:state.active&&liveBuzzer?.questionId===state.question?.id?liveBuzzer:null});
+function updateAudienceBuzzer(value){
+  if(JSON.stringify(liveBuzzer)===JSON.stringify(value))return;
+  liveBuzzer=value;
+  // Send only the first participant's display name/team, without room or user IDs.
+  // This update must not publish another Firestore room write.
+  try{localStorage.setItem(STORAGE_KEY,JSON.stringify(displayState()));}catch{}
+  displaySync?.publish();
+}
+function renderAudienceBuzzer(){
+  const panel=$('audienceBuzz');if(!panel)return;
+  const first=state.audienceBuzzer,team=state.teams.find(t=>t.id===first?.teamId);
+  const visible=audience&&state.active&&first?.questionId===state.question?.id&&typeof first?.name==='string'&&first.name.length>0&&first.name.length<=20&&team;
+  panel.hidden=!visible;
+  $('audienceBuzzName').textContent=visible?first.name:'';
+  $('audienceBuzzTeam').textContent=visible?team.name:'';
+}
 function persist() {
   if (audience) return;
   remoteRevision=crypto.randomUUID();
-  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); storageAvailable = true; }
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(displayState())); storageAvailable = true; }
   catch { storageAvailable = false; toast('자동 저장 공간이 부족하거나 차단되어 있어요. 창을 닫으면 진행 내용이 사라질 수 있습니다.'); }
   displaySync?.publish();
   $('saveStatus').textContent = storageAvailable ? '이 브라우저에 자동 저장됩니다' : '자동 저장 불가 · 창을 닫지 마세요';
@@ -144,6 +162,7 @@ function render() {
   if(!state.active||!state.question){document.body.classList.remove('host-overlap-answer');presentedOverlapAnswer=null;}
   if(!state.active||!state.question||state.question.mode!=='overlap')clearOverlap();
   document.body.classList.toggle('audience',audience);
+  renderAudienceBuzzer();
   renderHostAnswers();
   $('lobby').hidden = state.active || audience;
   $('playroom').hidden = !state.active && !audience;
@@ -273,6 +292,7 @@ function revealPiece() {
 }
 function revealAnswer() {
   if (audience || !state.question || state.question.revealed) return;
+  if(state.question.mode==='overlap')state.question.imageHidden=false;
   state.question.revealed = true; pauseTimer(); persist(); renderQuestion();
 }
 function pauseTimer() { state.timer = {remaining:remainingSeconds(state.timer),endsAt:null}; }
@@ -462,11 +482,11 @@ render();
 if(!audience&&new URLSearchParams(location.search).get('home')==='1'){
   goHome();const url=new URL(location.href);url.searchParams.delete('home');history.replaceState(null,'',url);
 }
-displaySync=createAudienceSync({audience,getState:()=>state,onState:next=>{
+displaySync=createAudienceSync({audience,getState:displayState,onState:next=>{
   if(next.question?.id!==state.question?.id)stopAudio();
   state=next;render();
 }});
-if(!audience)import('./host-live.js').then(async module=>{await module.initHostLive({getState:()=>structuredClone(state),toast});$('createRoomButton').disabled=false;}).catch(()=>{$('liveConnectionStatus').textContent='참가 기능을 불러오지 못했어요. 인터넷 연결을 확인한 뒤 새로고침해 주세요.';toast('실시간 참가 기능을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.');});
+if(!audience)import('./host-live.js').then(async module=>{await module.initHostLive({getState:()=>structuredClone(state),toast,onFirstBuzzer:updateAudienceBuzzer});$('createRoomButton').disabled=false;}).catch(()=>{$('liveConnectionStatus').textContent='참가 기능을 불러오지 못했어요. 인터넷 연결을 확인한 뒤 새로고침해 주세요.';toast('실시간 참가 기능을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.');});
 if(!audience && !storageAvailable)toast('브라우저 저장소를 사용할 수 없어 이번 진행 내용은 저장되지 않아요.');
 if(!audience)import('./host-remote.js').then(module=>module.initHostRemote({getSnapshot:remoteSnapshot,execute:executeRemote,toast})).catch(()=>{
   if($('remoteConnectionStatus'))$('remoteConnectionStatus').textContent='리모컨 기능을 불러오지 못했어요. 인터넷 연결을 확인하고 새로고침해 주세요.';

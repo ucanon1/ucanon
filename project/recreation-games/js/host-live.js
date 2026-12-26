@@ -2,8 +2,14 @@ import{createConnection,createRoom,roomRef,roomTeams,watchRoom,watchMembers,watc
 import{renderConnectionQr}from'./qr-code.js';
 const $=id=>document.getElementById(id),escape=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ROOM_KEY='moyeora.host-room.v1';
-export async function initHostLive({getState,toast}){
+export async function initHostLive({getState,toast,onFirstBuzzer=()=>{}}){
   let connection,code=null,room=null,stopRoom,stopMembers,stopBuzzes,currentRound=null,lastQuestion=null,queue=Promise.resolve(),memberRows=[];
+  let firstBuzzer=null,buzzerQuestion=null;
+  function publishBuzzer(){
+    const state=getState();
+    onFirstBuzzer(room?.status==='open'&&state.active&&state.question?.id===buzzerQuestion&&room.roundId===currentRound&&firstBuzzer
+      ?{questionId:buzzerQuestion,name:firstBuzzer.name,teamId:firstBuzzer.teamId}:null);
+  }
   const status=message=>$('liveConnectionStatus').textContent=message;
   async function connect(){if(!connection)connection=createConnection('host');await connection.ready;return connection;}
   function errorMessage(error){return error.code==='permission-denied'?'이 브라우저에는 이 방의 진행 권한이 없어요. 새 방을 만들어 주세요.':error.message?.startsWith('Firebase')?'연결하지 못했어요. 인터넷과 Firebase 설정을 확인해 주세요.':error.message||'연결에 실패했어요.';}
@@ -13,6 +19,7 @@ export async function initHostLive({getState,toast}){
   }
   function renderRoom(){
     const open=room?.status==='open';$('roomShare').hidden=!room;$('closeRoomButton').hidden=!open;$('liveBuzzPanel').hidden=!open;
+    publishBuzzer();
     if(!room)return;
     $('roomCodeDisplay').textContent=code;
     const url=new URL('./join.html',location.href);url.search='';url.searchParams.set('room',code);if(connection.emulator)url.searchParams.set('emulator','1');
@@ -24,16 +31,21 @@ export async function initHostLive({getState,toast}){
     status(open?`🟢 참가방 ${code} 연결됨 · 이 브라우저가 진행자입니다`:'이 참가방은 종료됐어요. 새 방을 만들 수 있어요.');renderMembers();
   }
   function subscribeBuzzes(roundId){
+    firstBuzzer=null;buzzerQuestion=getState().question?.id||null;
     stopBuzzes?.();currentRound=roundId;$('firstBuzzer').textContent='정답 버튼을 기다리고 있어요!';$('buzzOrder').innerHTML='';window.dispatchEvent(new Event('playroom-remote-state'));
+    publishBuzzer();
     if(roundId==='waiting')return;
+    const subscribedCode=code;
     stopBuzzes=watchBuzzes(connection,code,roundId,snapshot=>{
+      if(code!==subscribedCode||currentRound!==roundId)return;
       const rows=snapshot.docs.map(d=>d.data()).filter(d=>d.createdAt);
       const first=rows[0];
+      firstBuzzer=first||null;publishBuzzer();
       if(first){const team=room?.teams.find(t=>t.id===first.teamId);$('firstBuzzer').innerHTML=`<span class="first-place">1등!</span><strong>${escape(first.name)}</strong><span>${escape(team?.name||'팀 미등록')}</span>`;}
       else $('firstBuzzer').textContent='정답 버튼을 기다리고 있어요!';
       $('buzzOrder').innerHTML=rows.slice(1,8).map((row,i)=>`<li><span>${i+2}등</span><strong>${escape(row.name)}</strong><span>${escape(room?.teams.find(t=>t.id===row.teamId)?.name||'팀 미등록')}</span></li>`).join('');
       window.dispatchEvent(new Event('playroom-remote-state'));
-    },error=>toast(errorMessage(error)));
+    },error=>{firstBuzzer=null;publishBuzzer();toast(errorMessage(error));});
   }
   async function attach(roomCode){
     await connect();const snapshot=await getDoc(roomRef(connection,roomCode));
@@ -64,6 +76,7 @@ export async function initHostLive({getState,toast}){
     if(!state.active||!question){patch.accepting=false;patch.roundId='waiting';lastQuestion=null;}
     else if(question.id!==lastQuestion){patch.roundId=question.id;patch.accepting=!question.revealed;lastQuestion=question.id;}
     else if(question.revealed)patch.accepting=false;
+    if(!state.active||!question||buzzerQuestion!==question.id){firstBuzzer=null;buzzerQuestion=null;publishBuzzer();}
     const target=code;queue=queue.then(()=>updateDoc(roomRef(connection,target),patch)).catch(error=>toast(errorMessage(error)));
   }
   window.addEventListener('playroom-state',event=>publishState(event.detail));

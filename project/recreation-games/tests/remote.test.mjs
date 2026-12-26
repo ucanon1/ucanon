@@ -40,7 +40,7 @@ try{
   assert.equal(await phone.locator('.remote-team').count(),5);assert.equal(await phone.locator('.remote-answer').count(),3);
   assert.equal(await viewer.locator('#answerArea').isVisible(),false);
   await command('image');await viewer.locator('.overlap-cover').waitFor();assert.equal((await state()).question.imageHidden,true);assert.equal(await viewer.locator('.overlap-composite').isVisible(),false);await command('image');await viewer.locator('.overlap-composite').waitFor();assert.equal((await state()).question.imageHidden,false);
-  await command('reveal');assert.equal((await state()).question.revealed,true);await viewer.locator('.answer-chip').first().waitFor();
+  await command('reveal');assert.equal((await state()).question.revealed,true);await viewer.locator('.answer-chip').first().waitFor();await viewer.locator('.overlap-gallery').waitFor();assert.equal(await viewer.locator('.overlap-object').count(),3);
   await command('award','[data-team="0"]');assert.equal((await state()).teams[0].score,10);
   await command('award','[data-team="1"]');assert.equal((await state()).teams[1].score,10);
   await command('undo');assert.equal((await state()).teams[1].score,0);
