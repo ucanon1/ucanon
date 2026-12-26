@@ -3,15 +3,15 @@
   "kind": "image",
   "answer": "옥수수",
   "category": "food",
-  "src": "./assets/photos/corn.jpg",
+  "src": "./assets/photos/corn-focus.jpg",
   "builtin": true,
   "modes": [
     "pieces"
   ],
-  "source": "https://commons.wikimedia.org/wiki/File:Corn_on_the_cob_-_Massachusetts.jpg",
-  "title": "File:Corn on the cob - Massachusetts.jpg",
-  "author": "Daderot",
-  "license": "CC0",
-  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "description": "Corn on the cob - Massachusetts, USA."
+  "source": "https://commons.wikimedia.org/wiki/File:Corn_on_the_cob.jpg",
+  "title": "File:Corn on the cob.jpg",
+  "author": "darwin Bell",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "The following is the author's description of the photograph quoted directly from the photograph's Flickr page.\"One a day food item 20 \""
 }

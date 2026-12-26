@@ -3,15 +3,15 @@
   "kind": "image",
   "answer": "튤립",
   "category": "nature",
-  "src": "./assets/photos/tulip.jpg",
+  "src": "./assets/photos/tulip-focus.jpg",
   "builtin": true,
   "modes": [
     "pieces"
   ],
-  "source": "https://commons.wikimedia.org/wiki/File:%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG",
-  "title": "File:צבעונים.JPG",
-  "author": "Dina L",
-  "license": "CC0",
-  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "description": "חלקת צבעוני רחב עלים (Tulipa gesneriana) בפריחה בגן הבוטני בירושלים. צבעוני רחב עלים הוא צמח נוי תרבותי ממשפחת השושניים. זהו גאופיט בעל בצל שמקורו באסיה. בזכות צבעיהם היפים טופחו זנים רבים של צבעוני, והם נפוצים ברחבי העולם הן בגינון והן למטרות קטיף. במיוחד מפורסמים שדות הצבעונים רחבי הידיים בהולנד. בישראל שותלים את הצבעוני בחורף, הוא גדל לגובה כ-50 ס\"מ ופורח באביב במגוון צבעים."
+  "source": "https://commons.wikimedia.org/wiki/File:Red_and_white_tulip_at_Myddelton_House,_Enfield,_London.jpg",
+  "title": "File:Red and white tulip at Myddelton House, Enfield, London.jpg",
+  "author": "Acabashi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "A red and white tulip cultivar (probably 'Flaming Club') in Myddelton House garden, a garden developed by Edward Augustus Bowles (1865 – 1954), botanist, horticulturalist and Vice President of the Royal Horticultural Society, in Bulls Cross, Enfield, London, England.Camera: Canon EOS 6D with Canon EF 24-105mm F4L IS USM lens.Software: RAW file lens-corrected, optimized and converted with DxO OpticsPro 11 Elite, and further optimized with Adobe Photoshop CS2."
 }

@@ -3,15 +3,15 @@
   "kind": "image",
   "answer": "베개",
   "category": "home",
-  "src": "./assets/photos/pillow.jpg",
+  "src": "./assets/photos/pillow-focus.jpg",
   "builtin": true,
   "modes": [
     "pieces"
   ],
-  "source": "https://commons.wikimedia.org/wiki/File:Pillows_on_a_hotel_bed.jpg",
-  "title": "File:Pillows on a hotel bed.jpg",
-  "author": "Amin",
+  "source": "https://commons.wikimedia.org/wiki/File:Neck_pillow_on_a_white_background_at_a_school.jpg",
+  "title": "File:Neck pillow on a white background at a school.jpg",
+  "author": "Curpharar",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "description": "Pillows on a hotel bed"
+  "description": "A neck pillow on a white background at a school."
 }

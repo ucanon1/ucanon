@@ -158,7 +158,8 @@ body.audience{height:100dvh;min-height:0;display:flex;flex-direction:column}
   .audience #scoreboard .team-score-number{font-size:26px}
 }
 
-.overlap-board.is-loading>img{visibility:hidden}
+.overlap-composite{display:block;position:absolute;inset:0;width:100%;height:100%}
+.overlap-cover{position:absolute;inset:0;display:grid;place-content:center;background:#f4f7f3;color:#6b8178;font-size:16px;font-weight:650;text-align:center;padding:20px}
 .overlap-loading,.overlap-board>.media-error{position:absolute;inset:0;display:grid;place-content:center;margin:0;padding:24px;text-align:center;font-size:13px;line-height:1.7;color:#6b8178}
 .audience .brand{pointer-events:auto}
 .site-header nav{flex-wrap:wrap;justify-content:flex-end;row-gap:8px}
@@ -169,3 +170,27 @@ body.audience{height:100dvh;min-height:0;display:flex;flex-direction:column}
 .connection-qr svg{display:block;width:260px;max-width:100%;height:auto;aspect-ratio:1;flex:none;background:#fff}
 .connection-qr figcaption{font-size:12px;line-height:1.6;color:#5c7b67;text-align:center}
 @media(max-width:400px){.connection-qr{padding:10px}.connection-qr svg{width:240px}}
+
+/* Compact progress at up to 32 pieces, including narrow phones. */
+.progress-dots{max-width:50%;flex-wrap:wrap;justify-content:center;gap:4px}.progress-dots i{flex:0 0 5px}
+.help-dialog{max-width:680px}.help-start{padding:16px 20px 16px 36px;background:#eff5ef;border-radius:12px;font-size:13px;line-height:1.9;margin:16px 0 20px}
+.help-topic{border-top:1px solid #dce7df;padding:15px 0}.help-topic summary{cursor:pointer;font-size:14px;font-weight:700;color:#2f5a4d;line-height:1.6}.help-topic>div{padding:5px 3px 0;font-size:13px;line-height:1.85;color:#536c61}.help-topic h3{font-size:13px;color:#244a3d;margin:15px 0 5px}.help-topic p{margin:9px 0}.help-topic ol{padding-left:22px}.help-topic li{margin:7px 0}.help-topic .help-note{background:#f3f6f2;border-radius:8px;padding:12px;color:#65796e}.help-dialog>.primary{margin-top:16px}
+
+/* A revealed overlap round fits its picture and answers in the host monitor too. */
+.host-overlap-answer .game-panel{height:min(760px,calc(100dvh - 24px));min-height:0;display:flex;flex-direction:column;gap:10px;padding:18px;scroll-margin-top:12px}
+.host-overlap-answer .stage-header,.host-overlap-answer .stage-actions,.host-overlap-answer .answer-area{flex:none}
+.host-overlap-answer .stage-instruction{margin:0;flex:none}.host-overlap-answer .stage-instruction h2{font-size:22px}.host-overlap-answer .stage-instruction p{display:none}
+.host-overlap-answer .question-stage{flex:1;min-height:60px;container-type:size}
+.host-overlap-answer .overlap-board{width:100%;height:100%;max-width:none}
+.host-overlap-answer .stage-progress{display:none}
+.host-overlap-answer .answer-area{margin:0;padding:12px}
+.host-overlap-answer .answer-label{font-size:12px;margin-bottom:6px}
+.host-overlap-answer .answer-chips{gap:8px;justify-content:center}
+.host-overlap-answer .answer-chip{font-size:clamp(24px,3vw,44px);line-height:1.15;padding:8px 12px;overflow-wrap:anywhere;min-width:0}
+.host-overlap-answer .answer-area:has(.answer-chip:nth-child(6)) .answer-chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.host-overlap-answer .answer-area:has(.answer-chip:nth-child(6)) .answer-chip{font-size:clamp(18px,2.4vw,32px);padding:6px}
+.host-overlap-answer .answer-chip small{font-size:11px;line-height:1.2}
+.host-overlap-answer .answer-help{font-size:11px;margin:6px 0 0}
+.host-overlap-answer .stage-actions{margin:0;padding:10px 0 0}
+@media(max-width:600px){.host-overlap-answer .game-panel{padding:12px;gap:8px}.host-overlap-answer .answer-area:has(.answer-chip:nth-child(6)) .answer-chips{grid-template-columns:repeat(3,minmax(0,1fr))}.host-overlap-answer .stage-actions{flex-wrap:wrap;gap:6px}.host-overlap-answer .stage-actions button{padding:9px;font-size:11px}}
+@media(max-height:500px){.host-overlap-answer .stage-instruction,.host-overlap-answer .answer-help{display:none}.host-overlap-answer .game-panel{padding:10px;gap:6px}.host-overlap-answer .answer-chip{font-size:24px}.host-overlap-answer .answer-area:has(.answer-chip:nth-child(6)) .answer-chips{grid-template-columns:repeat(5,minmax(0,1fr))}.host-overlap-answer .answer-area:has(.answer-chip:nth-child(6)) .answer-chip{font-size:18px}.host-overlap-answer .answer-area{padding:8px}}

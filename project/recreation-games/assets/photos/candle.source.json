@@ -3,15 +3,15 @@
   "kind": "image",
   "answer": "촛불",
   "category": "home",
-  "src": "./assets/photos/candle.jpg",
+  "src": "./assets/photos/candle-focus.jpg",
   "builtin": true,
   "modes": [
     "pieces"
   ],
-  "source": "https://commons.wikimedia.org/wiki/File:LA2_Skultuna_kontorsljusstake.jpg",
-  "title": "File:LA2 Skultuna kontorsljusstake.jpg",
-  "author": "LA2",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "description": "Hogscraper office candlestick in brass, made by Skultuna mässingsbruk, Sweden."
+  "source": "https://commons.wikimedia.org/wiki/File:Candle.jpg",
+  "title": "File:Candle.jpg",
+  "author": "User:Paolostefano1412",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "description": "A lit candle in the dark"
 }

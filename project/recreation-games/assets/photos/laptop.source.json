@@ -3,15 +3,15 @@
   "kind": "image",
   "answer": "노트북",
   "category": "home",
-  "src": "./assets/photos/laptop.jpg",
+  "src": "./assets/photos/laptop-focus.jpg",
   "builtin": true,
   "modes": [
     "pieces"
   ],
-  "source": "https://commons.wikimedia.org/wiki/File:Laptop_image.jpg",
-  "title": "File:Laptop image.jpg",
-  "author": "Darakshanehaluddin",
-  "license": "CC0",
-  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "description": "Laptop image"
+  "source": "https://commons.wikimedia.org/wiki/File:HP_Pavilion_dv2000_laptop.jpg",
+  "title": "File:HP Pavilion dv2000 laptop.jpg",
+  "author": "Aaron Patterson from Redding CA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "description": "A HP Pavilion dv2000 laptop computer."
 }

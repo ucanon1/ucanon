@@ -3,15 +3,15 @@
   "kind": "image",
   "answer": "냉장고",
   "category": "home",
-  "src": "./assets/photos/fridge.jpg",
+  "src": "./assets/photos/fridge-focus.jpg",
   "builtin": true,
   "modes": [
     "pieces"
   ],
-  "source": "https://commons.wikimedia.org/wiki/File:Open_refrigerator_with_food_at_night.jpg",
-  "title": "File:Open refrigerator with food at night.jpg",
-  "author": "W.carter",
+  "source": "https://commons.wikimedia.org/wiki/File:Refrigerator_1_2017-03-21.jpg",
+  "title": "File:Refrigerator 1 2017-03-21.jpg",
+  "author": "FASTILY",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "description": "An open domestic refrigerator with food and drink at night.The photo is stacked for focus and light from five photos.The only light source used is the normal lamp in the fridge. The fridge in an Electrolux, model ERB34253W with a net volume of 188 litres (6.6 cu ft).The fridge contains four eggs, a green bell pepper, a jar of chili, three bottles of grapefruit soda, three cans of coconut milk, three bottles of pear cider, a bottle of carbonated water, a bottle of soy sauce, a plate of sliced ham, a container with butter, a round cheese, a jar of sliced, pickled cucumber, a pitcher with crushed, roasted cacao beans, two lemons, some tomatoes, a box with grapes, carrots, yellow onions and oran"
+  "description": "Refrigerator"
 }

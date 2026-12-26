@@ -3,15 +3,15 @@
   "kind": "image",
   "answer": "아보카도",
   "category": "food",
-  "src": "./assets/photos/avocado.jpg",
+  "src": "./assets/photos/avocado-focus.jpg",
   "builtin": true,
   "modes": [
     "pieces"
   ],
-  "source": "https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG",
-  "title": "File:Persea americana fruit 2.JPG",
-  "author": "B.navez",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "description": "Avocados (Persea americana)"
+  "source": "https://commons.wikimedia.org/wiki/File:Avocado_Whole_and_Crossection.jpg",
+  "title": "File:Avocado Whole and Crossection.jpg",
+  "author": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "description": "Avocado, Unknown Cultivar Camera data Camera Canon EOS 400D Lens Canon EF 70-200mm f4L w/ 12mm extension tube Flash Flashes rear left and front right Focal length 98 mm Aperture f/11 Exposure time 1/200 s Sensivity ISO 100"
 }

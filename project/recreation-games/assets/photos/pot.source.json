@@ -3,15 +3,15 @@
   "kind": "image",
   "answer": "냄비",
   "category": "home",
-  "src": "./assets/photos/pot.jpg",
+  "src": "./assets/photos/pot-focus.jpg",
   "builtin": true,
   "modes": [
     "pieces"
   ],
-  "source": "https://commons.wikimedia.org/wiki/File:Metal_Cooking_pot.jpg",
-  "title": "File:Metal Cooking pot.jpg",
-  "author": "Bisasco baby",
-  "license": "CC BY 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-  "description": "Mental cooking pot"
+  "source": "https://commons.wikimedia.org/wiki/File:Nickel_silver_pot.jpg",
+  "title": "File:Nickel silver pot.jpg",
+  "author": "국립국어원",
+  "license": "CC BY-SA 2.0 kr",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en",
+  "description": "Nickel silver pot"
 }

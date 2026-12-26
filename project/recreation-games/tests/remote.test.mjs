@@ -36,9 +36,10 @@ try{
   await other.locator('#buzzButton:enabled').waitFor();await other.locator('#buzzButton').click();
   await phone.waitForFunction(()=>document.getElementById('remoteBuzz').textContent.includes('민준'));
   const popup=host.waitForEvent('popup');await host.locator('#displayButton').click();const viewer=await popup;
-  await viewer.locator('.overlap-image').first().waitFor();
+  await viewer.locator('.overlap-composite').first().waitFor();
   assert.equal(await phone.locator('.remote-team').count(),5);assert.equal(await phone.locator('.remote-answer').count(),3);
   assert.equal(await viewer.locator('#answerArea').isVisible(),false);
+  await command('image');await viewer.locator('.overlap-cover').waitFor();assert.equal((await state()).question.imageHidden,true);assert.equal(await viewer.locator('.overlap-composite').isVisible(),false);await command('image');await viewer.locator('.overlap-composite').waitFor();assert.equal((await state()).question.imageHidden,false);
   await command('reveal');assert.equal((await state()).question.revealed,true);await viewer.locator('.answer-chip').first().waitFor();
   await command('award','[data-team="0"]');assert.equal((await state()).teams[0].score,10);
   await command('award','[data-team="1"]');assert.equal((await state()).teams[1].score,10);

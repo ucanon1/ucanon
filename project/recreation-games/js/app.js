@@ -1,10 +1,11 @@
-import { STORAGE_KEY, MODES, TEAM_COLORS, initialState, pickItems, uniqueAnswers, makeTiles, revealOrder, remainingSeconds, award, undo, isOneWord, readState, itemsForMode, selectedItems } from './core.js';
+import { STORAGE_KEY, MODES, TEAM_COLORS, initialState, pickItems, uniqueAnswers, makeOverlapLayout, makeTiles, revealOrder, remainingSeconds, award, undo, isOneWord, readState, itemsForMode, selectedItems } from './core.js';
 import { audioItems, modeIcons } from './art.js';
 import { illustrationItems } from './illustrations.js';
 import { photoItems } from './photo-catalog.js';
 import { SOUND_CATEGORIES } from './audio-catalog.js';
 import { getMedia, saveMedia, deleteMedia } from './library.js';
 import { createAudienceSync } from './audience-sync.js';
+import { renderOverlap, clearOverlap } from './overlap-stage.js';
 
 const $ = id => document.getElementById(id);
 const escapeHTML = value => String(value).replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
@@ -12,6 +13,7 @@ const audience = new URLSearchParams(location.search).get('display') === '1';
 let state = initialState();
 let displaySync=null;
 let remoteRevision=crypto.randomUUID();
+let presentedOverlapAnswer = null;
 let customItems = [], selectedAnswer = null, bankMode = 'sound', bankCategory = '', bankSearch = '', toastTimeout, currentAudioId = null, settingsTeams = [];
 const PICTURE_CATEGORIES={home:'생활 사물',food:'과일·음식',animal:'동물',vehicle:'탈것',nature:'자연',custom:'직접 추가'};
 let storageAvailable = true;
@@ -42,7 +44,7 @@ function remoteSnapshot(){
   const buzzer=$('liveBuzzPanel')?.hidden?'':firstBuzzer?.children.length?[...firstBuzzer.children].map(element=>element.textContent).join(' · '):firstBuzzer?.textContent||'';
   return structuredClone({revision:remoteRevision,questionId:q?.id||'',phase:$('resultDialog').open?'results':!state.active?'lobby':q?'question':'ready',mode:state.mode,round:state.round,
     teams:state.teams,points:state.settings.points,showHostAnswers:state.settings.showHostAnswers,timer:state.timer,
-    question:q?{id:q.id,mode:q.mode,answers:q.answers,revealed:q.revealed,awards:q.awards,points:q.points,seconds:q.seconds,visible:q.visible,total:q.tiles.length}:null,
+    question:q?{id:q.id,mode:q.mode,answers:q.answers,revealed:q.revealed,awards:q.awards,points:q.points,seconds:q.seconds,visible:q.visible,total:q.tiles.length,imageHidden:q.imageHidden===true}:null,
     canUndo:!!state.history.length,audioPlaying:!audio.paused,buzzer});
 }
 async function executeRemote(command){
@@ -50,7 +52,7 @@ async function executeRemote(command){
   if(command.revision!==remoteRevision||command.questionId!==(state.question?.id||''))throw new Error('PC에서 문제가 바뀌었어요. 현재 화면에서 다시 눌러 주세요.');
   if(document.querySelector('dialog[open]:not(#remoteDialog):not(#resultDialog)'))throw new Error('PC에서 열려 있는 설정 창을 먼저 닫아 주세요.');
   const q=state.question,action=command.action;
-  if(['next','reveal','piece','timer','audio','repeat','award'].includes(action)&&(!state.active||!q))throw new Error('먼저 게임을 시작해 주세요.');
+  if(['next','reveal','piece','image','timer','audio','repeat','award'].includes(action)&&(!state.active||!q))throw new Error('먼저 게임을 시작해 주세요.');
   if(['start','next','mode'].includes(action)){
     const mode=action==='mode'?command.mode:state.mode;
     if(!MODES[mode])throw new Error('게임을 다시 선택해 주세요.');
@@ -60,6 +62,7 @@ async function executeRemote(command){
   else if(action==='resume'){if(!q)throw new Error('이어 할 문제가 없어요.');state.mode=q.mode;state.active=true;persist();render();}
   else if(action==='next')startQuestion();
   else if(action==='reveal')revealAnswer();
+  else if(action==='image'){if(q.mode!=='overlap')throw new Error('겹침 게임에서 사용할 수 있어요.');toggleOverlapImage();}
   else if(action==='piece'){if(q.mode!=='pieces'||q.revealed||q.visible>=q.tiles.length)throw new Error('더 공개할 조각이 없어요.');revealPiece();}
   else if(action==='timer'){if(!q.seconds)throw new Error('제한 시간이 없는 문제예요.');toggleTimer();}
   else if(action==='audio'||action==='repeat'){if(q.mode!=='sound')throw new Error('소리 게임에서 사용할 수 있어요.');if(await toggleAudio(action==='repeat')===false)throw new Error('PC에서 소리 재생을 한 번 눌러 재생 권한을 열어 주세요.');}
@@ -93,7 +96,7 @@ function confirmAction(title, message) {
 }
 function renderLobby() {
   $('heroObjectOne').innerHTML = '<img src="./assets/illustrations/camera.webp" alt="" width="140" height="140">'; $('heroObjectTwo').innerHTML = '<img src="./assets/illustrations/umbrella.webp" alt="" width="140" height="140">';
-  $('gameCards').innerHTML = Object.entries(MODES).map(([key,mode]) => `<button class="game-card ${mode.color} ${state.mode===key?'selected':''}" data-mode="${key}" aria-pressed="${state.mode===key}"><div class="card-top"><span class="mode-icon">${modeIcons[key]}</span><span class="card-index">GAME ${mode.number}</span></div>${state.mode===key?'<span class="selected-check">✓</span>':''}<strong class="card-title">${mode.title}</strong><p>${mode.subtitle}</p><div class="card-foot"><span class="tag">${key==='sound'?'다시 듣기 가능':key==='overlap'?`${state.settings.overlap}개 사물 · 2–10개 선택`:`${state.settings.pieces}조각 · 5–20조각 선택`}</span><span class="card-arrow">↗</span></div></button>`).join('');
+  $('gameCards').innerHTML = Object.entries(MODES).map(([key,mode]) => `<button class="game-card ${mode.color} ${state.mode===key?'selected':''}" data-mode="${key}" aria-pressed="${state.mode===key}"><div class="card-top"><span class="mode-icon">${modeIcons[key]}</span><span class="card-index">GAME ${mode.number}</span></div>${state.mode===key?'<span class="selected-check">✓</span>':''}<strong class="card-title">${mode.title}</strong><p>${mode.subtitle}</p><div class="card-foot"><span class="tag">${key==='sound'?'다시 듣기 가능':key==='overlap'?`${state.settings.overlap}개 사물 · 2–10개 선택`:`${state.settings.pieces}조각 · 5–32조각 선택`}</span><span class="card-arrow">↗</span></div></button>`).join('');
   $('teamCount').innerHTML = [2,3,4,5].map(n => `<button type="button" data-count="${n}" class="${state.teams.length===n?'active':''}" aria-pressed="${state.teams.length===n}">${n}팀</button>`).join('');
   $('teamFields').innerHTML = state.teams.map((team,i) => `<label class="team-field" style="--team:${TEAM_COLORS[i]}"><span class="team-number">${i+1}</span><input aria-label="${i+1}팀 이름" data-team-name="${team.id}" maxlength="16" value="${escapeHTML(team.name)}" placeholder="${i+1}팀"></label>`).join('') + (state.teams.length<5?'<button class="team-placeholder" data-add-team>+ 팀 추가</button>':'');
   $('lobbyPoints').textContent = `${state.settings.points}점`;
@@ -114,9 +117,9 @@ function startQuestion(mode = state.mode) {
   state.used[mode] = choice.used;
   const tiles = mode==='pieces' ? makeTiles(state.settings.pieces) : [];
   state.question = {
-    id:crypto.randomUUID(), mode, answers:choice.picked.map(({id,answer})=>({id,answer})), revealed:false, awards:{}, points:state.settings.points, seconds:state.settings.seconds,
+    id:crypto.randomUUID(), mode, answers:choice.picked.map(({id,answer})=>({id,answer})), revealed:false, imageHidden:false, awards:{}, points:state.settings.points, seconds:state.settings.seconds,
     tiles, order:tiles.length?revealOrder(tiles):[], visible:tiles.length?1:0,
-    layout:choice.picked.map((_,i)=>({x:50+Math.cos(i*2.399)*Math.min(21,8+count),y:50+Math.sin(i*2.399)*Math.min(19,7+count),rotation:Math.round(Math.random()*60-30),size:count<=3?75:count<=6?66:58})),
+    layout:mode==='overlap'?makeOverlapLayout(count):choice.picked.map(()=>({x:50,y:50,rotation:0,size:75})),
   };
   selectedAnswer = state.question.answers[0].id;
   state.timer = {remaining:state.settings.seconds,endsAt:null};
@@ -138,6 +141,8 @@ function renderReady() {
   renderScores();renderTimer();
 }
 function render() {
+  if(!state.active||!state.question){document.body.classList.remove('host-overlap-answer');presentedOverlapAnswer=null;}
+  if(!state.active||!state.question||state.question.mode!=='overlap')clearOverlap();
   document.body.classList.toggle('audience',audience);
   renderHostAnswers();
   $('lobby').hidden = state.active || audience;
@@ -152,24 +157,9 @@ function render() {
   }
   $('saveStatus').textContent = storageAvailable ? '이 브라우저에 자동 저장됩니다' : '자동 저장 불가 · 창을 닫지 마세요';
 }
-function revealOverlapTogether(board) {
-  const images=[...board.querySelectorAll('img')];
-  if(images.every(img=>img.complete&&img.naturalWidth>0))return;
-  board.classList.add('is-loading');
-  board.setAttribute('aria-busy','true');
-  const notice=document.createElement('p');
-  notice.className='overlap-loading';notice.setAttribute('role','status');
-  notice.textContent='문제 이미지를 준비하고 있어요…';board.append(notice);
-  // Keep every layer concealed until the slowest image has loaded and decoded.
-  Promise.all(images.map(img=>img.decode())).then(()=>{
-    if(!board.isConnected)return;
-    notice.remove();board.classList.remove('is-loading');board.removeAttribute('aria-busy');
-  }).catch(()=>{
-    if(!board.isConnected)return;
-    const error=document.createElement('p');error.className='media-error';
-    error.textContent='문제 이미지를 불러오지 못했어요. 새로고침하거나 다음 문제로 넘어가 주세요.';
-    board.replaceChildren(error);board.classList.remove('is-loading');board.removeAttribute('aria-busy');
-  });
+function toggleOverlapImage(){
+  if(audience||!state.active||state.question?.mode!=='overlap')return;
+  state.question.imageHidden=!state.question.imageHidden;persist();renderQuestion();
 }
 function renderQuestion() {
   $('stageActions').hidden=false;
@@ -188,27 +178,21 @@ function renderQuestion() {
     $('stageProgress').textContent = '필요한 만큼 다시 들어도 좋아요';
     renderAudioState();
   } else {
-    const board = document.createElement('div'); board.className = `image-board ${q.mode==='overlap'?'overlap-board':''}`;
-    let missing = false;
-    q.answers.forEach((answer,i) => {
-      const item = itemFor(answer.id);
-      if (!item) { missing = true; return; }
-      const img = document.createElement('img'); img.src = item.src; img.alt = q.revealed?answer.answer:'이름을 맞힐 사물'; img.draggable = false;
-      if(q.mode!=='overlap')img.onerror = () => toast('문제 이미지를 읽을 수 없어요. 다음 문제로 넘어가 주세요.');
-      if (q.mode==='overlap') {
-        const layout = q.layout[i]; img.className = 'overlap-image';
-        img.style.cssText = `--x:${layout.x}%;--y:${layout.y}%;--rotation:${layout.rotation}deg;--size:${layout.size}%;z-index:${i+1}`;
-      }
-      board.append(img);
-    });
-    if (q.mode==='pieces') q.tiles.forEach((tile,i) => {
-      const cover = document.createElement('div'); cover.className = `tile-cover ${q.revealed||q.order.slice(0,q.visible).includes(i)?'open':''}`;
-      cover.style.cssText = `left:${tile.x*100}%;top:${tile.y*100}%;width:${tile.w*100}%;height:${tile.h*100}%`;
-      cover.textContent = i+1; cover.setAttribute('aria-hidden','true'); board.append(cover);
-    });
-    stage.replaceChildren(board);
-    if (missing) stage.innerHTML = '<p class="media-error">추가한 이미지가 이 브라우저에 없어요.<br>문제 보관함을 확인하거나 다음 문제로 넘어가 주세요.</p>';
-    else if(q.mode==='overlap')revealOverlapTogether(board);
+    if(q.mode==='overlap')renderOverlap(stage,q,q.answers.map(answer=>itemFor(answer.id)));
+    else {
+      const board=document.createElement('div');board.className='image-board';
+      const answer=q.answers[0],item=itemFor(answer.id);
+      if(item){
+        const img=new Image();img.src=item.src;img.alt=q.revealed?answer.answer:'이름을 맞힐 사물';img.draggable=false;
+        img.onerror=()=>toast('문제 이미지를 읽을 수 없어요. 다음 문제로 넘어가 주세요.');board.append(img);
+        q.tiles.forEach((tile,i)=>{
+          const cover=document.createElement('div');cover.className=`tile-cover ${q.revealed||q.order.slice(0,q.visible).includes(i)?'open':''}`;
+          cover.style.cssText=`left:${tile.x*100}%;top:${tile.y*100}%;width:${tile.w*100}%;height:${tile.h*100}%`;
+          cover.textContent=i+1;cover.setAttribute('aria-hidden','true');board.append(cover);
+        });
+        stage.replaceChildren(board);
+      }else stage.innerHTML='<p class="media-error">추가한 이미지가 이 브라우저에 없어요.<br>문제 보관함을 확인하거나 다음 문제로 넘어가 주세요.</p>';
+    }
     if (q.mode==='pieces') {
       const visible = q.revealed?q.tiles.length:q.visible;
       $('stageProgress').innerHTML = `<span class="progress-dots" aria-hidden="true">${q.tiles.map((_,i)=>`<i class="${i<visible?'on':''}"></i>`).join('')}</span>${visible} / ${q.tiles.length}조각 공개`;
@@ -216,7 +200,8 @@ function renderQuestion() {
       $('pieceButton').onclick = revealPiece;
     } else {
       $('stageProgress').textContent = `정답 한 단어당 ${q.points}점 · 총 ${q.answers.length*q.points}점`;
-      $('modeAction').innerHTML = '<span class="small muted">서로 다른 사물이 숨어 있어요</span>';
+      $('modeAction').innerHTML=`<button class="secondary" id="overlapVisibility" aria-pressed="${q.imageHidden===true}">${q.imageHidden?'이미지 다시 보기':'이미지 잠시 숨기기'}</button>`;
+      if(!audience)$('overlapVisibility').onclick=toggleOverlapImage;
     }
   }
   $('answerButton').disabled = q.revealed;
@@ -236,6 +221,12 @@ function renderHostAnswers() {
 }
 function renderAnswers() {
   const q = state.question;
+  const showOverlapAnswer=!audience&&state.active&&q?.mode==='overlap'&&q.revealed;
+  document.body.classList.toggle('host-overlap-answer',showOverlapAnswer);
+  if(showOverlapAnswer&&presentedOverlapAnswer!==q.id){
+    presentedOverlapAnswer=q.id;
+    requestAnimationFrame(()=>{if(document.body.classList.contains('host-overlap-answer'))document.querySelector('.game-panel').scrollIntoView({block:'start',behavior:'instant'});});
+  }else if(!showOverlapAnswer)presentedOverlapAnswer=null;
   renderHostAnswers();
   $('answerArea').hidden = !q?.revealed;
   if (!q?.revealed) { $('answerArea').replaceChildren(); return; }

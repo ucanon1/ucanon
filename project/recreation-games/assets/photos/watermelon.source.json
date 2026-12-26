@@ -3,15 +3,15 @@
   "kind": "image",
   "answer": "수박",
   "category": "food",
-  "src": "./assets/photos/watermelon.jpg",
+  "src": "./assets/photos/watermelon-focus.jpg",
   "builtin": true,
   "modes": [
     "pieces"
   ],
-  "source": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg",
-  "title": "File:Taiwan 2009 Tainan City Organic Farm Watermelon FRD 7962.jpg",
-  "author": "Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia)",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "description": "Watermelon in a small-scale organic farm in Tainan City, Taiwan"
+  "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Whole_watermelon_before_cutting.jpg",
+  "title": "File:Liat Portal for Foodie Disorder - Whole watermelon before cutting.jpg",
+  "author": "HaJunkiyada",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "High-quality photograph by Liat Portal showing a whole watermelon viewed from above, with pale green rind and dark green striping radiating from the stem scar. This image documents a watermelon as part of the Foodie Disorder global food culture archive."
 }

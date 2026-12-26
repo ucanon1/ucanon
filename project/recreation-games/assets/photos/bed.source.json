@@ -3,15 +3,15 @@
   "kind": "image",
   "answer": "침대",
   "category": "home",
-  "src": "./assets/photos/bed.jpg",
+  "src": "./assets/photos/bed-focus.jpg",
   "builtin": true,
   "modes": [
     "pieces"
   ],
-  "source": "https://commons.wikimedia.org/wiki/File:2008-04-12_Freilichtmuseum_Detmold_(11).jpg",
-  "title": "File:2008-04-12 Freilichtmuseum Detmold (11).jpg",
-  "author": "R-E-AL (talk | contribs | Gallery) (German Wikipedia)",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "description": "Westfälisches Freilichtmuseum in Detmold / Germany"
+  "source": "https://commons.wikimedia.org/wiki/File:Bed.jpg",
+  "title": "File:Bed.jpg",
+  "author": "Gausanchennai",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Sleeping bed"
 }

@@ -37,7 +37,7 @@ service cloud.firestore {
       function validCommand(command) {
         return command is map && command.keys().hasOnly(['id','action','revision','questionId','teamId','answerId','mode','createdAt'])
           && command.id is string && command.id.size() == 36
-          && command.action in ['start','resume','next','reveal','piece','timer','audio','repeat','award','adjustUp','adjustDown','undo','mode','home','finish','continue']
+          && command.action in ['start','resume','next','reveal','piece','image','timer','audio','repeat','award','adjustUp','adjustDown','undo','mode','home','finish','continue']
           && command.revision == resource.data.snapshot.revision && command.questionId == resource.data.snapshot.questionId
           && command.teamId is int && command.teamId >= -1 && command.teamId <= 4
           && command.answerId is string && command.answerId.size() <= 100

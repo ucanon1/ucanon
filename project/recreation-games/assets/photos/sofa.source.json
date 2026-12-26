@@ -3,15 +3,15 @@
   "kind": "image",
   "answer": "소파",
   "category": "home",
-  "src": "./assets/photos/sofa.jpg",
+  "src": "./assets/photos/sofa-focus.jpg",
   "builtin": true,
   "modes": [
     "pieces"
   ],
-  "source": "https://commons.wikimedia.org/wiki/File:2009-05-16_Main_office_lobby_at_Hampton_Forest_Apartments.jpg",
-  "title": "File:2009-05-16 Main office lobby at Hampton Forest Apartments.jpg",
-  "author": "Ildar Sagdejev (Specious)",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "description": "Comfortable seating inside the lobby of the main office building at Hampton Forest Apartment Homes at 901 Chalk Level Road in Durham, North Carolina."
+  "source": "https://commons.wikimedia.org/wiki/File:Sofa_MET_119569.jpg",
+  "title": "File:Sofa MET 119569.jpg",
+  "author": "The Metropolitan Museum of Art",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "American; Sofa; Furniture"
 }

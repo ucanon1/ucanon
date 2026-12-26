@@ -3,15 +3,15 @@
   "kind": "image",
   "answer": "신발",
   "category": "home",
-  "src": "./assets/photos/shoe.jpg",
+  "src": "./assets/photos/shoe-focus.jpg",
   "builtin": true,
   "modes": [
     "pieces"
   ],
-  "source": "https://commons.wikimedia.org/wiki/File:Skor_fr%C3%A5n_1700-_till_1960-talet_-_Nordiska_Museet_-_NMA.0056302.jpg",
-  "title": "File:Skor från 1700- till 1960-talet - Nordiska Museet - NMA.0056302.jpg",
-  "author": "Birgit Brånvall / Nordiska museet",
-  "license": "CC BY 3.0 no",
-  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/no/deed.en",
-  "description": "Skor från 1700- till 1960-talet. Översta hyllan från vänster 1910-1940. Mittenhyllan 1600-1850. Understa hyllan, 1700-1960-tal."
+  "source": "https://commons.wikimedia.org/wiki/File:Keds_Champion_sneaker,_woman%27s,_1916_-_Bata_Shoe_Museum_-_DSC00729.JPG",
+  "title": "File:Keds Champion sneaker, woman's, 1916 - Bata Shoe Museum - DSC00729.JPG",
+  "author": "Daderot",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "description": "Exhibit in the Bata Shoe Museum, Toronto, Ontario, Canada. This item is old enough so that its design is in the public domain. The museum permitted photography without restriction."
 }

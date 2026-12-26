@@ -32,7 +32,7 @@ async function fits(page,label){
 }
 try{
   await mkdir(out,{recursive:true});await host.goto(base);
-  await host.locator('[data-count="5"]').click();await host.locator('#startButton').click();
+  await host.locator('#settingsButton').click();await host.locator('#piecesRange').fill('32');await host.locator('#settingsForm button[type=submit]').click();await host.locator('[data-count="5"]').click();await host.locator('#startButton').click();
   const popup=host.waitForEvent('popup');await host.locator('#displayButton').click();const viewer=await popup;
   await viewer.locator('.sound-stage').waitFor();
   for(const [mode,count] of [['sound',1],['overlap',3],['overlap',10],['pieces',1]]){

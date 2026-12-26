@@ -3,15 +3,15 @@
   "kind": "image",
   "answer": "조개",
   "category": "nature",
-  "src": "./assets/photos/seashell.jpg",
+  "src": "./assets/photos/seashell-focus.jpg",
   "builtin": true,
   "modes": [
     "pieces"
   ],
-  "source": "https://commons.wikimedia.org/wiki/File:Conchiglie_Seashells_01.jpg",
-  "title": "File:Conchiglie Seashells 01.jpg",
-  "author": "Alessio Sbarbaro User_talk:Yoggysot",
-  "license": "CC BY-SA 2.5",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-  "description": "Seashells in Valencia beach (Spain)"
+  "source": "https://commons.wikimedia.org/wiki/File:Seashell.jpg",
+  "title": "File:Seashell.jpg",
+  "author": "Kriti.kuhoo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "A beautiful seashell"
 }

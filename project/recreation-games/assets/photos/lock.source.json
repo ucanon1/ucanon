@@ -3,15 +3,15 @@
   "kind": "image",
   "answer": "자물쇠",
   "category": "home",
-  "src": "./assets/photos/lock.jpg",
+  "src": "./assets/photos/lock-focus.jpg",
   "builtin": true,
   "modes": [
     "pieces"
   ],
-  "source": "https://commons.wikimedia.org/wiki/File:Padlock_kl%C3%B3dka_ubt.JPG",
-  "title": "File:Padlock klódka ubt.JPG",
-  "author": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "description": "padlock"
+  "source": "https://commons.wikimedia.org/wiki/File:Padlock_infront_of_isolated_white_background_01.jpg",
+  "title": "File:Padlock infront of isolated white background 01.jpg",
+  "author": "Jonatan Svensson Glad",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Padlock infront of isolated white background."
 }

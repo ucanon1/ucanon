@@ -3,15 +3,15 @@
   "kind": "image",
   "answer": "양배추",
   "category": "food",
-  "src": "./assets/photos/cabbage.jpg",
+  "src": "./assets/photos/cabbage-focus.jpg",
   "builtin": true,
   "modes": [
     "pieces"
   ],
-  "source": "https://commons.wikimedia.org/wiki/File:Fresh_Cabbage_in_Basin.jpg",
-  "title": "File:Fresh Cabbage in Basin.jpg",
-  "author": "Uthman salma",
-  "license": "CC0",
-  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "description": "Fresh cabbage for sale at Tamale market"
+  "source": "https://commons.wikimedia.org/wiki/File:Individual_cabbage_in_a_cabbage_field_-_geograph.org.uk_-_6601083.jpg",
+  "title": "File:Individual cabbage in a cabbage field - geograph.org.uk - 6601083.jpg",
+  "author": "Neil Theasby",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "description": "Individual cabbage in a cabbage field"
 }

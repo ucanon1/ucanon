@@ -1,13 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { initialState, makeTiles, revealOrder, pickItems, uniqueAnswers, award, undo, remainingSeconds, isOneWord, readState,itemsForMode,selectedItems } from '../js/core.js';
+import { initialState, makeTiles, makeOverlapLayout, revealOrder, pickItems, uniqueAnswers, award, undo, remainingSeconds, isOneWord, readState,itemsForMode,selectedItems } from '../js/core.js';
 import { imageItems, audioItems } from '../js/art.js';
 import {illustrationItems}from'../js/illustrations.js';
 import {photoItems}from'../js/photo-catalog.js';
 import{existsSync}from'node:fs';
 
 test('all supported piece counts cover the whole image without overlap', () => {
-  for(let n=5;n<=20;n++){
+  for(let n=5;n<=32;n++){
     const tiles=makeTiles(n); assert.equal(tiles.length,n);
     assert.ok(Math.abs(tiles.reduce((sum,t)=>sum+t.w*t.h,0)-1)<1e-10);
     for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){
@@ -17,7 +17,7 @@ test('all supported piece counts cover the whole image without overlap', () => {
     }
     const order=revealOrder(tiles);assert.equal(new Set(order).size,n);assert.ok(order.every(i=>i>=0&&i<n));
   }
-  assert.throws(()=>makeTiles(4));assert.throws(()=>makeTiles(21));
+  assert.throws(()=>makeTiles(4));assert.throws(()=>makeTiles(33));
 });
 test('built-in answers are single words and image pool supports ten unique objects',()=>{
   assert.equal(imageItems.length,20);assert.equal(audioItems.length,99);
@@ -82,4 +82,16 @@ test('global host answer preference persists and older saves default to hidden',
   s.settings.showHostAnswers=true;assert.equal(readState(JSON.stringify(s)).settings.showHostAnswers,true);
   delete s.settings.showHostAnswers;assert.equal(readState(JSON.stringify(s)).settings.showHostAnswers,false);
   s.settings.showHostAnswers='true';assert.equal(readState(JSON.stringify(s)).settings.showHostAnswers,false);
+});
+
+test('32-piece sessions survive reload and out-of-range settings are rejected',()=>{
+  const s=initialState();s.active=true;s.mode='pieces';s.settings.pieces=32;
+  const tiles=makeTiles(32);s.question={id:'max-pieces',mode:'pieces',answers:[{id:'photo-apple',answer:'사과'}],revealed:false,awards:{},points:10,seconds:60,visible:32,tiles,order:revealOrder(tiles),layout:[{x:50,y:50,rotation:0,size:75}]};
+  const restored=readState(JSON.stringify(s));assert.equal(restored.question.tiles.length,32);assert.equal(restored.question.visible,32);assert.equal(restored.question.imageHidden,false);
+  s.settings.pieces=33;assert.equal(readState(JSON.stringify(s)),null);s.settings.pieces=32;s.question.tiles.push(tiles[0]);assert.equal(readState(JSON.stringify(s)),null);
+});
+test('overlap layout keeps object centers together with mixed orientations',()=>{
+  const layout=makeOverlapLayout(10);assert.equal(layout.length,10);
+  assert.ok(layout.every(p=>p.x>=42&&p.x<=58&&p.y>=43&&p.y<=57&&Math.abs(p.rotation)>=25&&Math.abs(p.rotation)<=140));
+  assert.ok(new Set(layout.map(p=>p.rotation)).size>1);
 });

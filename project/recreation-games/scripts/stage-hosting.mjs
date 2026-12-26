@@ -1,5 +1,5 @@
 // Stage only the recreation app and its required font for public hosting.
-import{mkdir,copyFile,readdir,writeFile}from'node:fs/promises';
+import{mkdir,copyFile,readdir,writeFile,unlink}from'node:fs/promises';
 import{fileURLToPath}from'node:url';
 import path from'node:path';
 const root=fileURLToPath(new URL('../',import.meta.url));
@@ -11,7 +11,10 @@ for(const file of await readdir(path.join(root,'js')))if(file.endsWith('.js'))aw
 await copyFile(path.join(root,'js/qrcode-generator.LICENSE.txt'),path.join(destination,'js/qrcode-generator.LICENSE.txt'));
 for(const dir of ['audio','objects','photos','illustrations']){
  await mkdir(path.join(destination,'assets',dir),{recursive:true});
- for(const file of await readdir(path.join(root,'assets',dir)))if(/\.(mp3|svg|jpg|jpeg|png|webp)$/i.test(file))await copyFile(path.join(root,'assets',dir,file),path.join(destination,'assets',dir,file));
+ const files=await readdir(path.join(root,'assets',dir));
+ // Remove previously staged assets that have been replaced in the source library.
+ for(const file of await readdir(path.join(destination,'assets',dir)))if(/\.(mp3|svg|jpg|jpeg|png|webp)$/i.test(file)&&!files.includes(file))await unlink(path.join(destination,'assets',dir,file));
+ for(const file of files)if(/\.(mp3|svg|jpg|jpeg|png|webp)$/i.test(file))await copyFile(path.join(root,'assets',dir,file),path.join(destination,'assets',dir,file));
 }
 const fonts=path.resolve(root,'../../fonts'),fontDest=path.join(root,'.hosting-public/fonts');await mkdir(path.join(fontDest,'licenses'),{recursive:true});
 await copyFile(path.join(root,'assets/illustrations/prompts.json'),path.join(destination,'assets/illustrations/prompts.json'));

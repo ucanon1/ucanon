@@ -31,8 +31,17 @@ export function pickItems(pool, count, used, random = Math.random) {
 export function uniqueAnswers(items) {
   return items.filter((item, i) => items.findIndex(other => other.answer === item.answer) === i);
 }
+export function makeOverlapLayout(count,random=Math.random){
+  const offset=random()*Math.PI*2;
+  return Array.from({length:count},(_,i)=>({
+    x:50+Math.cos(offset+i*2.399)*(4+random()*4),
+    y:50+Math.sin(offset+i*2.399)*(3+random()*4),
+    rotation:(random()<.5?-1:1)*(25+Math.round(random()*115)),
+    size:(count<=3?88:82)+Math.round(random()*6),
+  }));
+}
 export function makeTiles(count) {
-  if (!Number.isInteger(count) || count < 5 || count > 20) throw new Error('조각 수는 5~20이어야 합니다.');
+  if (!Number.isInteger(count) || count < 5 || count > 32) throw new Error('조각 수는 5~32이어야 합니다.');
   const rows = Math.floor(Math.sqrt(count));
   const baseColumns = Math.floor(count / rows);
   const extra = count % rows;
@@ -80,16 +89,17 @@ export function readState(value) {
     if (!s.selection) s.selection={sound:null,overlap:null,pieces:null};
     if (!['sound','overlap','pieces'].every(mode=>s.selection[mode]===null||(Array.isArray(s.selection[mode])&&s.selection[mode].every(id=>typeof id==='string')))) return null;
     const c = s.settings;
-    if (!c || !Number.isInteger(c.overlap) || c.overlap < 2 || c.overlap > 10 || !Number.isInteger(c.pieces) || c.pieces < 5 || c.pieces > 20 || ![5,10,20,50,100].includes(c.points) || ![0,30,60,90,120].includes(c.seconds)) return null;
+    if (!c || !Number.isInteger(c.overlap) || c.overlap < 2 || c.overlap > 10 || !Number.isInteger(c.pieces) || c.pieces < 5 || c.pieces > 32 || ![5,10,20,50,100].includes(c.points) || ![0,30,60,90,120].includes(c.seconds)) return null;
     c.showHostAnswers=c.showHostAnswers===true;
     if (!Array.isArray(s.history) || !s.used || !['sound','overlap','pieces'].every(k => Array.isArray(s.used[k])) || !s.timer || !Number.isFinite(s.timer.remaining) || s.timer.remaining < 0 || !(s.timer.endsAt === null || Number.isFinite(s.timer.endsAt)) || !Number.isInteger(s.round) || s.round < 0 || typeof s.active !== 'boolean') return null;
     if (s.question) {
       const q = s.question;
+      q.imageHidden=q.imageHidden===true;
       if (!MODES[q.mode] || typeof q.id !== 'string' || typeof q.revealed !== 'boolean' || !Array.isArray(q.answers) || !q.answers.length || !q.answers.every(a => typeof a.id === 'string' && isOneWord(a.answer)) || typeof q.awards !== 'object' || !q.awards || Array.isArray(q.awards) || ![5,10,20,50,100].includes(q.points) || ![0,30,60,90,120].includes(q.seconds) || !Array.isArray(q.layout) || !Array.isArray(q.tiles) || !Array.isArray(q.order) || !Number.isInteger(q.visible)) return null;
       if (q.answers.length !== (q.mode === 'overlap' ? Math.min(10, Math.max(2, q.answers.length)) : 1) || new Set(q.answers.map(a => a.id)).size !== q.answers.length || new Set(q.answers.map(a => a.answer)).size !== q.answers.length) return null;
       if (q.layout.length !== q.answers.length || !q.layout.every(l => ['x','y','rotation','size'].every(k => Number.isFinite(l[k])))) return null;
       if (!Object.entries(q.awards).every(([id,teamId]) => q.answers.some(a => a.id === id) && s.teams.some(t => t.id === teamId))) return null;
-      if (q.mode === 'pieces' && (q.tiles.length < 5 || q.tiles.length > 20 || q.visible < 1 || q.visible > q.tiles.length || q.order.length !== q.tiles.length || new Set(q.order).size !== q.tiles.length || !q.order.every(i => Number.isInteger(i) && i >= 0 && i < q.tiles.length) || !q.tiles.every(t => ['x','y','w','h'].every(k => Number.isFinite(t[k]) && t[k] >= 0 && t[k] <= 1)))) return null;
+      if (q.mode === 'pieces' && (q.tiles.length < 5 || q.tiles.length > 32 || q.visible < 1 || q.visible > q.tiles.length || q.order.length !== q.tiles.length || new Set(q.order).size !== q.tiles.length || !q.order.every(i => Number.isInteger(i) && i >= 0 && i < q.tiles.length) || !q.tiles.every(t => ['x','y','w','h'].every(k => Number.isFinite(t[k]) && t[k] >= 0 && t[k] <= 1)))) return null;
     }
     return s;
   } catch { return null; }

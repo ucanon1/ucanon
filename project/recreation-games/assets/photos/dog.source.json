@@ -3,15 +3,15 @@
   "kind": "image",
   "answer": "강아지",
   "category": "animal",
-  "src": "./assets/photos/dog.jpg",
+  "src": "./assets/photos/dog-focus.jpg",
   "builtin": true,
   "modes": [
     "pieces"
   ],
-  "source": "https://commons.wikimedia.org/wiki/File:Lengthy_body_Kanni.jpg",
-  "title": "File:Lengthy body Kanni.jpg",
-  "author": "Crkuberan",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "description": "Lengthy body Kanni"
+  "source": "https://commons.wikimedia.org/wiki/File:YellowLabradorLooking_new.jpg",
+  "title": "File:YellowLabradorLooking new.jpg",
+  "author": "derivative work: Djmirko (talk)wereweweewewewg.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "description": "A yellow labrador retriver dog with pink nose. Photo taken by en:User:Elf October 2004 in Turlock, California at the Nunes Agility Field. Originally uploaded to the English wikipedia."
 }

@@ -1,3 +1,4 @@
+import {assertSameOverlap} from './overlap-assertions.mjs';
 import assert from 'node:assert/strict';
 const {chromium}=await import(process.env.PLAYWRIGHT_MODULE);
 const browser=await chromium.launch();
@@ -39,9 +40,9 @@ try{
   const tabs=context.pages().length;await host.locator('#displayButton').click();assert.equal(context.pages().length,tabs);await viewer.waitForFunction(()=>document.querySelectorAll('.tile-cover.open').length===2);
   if(scenario!=='blocked-storage'){await host.reload();await host.locator('#pieceButton').click();await viewer.waitForFunction(()=>document.querySelectorAll('.tile-cover.open').length===3,{},{timeout:6000});}
   await host.locator('#modeTabs [data-mode="overlap"]').click();await host.locator('#confirmAccept').click();await viewer.waitForFunction(()=>document.querySelector('.ready-stage'));
-  assert.equal(await viewer.locator('.overlap-image').count(),0);await host.locator('#overlapStart').click();await viewer.waitForFunction(()=>document.querySelectorAll('.overlap-image').length===3);
-  await viewer.close();viewer=await openViewer();await viewer.waitForFunction(()=>document.querySelectorAll('.overlap-image').length===3);
-  assert.deepEqual(await viewer.locator('.overlap-image').evaluateAll(es=>es.map(e=>[e.src,e.getAttribute('style')])),await host.locator('.overlap-image').evaluateAll(es=>es.map(e=>[e.src,e.getAttribute('style')])));
+  assert.equal(await viewer.locator('.overlap-composite').count(),0);await host.locator('#overlapStart').click();await viewer.waitForFunction(()=>document.querySelectorAll('.overlap-composite').length===1);
+  await viewer.close();viewer=await openViewer();await viewer.waitForFunction(()=>document.querySelectorAll('.overlap-composite').length===1);
+  await assertSameOverlap(host,viewer);
   await host.locator('#modeTabs [data-mode="sound"]').click();await host.locator('#confirmAccept').click();await viewer.locator('#soundPlay').waitFor();
   assert.equal(await viewer.locator('#answerArea').isVisible(),false);assert.equal(await viewer.locator('#hostAnswerContent').textContent(),'');
   assert.deepEqual(errors,[]);console.log('PASS',scenario,': late popup, current image/tiles/score/timer, reveal-only answers, updates, lost-message recovery, reload/reopen, ready screen and all 3 modes.');await context.close();

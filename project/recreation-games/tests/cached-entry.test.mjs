@@ -1,3 +1,4 @@
+import {assertSameOverlap} from './overlap-assertions.mjs';
 import assert from 'node:assert/strict';
 const {chromium}=await import(process.env.PLAYWRIGHT_MODULE);
 const browser=await chromium.launch();
@@ -23,8 +24,8 @@ try{
   assert.ok(new URL(viewer.url()).pathname.endsWith('/index.html'));
   assert.equal(await viewer.locator('#hostAnswerPreview').count(),0,'test must use the old cached HTML');
   assert.equal(await viewer.locator('#lobby').isVisible(),false);
-  assert.equal(await viewer.locator('.overlap-image').count(),3);assert.equal(await viewer.locator('.team-score-card').count(),4);
-  assert.deepEqual(await viewer.locator('.overlap-image').evaluateAll(es=>es.map(e=>[e.src,e.getAttribute('style')])),await host.locator('.overlap-image').evaluateAll(es=>es.map(e=>[e.src,e.getAttribute('style')])));
+  await viewer.locator('.overlap-composite').waitFor();assert.equal(await viewer.locator('.overlap-composite').count(),1);assert.equal(await viewer.locator('.team-score-card').count(),4);
+  await assertSameOverlap(host,viewer);
   assert.equal(await viewer.locator('#answerArea').isVisible(),false);
   await host.locator('#answerButton').click();await viewer.locator('.answer-chip').first().waitFor();
   assert.deepEqual(await viewer.locator('.answer-chip').allTextContents(),await host.locator('.answer-chip').allTextContents());

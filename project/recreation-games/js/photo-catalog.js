@@ -55,17 +55,17 @@ export const photoItems = [
     "kind": "image",
     "answer": "레몬",
     "category": "food",
-    "src": "./assets/photos/lemon.jpg",
+    "src": "./assets/photos/lemon-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:P1030323.JPG",
-    "title": "File:P1030323.JPG",
-    "author": "Elena Chochkova",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "description": "Lemon - fleur et fruit"
+    "source": "https://commons.wikimedia.org/wiki/File:Lemon-Whole-Split.jpg",
+    "title": "File:Lemon-Whole-Split.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "description": "A store-bought lemon, shown whole and split in half."
   },
   {
     "id": "photo-strawberry",
@@ -106,34 +106,34 @@ export const photoItems = [
     "kind": "image",
     "answer": "수박",
     "category": "food",
-    "src": "./assets/photos/watermelon.jpg",
+    "src": "./assets/photos/watermelon-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg",
-    "title": "File:Taiwan 2009 Tainan City Organic Farm Watermelon FRD 7962.jpg",
-    "author": "Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia)",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "description": "Watermelon in a small-scale organic farm in Tainan City, Taiwan"
+    "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Whole_watermelon_before_cutting.jpg",
+    "title": "File:Liat Portal for Foodie Disorder - Whole watermelon before cutting.jpg",
+    "author": "HaJunkiyada",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "High-quality photograph by Liat Portal showing a whole watermelon viewed from above, with pale green rind and dark green striping radiating from the stem scar. This image documents a watermelon as part of the Foodie Disorder global food culture archive."
   },
   {
     "id": "photo-pineapple",
     "kind": "image",
     "answer": "파인애플",
     "category": "food",
-    "src": "./assets/photos/pineapple.jpg",
+    "src": "./assets/photos/pineapple-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg",
-    "title": "File:കൈതച്ചക്ക.jpg",
-    "author": "Suniltg at Malayalam Wikipedia",
-    "license": "CC BY 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-    "description": "Unripe pineapple"
+    "source": "https://commons.wikimedia.org/wiki/File:Pineapple.jpg",
+    "title": "File:Pineapple.jpg",
+    "author": "Renee Comet (Photographer)",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "description": "Title Pineapple Description A whole pineapple with top. Topics/Categories Food and Drink Type Color, Photo Source National Cancer Institute"
   },
   {
     "id": "photo-peach",
@@ -157,17 +157,17 @@ export const photoItems = [
     "kind": "image",
     "answer": "배",
     "category": "food",
-    "src": "./assets/photos/pear.jpg",
+    "src": "./assets/photos/pear-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:Pears.jpg",
-    "title": "File:Pears.jpg",
-    "author": "Keith Weller",
-    "license": "Public domain",
-    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
-    "description": "Though the pears pictured do not have a texture suitable for good eating, scientists at the ARS Appalachian Fruit Research Station in Kearneysville, West Virginia, will combine their fire blight-resistant qualities with other lines possessing traits sought in commercial pear varieties."
+    "source": "https://commons.wikimedia.org/wiki/File:Pear_DS.jpg",
+    "title": "File:Pear DS.jpg",
+    "author": "Augustus Binu : flickr",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Pear fruit longitudinal section. (For cross section see 5pointed-pear"
   },
   {
     "id": "photo-cherry",
@@ -242,17 +242,17 @@ export const photoItems = [
     "kind": "image",
     "answer": "아보카도",
     "category": "food",
-    "src": "./assets/photos/avocado.jpg",
+    "src": "./assets/photos/avocado-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG",
-    "title": "File:Persea americana fruit 2.JPG",
-    "author": "B.navez",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "description": "Avocados (Persea americana)"
+    "source": "https://commons.wikimedia.org/wiki/File:Avocado_Whole_and_Crossection.jpg",
+    "title": "File:Avocado Whole and Crossection.jpg",
+    "author": "JJ Harrison (https://www.jjharrison.com.au/)",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "description": "Avocado, Unknown Cultivar Camera data Camera Canon EOS 400D Lens Canon EF 70-200mm f4L w/ 12mm extension tube Flash Flashes rear left and front right Focal length 98 mm Aperture f/11 Exposure time 1/200 s Sensivity ISO 100"
   },
   {
     "id": "photo-tomato",
@@ -361,17 +361,17 @@ export const photoItems = [
     "kind": "image",
     "answer": "오이",
     "category": "food",
-    "src": "./assets/photos/cucumber.jpg",
+    "src": "./assets/photos/cucumber-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg",
-    "title": "File:ARS cucumber.jpg",
-    "author": "Stephen Ausmus, USDA ARS",
-    "license": "Public domain",
-    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
-    "description": "Cucumber fruit developing on plants possessing multiple lateral branching, which is atypical of commercial cucumbers. This type of branching is important because increasing branch number increases yield potential."
+    "source": "https://commons.wikimedia.org/wiki/File:Cucumber_Tha-Khar-Tee.jpg",
+    "title": "File:Cucumber Tha-Khar-Tee.jpg",
+    "author": "စာကလေး",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Cucumber"
   },
   {
     "id": "photo-eggplant",
@@ -395,17 +395,17 @@ export const photoItems = [
     "kind": "image",
     "answer": "옥수수",
     "category": "food",
-    "src": "./assets/photos/corn.jpg",
+    "src": "./assets/photos/corn-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:Corn_on_the_cob_-_Massachusetts.jpg",
-    "title": "File:Corn on the cob - Massachusetts.jpg",
-    "author": "Daderot",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "description": "Corn on the cob - Massachusetts, USA."
+    "source": "https://commons.wikimedia.org/wiki/File:Corn_on_the_cob.jpg",
+    "title": "File:Corn on the cob.jpg",
+    "author": "darwin Bell",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "description": "The following is the author's description of the photograph quoted directly from the photograph's Flickr page.\"One a day food item 20 \""
   },
   {
     "id": "photo-broccoli",
@@ -463,17 +463,17 @@ export const photoItems = [
     "kind": "image",
     "answer": "양배추",
     "category": "food",
-    "src": "./assets/photos/cabbage.jpg",
+    "src": "./assets/photos/cabbage-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:Fresh_Cabbage_in_Basin.jpg",
-    "title": "File:Fresh Cabbage in Basin.jpg",
-    "author": "Uthman salma",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "description": "Fresh cabbage for sale at Tamale market"
+    "source": "https://commons.wikimedia.org/wiki/File:Individual_cabbage_in_a_cabbage_field_-_geograph.org.uk_-_6601083.jpg",
+    "title": "File:Individual cabbage in a cabbage field - geograph.org.uk - 6601083.jpg",
+    "author": "Neil Theasby",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "description": "Individual cabbage in a cabbage field"
   },
   {
     "id": "photo-pea",
@@ -735,17 +735,17 @@ export const photoItems = [
     "kind": "image",
     "answer": "신발",
     "category": "home",
-    "src": "./assets/photos/shoe.jpg",
+    "src": "./assets/photos/shoe-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:Skor_fr%C3%A5n_1700-_till_1960-talet_-_Nordiska_Museet_-_NMA.0056302.jpg",
-    "title": "File:Skor från 1700- till 1960-talet - Nordiska Museet - NMA.0056302.jpg",
-    "author": "Birgit Brånvall / Nordiska museet",
-    "license": "CC BY 3.0 no",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/no/deed.en",
-    "description": "Skor från 1700- till 1960-talet. Översta hyllan från vänster 1910-1940. Mittenhyllan 1600-1850. Understa hyllan, 1700-1960-tal."
+    "source": "https://commons.wikimedia.org/wiki/File:Keds_Champion_sneaker,_woman%27s,_1916_-_Bata_Shoe_Museum_-_DSC00729.JPG",
+    "title": "File:Keds Champion sneaker, woman's, 1916 - Bata Shoe Museum - DSC00729.JPG",
+    "author": "Daderot",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Exhibit in the Bata Shoe Museum, Toronto, Ontario, Canada. This item is old enough so that its design is in the public domain. The museum permitted photography without restriction."
   },
   {
     "id": "photo-bag",
@@ -803,17 +803,17 @@ export const photoItems = [
     "kind": "image",
     "answer": "자물쇠",
     "category": "home",
-    "src": "./assets/photos/lock.jpg",
+    "src": "./assets/photos/lock-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:Padlock_kl%C3%B3dka_ubt.JPG",
-    "title": "File:Padlock klódka ubt.JPG",
-    "author": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "description": "padlock"
+    "source": "https://commons.wikimedia.org/wiki/File:Padlock_infront_of_isolated_white_background_01.jpg",
+    "title": "File:Padlock infront of isolated white background 01.jpg",
+    "author": "Jonatan Svensson Glad",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Padlock infront of isolated white background."
   },
   {
     "id": "photo-keyboard",
@@ -854,51 +854,51 @@ export const photoItems = [
     "kind": "image",
     "answer": "노트북",
     "category": "home",
-    "src": "./assets/photos/laptop.jpg",
+    "src": "./assets/photos/laptop-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:Laptop_image.jpg",
-    "title": "File:Laptop image.jpg",
-    "author": "Darakshanehaluddin",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "description": "Laptop image"
+    "source": "https://commons.wikimedia.org/wiki/File:HP_Pavilion_dv2000_laptop.jpg",
+    "title": "File:HP Pavilion dv2000 laptop.jpg",
+    "author": "Aaron Patterson from Redding CA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "description": "A HP Pavilion dv2000 laptop computer."
   },
   {
     "id": "photo-television",
     "kind": "image",
     "answer": "텔레비전",
     "category": "home",
-    "src": "./assets/photos/television.jpg",
+    "src": "./assets/photos/television-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:Museum_f%C3%BCr_Kommunikation_-_Depot_Heusenstamm_-_Technik_12_-_Flickr_-_KlausNahr.jpg",
-    "title": "File:Museum für Kommunikation - Depot Heusenstamm - Technik 12 - Flickr - KlausNahr.jpg",
-    "author": "Klaus Nahr from Germany",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "description": "Fernseher"
+    "source": "https://commons.wikimedia.org/wiki/File:Vintage_television_(Unsplash).jpg",
+    "title": "File:Vintage television (Unsplash).jpg",
+    "author": "Sven Scheuermeier sveninho",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Sven Scheuermeier 2016-06-30"
   },
   {
     "id": "photo-fridge",
     "kind": "image",
     "answer": "냉장고",
     "category": "home",
-    "src": "./assets/photos/fridge.jpg",
+    "src": "./assets/photos/fridge-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:Open_refrigerator_with_food_at_night.jpg",
-    "title": "File:Open refrigerator with food at night.jpg",
-    "author": "W.carter",
+    "source": "https://commons.wikimedia.org/wiki/File:Refrigerator_1_2017-03-21.jpg",
+    "title": "File:Refrigerator 1 2017-03-21.jpg",
+    "author": "FASTILY",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "description": "An open domestic refrigerator with food and drink at night.The photo is stacked for focus and light from five photos.The only light source used is the normal lamp in the fridge. The fridge in an Electrolux, model ERB34253W with a net volume of 188 litres (6.6 cu ft).The fridge contains four eggs, a green bell pepper, a jar of chili, three bottles of grapefruit soda, three cans of coconut milk, three bottles of pear cider, a bottle of carbonated water, a bottle of soy sauce, a plate of sliced ham, a container with butter, a round cheese, a jar of sliced, pickled cucumber, a pitcher with crushed, roasted cacao beans, two lemons, some tomatoes, a box with grapes, carrots, yellow onions and oran"
+    "description": "Refrigerator"
   },
   {
     "id": "photo-microwave",
@@ -1007,85 +1007,85 @@ export const photoItems = [
     "kind": "image",
     "answer": "냄비",
     "category": "home",
-    "src": "./assets/photos/pot.jpg",
+    "src": "./assets/photos/pot-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:Metal_Cooking_pot.jpg",
-    "title": "File:Metal Cooking pot.jpg",
-    "author": "Bisasco baby",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "description": "Mental cooking pot"
+    "source": "https://commons.wikimedia.org/wiki/File:Nickel_silver_pot.jpg",
+    "title": "File:Nickel silver pot.jpg",
+    "author": "국립국어원",
+    "license": "CC BY-SA 2.0 kr",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en",
+    "description": "Nickel silver pot"
   },
   {
     "id": "photo-plate",
     "kind": "image",
     "answer": "접시",
     "category": "home",
-    "src": "./assets/photos/plate.jpg",
+    "src": "./assets/photos/plate-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:Botanical_plate_with_spray_of_fruiting_Indian_Bean_Tree_MET_DP-1687-038_(cropped).jpg",
-    "title": "File:Botanical plate with spray of fruiting Indian Bean Tree MET DP-1687-038 (cropped).jpg",
-    "author": "Chelsea porcelain factory",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "description": "British, Chelsea; Plate; Ceramics-Porcelain"
+    "source": "https://commons.wikimedia.org/wiki/File:Empty_plate..jpg",
+    "title": "File:Empty plate..jpg",
+    "author": "Brayandavidladino",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "A plate with not food above."
   },
   {
     "id": "photo-pillow",
     "kind": "image",
     "answer": "베개",
     "category": "home",
-    "src": "./assets/photos/pillow.jpg",
+    "src": "./assets/photos/pillow-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:Pillows_on_a_hotel_bed.jpg",
-    "title": "File:Pillows on a hotel bed.jpg",
-    "author": "Amin",
+    "source": "https://commons.wikimedia.org/wiki/File:Neck_pillow_on_a_white_background_at_a_school.jpg",
+    "title": "File:Neck pillow on a white background at a school.jpg",
+    "author": "Curpharar",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "description": "Pillows on a hotel bed"
+    "description": "A neck pillow on a white background at a school."
   },
   {
     "id": "photo-bed",
     "kind": "image",
     "answer": "침대",
     "category": "home",
-    "src": "./assets/photos/bed.jpg",
+    "src": "./assets/photos/bed-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:2008-04-12_Freilichtmuseum_Detmold_(11).jpg",
-    "title": "File:2008-04-12 Freilichtmuseum Detmold (11).jpg",
-    "author": "R-E-AL (talk | contribs | Gallery) (German Wikipedia)",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "description": "Westfälisches Freilichtmuseum in Detmold / Germany"
+    "source": "https://commons.wikimedia.org/wiki/File:Bed.jpg",
+    "title": "File:Bed.jpg",
+    "author": "Gausanchennai",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Sleeping bed"
   },
   {
     "id": "photo-sofa",
     "kind": "image",
     "answer": "소파",
     "category": "home",
-    "src": "./assets/photos/sofa.jpg",
+    "src": "./assets/photos/sofa-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:2009-05-16_Main_office_lobby_at_Hampton_Forest_Apartments.jpg",
-    "title": "File:2009-05-16 Main office lobby at Hampton Forest Apartments.jpg",
-    "author": "Ildar Sagdejev (Specious)",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "description": "Comfortable seating inside the lobby of the main office building at Hampton Forest Apartment Homes at 901 Chalk Level Road in Durham, North Carolina."
+    "source": "https://commons.wikimedia.org/wiki/File:Sofa_MET_119569.jpg",
+    "title": "File:Sofa MET 119569.jpg",
+    "author": "The Metropolitan Museum of Art",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "American; Sofa; Furniture"
   },
   {
     "id": "photo-stairs",
@@ -1109,17 +1109,17 @@ export const photoItems = [
     "kind": "image",
     "answer": "사다리",
     "category": "home",
-    "src": "./assets/photos/ladder.webp",
+    "src": "./assets/photos/ladder-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:Ladder.webp",
-    "title": "File:Ladder.webp",
-    "author": "Wikideas1",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "description": "Ladder"
+    "source": "https://commons.wikimedia.org/wiki/File:Just_a_stepladder_standing_at_a_street_corner.jpg",
+    "title": "File:Just a stepladder standing at a street corner.jpg",
+    "author": "Ser Amantio di Nicolao",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "Nothing special..."
   },
   {
     "id": "photo-door",
@@ -1160,17 +1160,17 @@ export const photoItems = [
     "kind": "image",
     "answer": "촛불",
     "category": "home",
-    "src": "./assets/photos/candle.jpg",
+    "src": "./assets/photos/candle-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:LA2_Skultuna_kontorsljusstake.jpg",
-    "title": "File:LA2 Skultuna kontorsljusstake.jpg",
-    "author": "LA2",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "description": "Hogscraper office candlestick in brass, made by Skultuna mässingsbruk, Sweden."
+    "source": "https://commons.wikimedia.org/wiki/File:Candle.jpg",
+    "title": "File:Candle.jpg",
+    "author": "User:Paolostefano1412",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "description": "A lit candle in the dark"
   },
   {
     "id": "photo-lightbulb",
@@ -1262,17 +1262,17 @@ export const photoItems = [
     "kind": "image",
     "answer": "기차",
     "category": "vehicle",
-    "src": "./assets/photos/train.jpg",
+    "src": "./assets/photos/train-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B5%D0%B7%D0%B4_%D0%BD%D0%B0_%D1%84%D0%BE%D0%BD%D0%B5_%D0%B3%D0%BE%D1%80%D1%8B_%D0%A8%D0%B0%D1%82%D1%80%D0%B8%D1%89%D0%B5._%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C.jpg",
-    "title": "File:Поезд на фоне горы Шатрище. Воронежская область.jpg",
-    "author": "Алексей Задонский",
+    "source": "https://commons.wikimedia.org/wiki/File:Side_Locomotive_NBL_22782_Mysore_Apr22_A7C_01895.jpg",
+    "title": "File:Side Locomotive NBL 22782 Mysore Apr22 A7C 01895.jpg",
+    "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "description": "Shatrishche Hill and ChS4T locomotive, Voronezh Oblast, Russia"
+    "description": "Right side view. Class-E Steam locomotive no. 22782, Atlas Works, North British Locomotive Company Ltd, Glasgow, 1920. Mysore Railway Station, Karnataka, India."
   },
   {
     "id": "photo-airplane",
@@ -1381,17 +1381,17 @@ export const photoItems = [
     "kind": "image",
     "answer": "강아지",
     "category": "animal",
-    "src": "./assets/photos/dog.jpg",
+    "src": "./assets/photos/dog-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:Lengthy_body_Kanni.jpg",
-    "title": "File:Lengthy body Kanni.jpg",
-    "author": "Crkuberan",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "description": "Lengthy body Kanni"
+    "source": "https://commons.wikimedia.org/wiki/File:YellowLabradorLooking_new.jpg",
+    "title": "File:YellowLabradorLooking new.jpg",
+    "author": "derivative work: Djmirko (talk)wereweweewewewg.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "A yellow labrador retriver dog with pink nose. Photo taken by en:User:Elf October 2004 in Turlock, California at the Nunes Agility Field. Originally uploaded to the English wikipedia."
   },
   {
     "id": "photo-elephant",
@@ -1568,17 +1568,17 @@ export const photoItems = [
     "kind": "image",
     "answer": "튤립",
     "category": "nature",
-    "src": "./assets/photos/tulip.jpg",
+    "src": "./assets/photos/tulip-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG",
-    "title": "File:צבעונים.JPG",
-    "author": "Dina L",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "description": "חלקת צבעוני רחב עלים (Tulipa gesneriana) בפריחה בגן הבוטני בירושלים. צבעוני רחב עלים הוא צמח נוי תרבותי ממשפחת השושניים. זהו גאופיט בעל בצל שמקורו באסיה. בזכות צבעיהם היפים טופחו זנים רבים של צבעוני, והם נפוצים ברחבי העולם הן בגינון והן למטרות קטיף. במיוחד מפורסמים שדות הצבעונים רחבי הידיים בהולנד. בישראל שותלים את הצבעוני בחורף, הוא גדל לגובה כ-50 ס\"מ ופורח באביב במגוון צבעים."
+    "source": "https://commons.wikimedia.org/wiki/File:Red_and_white_tulip_at_Myddelton_House,_Enfield,_London.jpg",
+    "title": "File:Red and white tulip at Myddelton House, Enfield, London.jpg",
+    "author": "Acabashi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "A red and white tulip cultivar (probably 'Flaming Club') in Myddelton House garden, a garden developed by Edward Augustus Bowles (1865 – 1954), botanist, horticulturalist and Vice President of the Royal Horticultural Society, in Bulls Cross, Enfield, London, England.Camera: Canon EOS 6D with Canon EF 24-105mm F4L IS USM lens.Software: RAW file lens-corrected, optimized and converted with DxO OpticsPro 11 Elite, and further optimized with Adobe Photoshop CS2."
   },
   {
     "id": "photo-cactus",
@@ -1636,17 +1636,17 @@ export const photoItems = [
     "kind": "image",
     "answer": "조개",
     "category": "nature",
-    "src": "./assets/photos/seashell.jpg",
+    "src": "./assets/photos/seashell-focus.jpg",
     "builtin": true,
     "modes": [
       "pieces"
     ],
-    "source": "https://commons.wikimedia.org/wiki/File:Conchiglie_Seashells_01.jpg",
-    "title": "File:Conchiglie Seashells 01.jpg",
-    "author": "Alessio Sbarbaro User_talk:Yoggysot",
-    "license": "CC BY-SA 2.5",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-    "description": "Seashells in Valencia beach (Spain)"
+    "source": "https://commons.wikimedia.org/wiki/File:Seashell.jpg",
+    "title": "File:Seashell.jpg",
+    "author": "Kriti.kuhoo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "A beautiful seashell"
   },
   {
     "id": "photo-starfish",

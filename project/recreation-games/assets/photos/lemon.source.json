@@ -3,15 +3,15 @@
   "kind": "image",
   "answer": "레몬",
   "category": "food",
-  "src": "./assets/photos/lemon.jpg",
+  "src": "./assets/photos/lemon-focus.jpg",
   "builtin": true,
   "modes": [
     "pieces"
   ],
-  "source": "https://commons.wikimedia.org/wiki/File:P1030323.JPG",
-  "title": "File:P1030323.JPG",
-  "author": "Elena Chochkova",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "description": "Lemon - fleur et fruit"
+  "source": "https://commons.wikimedia.org/wiki/File:Lemon-Whole-Split.jpg",
+  "title": "File:Lemon-Whole-Split.jpg",
+  "author": "Evan-Amos",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "A store-bought lemon, shown whole and split in half."
 }

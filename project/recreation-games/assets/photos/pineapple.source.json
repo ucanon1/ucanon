@@ -3,15 +3,15 @@
   "kind": "image",
   "answer": "파인애플",
   "category": "food",
-  "src": "./assets/photos/pineapple.jpg",
+  "src": "./assets/photos/pineapple-focus.jpg",
   "builtin": true,
   "modes": [
     "pieces"
   ],
-  "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg",
-  "title": "File:കൈതച്ചക്ക.jpg",
-  "author": "Suniltg at Malayalam Wikipedia",
-  "license": "CC BY 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-  "description": "Unripe pineapple"
+  "source": "https://commons.wikimedia.org/wiki/File:Pineapple.jpg",
+  "title": "File:Pineapple.jpg",
+  "author": "Renee Comet (Photographer)",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "description": "Title Pineapple Description A whole pineapple with top. Topics/Categories Food and Drink Type Color, Photo Source National Cancer Institute"
 }
