@@ -2381,7 +2381,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "밥솥",
     "category": "home",
-    "src": "./assets/audio/ricecooker.mp3",
+    "src": "./assets/audio/ricecooker.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2392,7 +2392,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "압력솥",
     "category": "home",
-    "src": "./assets/audio/pressurecooker.mp3",
+    "src": "./assets/audio/pressurecooker.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2403,7 +2403,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "프라이팬",
     "category": "home",
-    "src": "./assets/audio/fryingpan.mp3",
+    "src": "./assets/audio/fryingpan.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2414,7 +2414,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "냄비",
     "category": "home",
-    "src": "./assets/audio/pot.mp3",
+    "src": "./assets/audio/pot.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2425,7 +2425,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "커피머신",
     "category": "home",
-    "src": "./assets/audio/coffeemachine.mp3",
+    "src": "./assets/audio/coffeemachine.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2469,7 +2469,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "가스레인지",
     "category": "home",
-    "src": "./assets/audio/gasstove.mp3",
+    "src": "./assets/audio/gasstove.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2502,7 +2502,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "괘종시계",
     "category": "home",
-    "src": "./assets/audio/grandfatherclock.mp3",
+    "src": "./assets/audio/grandfatherclock.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2513,7 +2513,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "카메라",
     "category": "home",
-    "src": "./assets/audio/camera.mp3",
+    "src": "./assets/audio/camera.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2524,7 +2524,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "진동",
     "category": "home",
-    "src": "./assets/audio/vibration.mp3",
+    "src": "./assets/audio/vibration.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2535,7 +2535,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "자물쇠",
     "category": "home",
-    "src": "./assets/audio/lock.mp3",
+    "src": "./assets/audio/lock.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2546,7 +2546,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "열쇠",
     "category": "home",
-    "src": "./assets/audio/key.mp3",
+    "src": "./assets/audio/key.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2579,7 +2579,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "블라인드",
     "category": "home",
-    "src": "./assets/audio/blinds.mp3",
+    "src": "./assets/audio/blinds.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2590,7 +2590,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "침대",
     "category": "home",
-    "src": "./assets/audio/bed.mp3",
+    "src": "./assets/audio/bed.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2601,7 +2601,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "의자",
     "category": "home",
-    "src": "./assets/audio/chair.mp3",
+    "src": "./assets/audio/chair.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2623,7 +2623,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "구두",
     "category": "home",
-    "src": "./assets/audio/heels.mp3",
+    "src": "./assets/audio/heels.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2645,7 +2645,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "빗자루",
     "category": "home",
-    "src": "./assets/audio/broom.mp3",
+    "src": "./assets/audio/broom.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2656,7 +2656,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "분무기",
     "category": "home",
-    "src": "./assets/audio/spraybottle.mp3",
+    "src": "./assets/audio/spraybottle.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2667,7 +2667,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "연필",
     "category": "home",
-    "src": "./assets/audio/pencil.mp3",
+    "src": "./assets/audio/pencil.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2678,7 +2678,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "연필깎이",
     "category": "home",
-    "src": "./assets/audio/pencilsharpener.mp3",
+    "src": "./assets/audio/pencilsharpener.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2711,7 +2711,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "상자",
     "category": "home",
-    "src": "./assets/audio/box.mp3",
+    "src": "./assets/audio/box.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2722,7 +2722,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "뽁뽁이",
     "category": "home",
-    "src": "./assets/audio/bubblewrap.mp3",
+    "src": "./assets/audio/bubblewrap.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2788,7 +2788,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "우산",
     "category": "home",
-    "src": "./assets/audio/umbrella.mp3",
+    "src": "./assets/audio/umbrella.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2799,7 +2799,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "동전",
     "category": "home",
-    "src": "./assets/audio/coins.mp3",
+    "src": "./assets/audio/coins.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2810,7 +2810,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "풍경",
     "category": "home",
-    "src": "./assets/audio/windchime.mp3",
+    "src": "./assets/audio/windchime.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2832,7 +2832,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "볼펜",
     "category": "home",
-    "src": "./assets/audio/pen.mp3",
+    "src": "./assets/audio/pen.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2865,7 +2865,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "야구",
     "category": "play",
-    "src": "./assets/audio/baseball.mp3",
+    "src": "./assets/audio/baseball.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2898,7 +2898,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "골프",
     "category": "play",
-    "src": "./assets/audio/golf.mp3",
+    "src": "./assets/audio/golf.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2986,7 +2986,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "블록",
     "category": "play",
-    "src": "./assets/audio/blocks.mp3",
+    "src": "./assets/audio/blocks.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2997,7 +2997,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "트램펄린",
     "category": "play",
-    "src": "./assets/audio/trampoline.mp3",
+    "src": "./assets/audio/trampoline.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -3030,7 +3030,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "딸랑이",
     "category": "play",
-    "src": "./assets/audio/rattle.mp3",
+    "src": "./assets/audio/rattle.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -3096,7 +3096,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "딸꾹질",
     "category": "play",
-    "src": "./assets/audio/hiccup.mp3",
+    "src": "./assets/audio/hiccup.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -3272,7 +3272,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "구슬",
     "category": "play",
-    "src": "./assets/audio/marbles.mp3",
+    "src": "./assets/audio/marbles.mp3?v=household-review4",
     "builtin": true,
     "modes": [
       "sound"
