@@ -280,7 +280,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "벌",
     "category": "animal",
-    "src": "./assets/audio/bee.mp3?v=levels2",
+    "src": "./assets/audio/bee.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -291,7 +291,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "모기",
     "category": "animal",
-    "src": "./assets/audio/mosquito.mp3?v=levels2",
+    "src": "./assets/audio/mosquito.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -357,7 +357,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "돌고래",
     "category": "animal",
-    "src": "./assets/audio/dolphin.mp3?v=levels2",
+    "src": "./assets/audio/dolphin.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -423,7 +423,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "폭포",
     "category": "nature",
-    "src": "./assets/audio/waterfall.mp3?v=levels2",
+    "src": "./assets/audio/waterfall.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -434,7 +434,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "시냇물",
     "category": "nature",
-    "src": "./assets/audio/stream.mp3?v=levels2",
+    "src": "./assets/audio/stream.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -511,7 +511,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "기차",
     "category": "vehicle",
-    "src": "./assets/audio/train.mp3?v=levels2",
+    "src": "./assets/audio/train.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -533,7 +533,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "비행기",
     "category": "vehicle",
-    "src": "./assets/audio/airplane.mp3?v=levels2",
+    "src": "./assets/audio/airplane.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -577,7 +577,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "트럭",
     "category": "vehicle",
-    "src": "./assets/audio/truck.mp3?v=levels2",
+    "src": "./assets/audio/truck.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -621,7 +621,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "소방차",
     "category": "vehicle",
-    "src": "./assets/audio/firetruck.mp3?v=levels2",
+    "src": "./assets/audio/firetruck.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -643,7 +643,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "전동킥보드",
     "category": "vehicle",
-    "src": "./assets/audio/scooter.mp3?v=levels2",
+    "src": "./assets/audio/scooter.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -775,7 +775,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "세탁기",
     "category": "home",
-    "src": "./assets/audio/washer.mp3?v=levels2",
+    "src": "./assets/audio/washer.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -797,7 +797,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "토스터",
     "category": "home",
-    "src": "./assets/audio/toaster.mp3?v=levels2",
+    "src": "./assets/audio/toaster.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -841,7 +841,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "창문",
     "category": "home",
-    "src": "./assets/audio/window.mp3?v=levels2",
+    "src": "./assets/audio/window.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -885,7 +885,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "계산기",
     "category": "home",
-    "src": "./assets/audio/calculator.mp3?v=levels2",
+    "src": "./assets/audio/calculator.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -896,7 +896,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "라디오",
     "category": "home",
-    "src": "./assets/audio/radio.mp3?v=levels2",
+    "src": "./assets/audio/radio.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -907,7 +907,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "선풍기",
     "category": "home",
-    "src": "./assets/audio/fan.mp3?v=levels2",
+    "src": "./assets/audio/fan.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -962,7 +962,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "사포",
     "category": "play",
-    "src": "./assets/audio/sandpaper.mp3?v=levels2",
+    "src": "./assets/audio/sandpaper.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -973,7 +973,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "테이프",
     "category": "play",
-    "src": "./assets/audio/tape.mp3?v=levels2",
+    "src": "./assets/audio/tape.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -984,7 +984,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "종이",
     "category": "play",
-    "src": "./assets/audio/paper.mp3?v=levels2",
+    "src": "./assets/audio/paper.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -995,7 +995,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "비닐",
     "category": "play",
-    "src": "./assets/audio/plasticbag.mp3?v=levels2",
+    "src": "./assets/audio/plasticbag.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -1028,7 +1028,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "풍선",
     "category": "play",
-    "src": "./assets/audio/balloon.mp3?v=levels2",
+    "src": "./assets/audio/balloon.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -1149,7 +1149,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "하이에나",
     "category": "animal",
-    "src": "./assets/audio/hyena.mp3",
+    "src": "./assets/audio/hyena.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -1292,7 +1292,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "물소",
     "category": "animal",
-    "src": "./assets/audio/buffalo.mp3",
+    "src": "./assets/audio/buffalo.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -1325,7 +1325,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "너구리",
     "category": "animal",
-    "src": "./assets/audio/raccoon.mp3",
+    "src": "./assets/audio/raccoon.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -1380,7 +1380,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "앵무새",
     "category": "animal",
-    "src": "./assets/audio/parrot.mp3",
+    "src": "./assets/audio/parrot.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
@@ -1479,7 +1479,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "메뚜기",
     "category": "animal",
-    "src": "./assets/audio/grasshopper.mp3",
+    "src": "./assets/audio/grasshopper.mp3?v=sound-refresh3",
     "builtin": true,
     "modes": [
       "sound"
