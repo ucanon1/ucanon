@@ -896,7 +896,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "라디오",
     "category": "home",
-    "src": "./assets/audio/radio.mp3?v=user-review4",
+    "src": "./assets/audio/radio.mp3?v=radio-speech1",
     "builtin": true,
     "modes": [
       "sound"
