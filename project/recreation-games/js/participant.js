@@ -24,6 +24,7 @@ function renderBuzzer(){
 }
 function subscribeRound(){
   if(!member||roundId===room?.roundId)return;stopBuzz?.();roundId=room.roundId;buzzed=false;sending=false;
+  notice(roundId==='waiting'?'진행자가 다음 게임을 준비하고 있어요.':'새 문제가 시작됐어요. 정답 버튼을 다시 누를 수 있어요.');
   if(roundId!=='waiting')stopBuzz=onSnapshot(buzzRef(connection,code,roundId,connection.auth.currentUser.uid),snapshot=>{buzzed=snapshot.exists()&&!snapshot.metadata.hasPendingWrites;renderBuzzer();},()=>notice('버튼 접수 상태를 확인하지 못했어요. 연결을 확인해 주세요.'));
   renderBuzzer();
 }

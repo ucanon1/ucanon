@@ -13,10 +13,11 @@
 <main>
   <a href="./index.html">← 모여라! 게임으로</a>
   <h1>소리 점검</h1>
+  <p><b>2차 보완: 26개 소리를 교체했습니다.</b> 보내주신 점검 결과의 통과 32개는 유지했습니다. 보완한 소리를 다시 듣고 체크해 주세요.</p>
   <p>이름을 누르면 바로 재생됩니다. 소리를 듣고 괜찮으면 <b>통과</b>에 체크해 주세요.<br>다른 소리를 누르면 이전 재생은 멈춥니다.</p>
   <div class="toolbar">
     <strong id="progress" aria-live="polite"></strong>
-    <select id="filter" aria-label="점검 상태로 보기"><option value="all">전체 소리</option><option value="pending">미통과만</option><option value="passed">통과만</option></select>
+    <select id="filter" aria-label="점검 상태로 보기"><option value="revised" selected>보완한 26개</option><option value="all">전체 소리</option><option value="pending">미통과만</option><option value="passed">통과만</option></select>
     <button id="checkAll" type="button">전체 통과 체크</button>
     <button id="uncheckAll" type="button">전체 체크 해제</button>
     <button id="stop" type="button">■ 재생 중지</button>
@@ -27,6 +28,6 @@
   <div id="list"></div>
   <p id="empty" hidden>이 조건에 해당하는 소리가 없습니다.</p>
 </main>
-<script type="module" src="./js/sound-review.js?v=bulk1"></script>
+<script type="module" src="./js/sound-review.js?v=review-round2"></script>
 </body>
 </html>

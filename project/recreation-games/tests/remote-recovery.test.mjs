@@ -6,7 +6,7 @@ import {randomUUID} from 'node:crypto';
 
 const settle=async()=>{for(let i=0;i<30;i++)await new Promise(resolve=>setImmediate(resolve));};
 const timestamp=ms=>({toMillis:()=>ms});
-async function harness({failInitialRead=false}={}){
+async function harness({failInitialRead=false,emulator=true,href="http://localhost/remote.html"}={}){
   const elements=new Map(),events=new Map(),documentEvents=new Map();
   const element=id=>{if(!elements.has(id))elements.set(id,{hidden:false,disabled:false,textContent:'',value:'',dataset:{},classList:{toggle(){}},addEventListener(){}});return elements.get(id);};
   let listener,listenerError,subscriptions=0,transactionHook=null,executed=[],revision=0,reads=0;
@@ -15,11 +15,11 @@ async function harness({failInitialRead=false}={}){
   let record={ownerUid:'owner',controllerUid:'phone',hostId:'old',status:'open',expiresAt:timestamp(Date.now()+3600000),hostSeenAt:timestamp(Date.now()),snapshot:{revision:'0'},pending:null,ack:null};
   const snapshot=()=>({exists:()=>true,data:()=>({...record}),metadata:{fromCache:false,hasPendingWrites:false}});
   const emit=()=>listener?.(snapshot());
-  const api={createConnection:()=>({ready:Promise.resolve(),auth:{currentUser:{uid:'owner'}},db:{},emulator:true}),remoteRef:()=>({}),validRemoteId:()=>true,getDoc:async()=>{if(failInitialRead&&reads++===0)throw new Error('offline');return snapshot();},setDoc:async()=>{},onSnapshot:(_ref,_options,next,error)=>{subscriptions++;listener=next;listenerError=error;emit();return()=>{};},runTransaction:async(_db,fn)=>{
+  const api={createConnection:()=>({ready:Promise.resolve(),auth:{currentUser:{uid:'owner'}},db:{},emulator}),remoteRef:()=>({}),validRemoteId:()=>true,getDoc:async()=>{if(failInitialRead&&reads++===0)throw new Error('offline');return snapshot();},setDoc:async()=>{},onSnapshot:(_ref,_options,next,error)=>{subscriptions++;listener=next;listenerError=error;emit();return()=>{};},runTransaction:async(_db,fn)=>{
     const patches=[];await fn({get:async()=>snapshot(),update:(_ref,patch)=>patches.push(patch)});
     for(const patch of patches){record={...record,...patch};emit();if(transactionHook)await transactionHook(patch);}
   },serverTimestamp:()=>timestamp(Date.now()),Timestamp:{fromMillis:timestamp},REMOTE_TTL:28800000,COMMAND_LIMIT:10000,remoteError:error=>error.message};
-  const context=createContext({document,navigator,location:{href:'http://localhost/remote.html'},URL,crypto:{randomUUID},localStorage:{getItem:()=>randomUUID(),setItem(){},removeItem(){}},window:{addEventListener:(name,fn)=>events.set(name,fn)},setInterval(){},setTimeout,clearTimeout,console});
+  const context=createContext({document,navigator,location:{href},URL,crypto:{randomUUID},localStorage:{getItem:()=>randomUUID(),setItem(){},removeItem(){}},window:{addEventListener:(name,fn)=>events.set(name,fn)},setInterval(){},setTimeout,clearTimeout,console});
   const source=await readFile(new URL('../js/host-remote.js',import.meta.url),'utf8');
   const module=new SourceTextModule(source,{context});
   await module.link(async specifier=>{
@@ -143,4 +143,19 @@ test('an acknowledgement arriving before the send promise resolves still release
 test('phone listener failures show their reason and recover on visibility restoration',async()=>{
   const h=await phoneHarness();h.fail();assert.equal(h.button.disabled,true);assert.equal(h.element('connectionStatus').textContent,'listener failed');
   h.documentEvents.get('visibilitychange')();await settle();assert.equal(h.claims(),2);assert.equal(h.button.disabled,false);
+});
+
+
+test('public remote links drop local ports while emulator links retain them',async()=>{
+  for(const host of ['localhost','127.0.0.1','[::1]']){
+    const h=await harness({emulator:false,href:`http://${host}:8765/project/recreation-games/`});
+    const url=new URL(h.element('remoteUrl').value);
+    assert.equal(url.origin,'https://ucanon-playroom.web.app');
+    assert.equal(url.pathname,'/project/recreation-games/remote.html');
+    assert.ok(url.hash);
+  }
+  const h=await harness({emulator:true,href:'http://localhost:8765/project/recreation-games/'});
+  const url=new URL(h.element('remoteUrl').value);
+  assert.equal(url.origin,'http://localhost:8765');
+  assert.equal(url.search,'?emulator=1');
 });

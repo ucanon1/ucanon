@@ -24,7 +24,7 @@ export async function initHostLive({getState,toast,onFirstBuzzer=()=>{}}){
     $('roomCodeDisplay').textContent=code;
     const url=new URL('./join.html',location.href);url.search='';url.searchParams.set('room',code);if(connection.emulator)url.searchParams.set('emulator','1');
     // Loopback addresses cannot be opened by participants on another device.
-    if(['localhost','127.0.0.1'].includes(location.hostname)&&!connection.emulator){url.protocol='https:';url.host='ucanon-playroom.web.app';url.pathname='/project/recreation-games/join.html';}
+    if(['localhost','127.0.0.1','[::1]'].includes(location.hostname)&&!connection.emulator){url.protocol='https:';url.host='ucanon-playroom.web.app';url.port='';url.pathname='/project/recreation-games/join.html';}
     $('joinUrl').value=url.href;$('joinLinkHint').textContent=connection.emulator?'로컬 테스트 방입니다.':'QR코드를 스캔하거나, 참가 페이지에 위 코드를 입력하세요.';
     renderConnectionQr($('joinQr'),open?url.href:'','참가자 스마트폰 카메라로 스캔하세요');
     $('buzzToggle').textContent=room.accepting?'접수 닫기':'접수 열기';$('buzzToggle').disabled=room.roundId==='waiting';$('buzzReset').disabled=room.roundId==='waiting';

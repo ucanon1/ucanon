@@ -38,7 +38,7 @@ export async function initHostRemote({getSnapshot,execute,toast}){
     $('remoteShare').hidden=!open;$('stopRemoteButton').hidden=!open;$('createRemoteButton').textContent=open?'새 연결 주소 만들기':'리모컨 연결 만들기';
     if(!open){renderConnectionQr($('remoteQr'),'');status(remote?.hostId&&remote.hostId!==hostId?'다른 진행자 창에서 연결을 이어받았어요.':'스마트폰으로 문제와 점수를 조작할 수 있어요.');return;}
     const url=new URL('./remote.html',location.href);url.search=connection.emulator?'?emulator=1':'';url.hash=id;
-    if(['localhost','127.0.0.1'].includes(url.hostname)&&!connection.emulator){url.protocol='https:';url.host='ucanon-playroom.web.app';url.pathname='/project/recreation-games/remote.html';}
+    if(['localhost','127.0.0.1','[::1]'].includes(url.hostname)&&!connection.emulator){url.protocol='https:';url.host='ucanon-playroom.web.app';url.port='';url.pathname='/project/recreation-games/remote.html';}
     $('remoteUrl').value=url.href;
     renderConnectionQr($('remoteQr'),url.href,'사회자의 스마트폰 카메라로 스캔하세요');
     status(!navigator.onLine?'인터넷 연결이 끊겼어요. 다시 연결될 때까지 리모컨을 사용할 수 없어요.':remote.controllerUid?'휴대폰이 연결됐어요. 이 PC 창을 계속 열어 두세요.':'연결 주소를 스마트폰에서 열고 ‘이 휴대폰 연결’을 눌러 주세요.');
