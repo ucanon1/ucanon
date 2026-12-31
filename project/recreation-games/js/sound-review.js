@@ -1,10 +1,10 @@
 import { audioItems } from './audio-catalog.js';
 
-const keys = 'bee mosquito dolphin waterfall stream train airplane truck firetruck scooter washer toaster window calculator radio fan sandpaper tape paper velcro balloon hyena buffalo raccoon parrot grasshopper popcorn chips fryingpan pot coffeemachine gasstove grandfatherclock noodles noseblow barcode key blinds bed chair handdryer broom spraybottle pencil pencilsharpener bugzapper bubblewrap coins cheetah pen baseball golf watergun trampoline rattle suitcase'.split(' ');
+const keys = 'bee mosquito dolphin waterfall stream train airplane truck firetruck scooter washer toaster window calculator radio fan sandpaper tape paper walkietalkie balloon hyena buffalo raccoon parrot grasshopper fax cashregister fryingpan pot coffeemachine gasstove grandfatherclock firealarm telegraph barcode key blinds bed chair handdryer broom spraybottle pencil pencilsharpener bugzapper bubblewrap coins chalk pen baseball golf playingcards trampoline rattle iceshaver'.split(' ');
 const items = keys.map(key => audioItems.find(item => item.id === `audio-${key}`)).filter(Boolean);
 const storageKey = 'moyeora-sound-review-v1';
-const reviewRound = 'replacement-round5';
-const revisedKeys = new Set('velcro popcorn chips noodles noseblow barcode handdryer bugzapper cheetah watergun suitcase'.split(' '));
+const reviewRound = 'replacement-round6';
+const revisedKeys = new Set('walkietalkie fax cashregister firealarm telegraph chalk playingcards iceshaver'.split(' '));
 const isRevised = item => revisedKeys.has(item.id.replace('audio-', ''));
 let passed = {};
 try {

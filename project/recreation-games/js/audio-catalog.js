@@ -991,11 +991,11 @@ export const audioItems = [
     ]
   },
   {
-    "id": "audio-velcro",
+    "id": "audio-walkietalkie",
     "kind": "audio",
-    "answer": "벨크로",
+    "answer": "무전기",
     "category": "home",
-    "src": "./assets/audio/velcro.mp3?v=replacement5",
+    "src": "./assets/audio/walkietalkie.mp3?v=replacement6",
     "builtin": true,
     "modes": [
       "sound"
@@ -2377,22 +2377,22 @@ export const audioItems = [
     ]
   },
   {
-    "id": "audio-popcorn",
+    "id": "audio-fax",
     "kind": "audio",
-    "answer": "팝콘",
+    "answer": "팩스",
     "category": "home",
-    "src": "./assets/audio/popcorn.mp3?v=replacement5",
+    "src": "./assets/audio/fax.mp3?v=replacement6",
     "builtin": true,
     "modes": [
       "sound"
     ]
   },
   {
-    "id": "audio-chips",
+    "id": "audio-cashregister",
     "kind": "audio",
-    "answer": "감자칩",
+    "answer": "금전등록기",
     "category": "home",
-    "src": "./assets/audio/chips.mp3?v=replacement5",
+    "src": "./assets/audio/cashregister.mp3?v=replacement6",
     "builtin": true,
     "modes": [
       "sound"
@@ -2509,22 +2509,22 @@ export const audioItems = [
     ]
   },
   {
-    "id": "audio-noodles",
+    "id": "audio-firealarm",
     "kind": "audio",
-    "answer": "국수",
+    "answer": "비상벨",
     "category": "home",
-    "src": "./assets/audio/noodles.mp3?v=replacement5",
+    "src": "./assets/audio/firealarm.mp3?v=replacement6",
     "builtin": true,
     "modes": [
       "sound"
     ]
   },
   {
-    "id": "audio-noseblow",
+    "id": "audio-telegraph",
     "kind": "audio",
-    "answer": "코풀기",
-    "category": "play",
-    "src": "./assets/audio/noseblow.mp3?v=replacement5",
+    "answer": "전신기",
+    "category": "home",
+    "src": "./assets/audio/telegraph.mp3?v=replacement6",
     "builtin": true,
     "modes": [
       "sound"
@@ -2795,11 +2795,11 @@ export const audioItems = [
     ]
   },
   {
-    "id": "audio-cheetah",
+    "id": "audio-chalk",
     "kind": "audio",
-    "answer": "치타",
-    "category": "animal",
-    "src": "./assets/audio/cheetah.mp3?v=replacement5",
+    "answer": "분필",
+    "category": "play",
+    "src": "./assets/audio/chalk.mp3?v=replacement6",
     "builtin": true,
     "modes": [
       "sound"
@@ -2971,11 +2971,11 @@ export const audioItems = [
     ]
   },
   {
-    "id": "audio-watergun",
+    "id": "audio-playingcards",
     "kind": "audio",
-    "answer": "물총",
+    "answer": "트럼프",
     "category": "play",
-    "src": "./assets/audio/watergun.mp3?v=replacement5",
+    "src": "./assets/audio/playingcards.mp3?v=replacement6",
     "builtin": true,
     "modes": [
       "sound"
@@ -3081,11 +3081,11 @@ export const audioItems = [
     ]
   },
   {
-    "id": "audio-suitcase",
+    "id": "audio-iceshaver",
     "kind": "audio",
-    "answer": "캐리어",
+    "answer": "빙수기",
     "category": "home",
-    "src": "./assets/audio/suitcase.mp3?v=replacement5",
+    "src": "./assets/audio/iceshaver.mp3?v=replacement6",
     "builtin": true,
     "modes": [
       "sound"

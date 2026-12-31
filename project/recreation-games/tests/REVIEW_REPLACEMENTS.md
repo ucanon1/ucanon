@@ -28,3 +28,25 @@ Validation:
   displayed 11; approved filter contains 45; new filter contains 11; no errors.
 - Review migration starts at 45 approved / 56 available, with all 11 new sounds
   pending user review. Subsequent checklist edits remain saved.
+
+## Next replacement: eight rejected sounds
+
+The next live checklist had 48 approved and 8 rejected. Barcode, handdryer and
+bugzapper are now approved and unchanged. Removed velcro, popcorn, chips, noodles,
+noseblow, cheetah, watergun and suitcase from the catalog and deleted their MP3s.
+
+Generated eight new Sound recordings: walkietalkie, fax, cashregister, firealarm,
+telegraph, chalk, playingcards and iceshaver. Every generation completed; original
+WAV and continuation files were saved outside the repository. All final MP3s
+decode to 7 seconds; true peaks range from -12.75 to -2.60 dBTP. All other 289
+audio files retain their previous hashes. The catalog still has 297 questions.
+
+Semantic screening ranked six intended descriptions first and fax/telegraph
+second to walkietalkie. This is a limited automated check, not direct listening
+approval. All eight new sounds remain pending user review.
+
+Core tests: 14 passed. Browser checks: all eight reach the playing state; stop
+and switching work; a checkbox survives reload; bulk checking reaches 56/56,
+and unchecking just the eight restores 48/56. Approved and new filters contain
+48 and 8 cards respectively, with no browser errors. The new review-round
+marker preserves subsequent edits after the initial checklist migration.
