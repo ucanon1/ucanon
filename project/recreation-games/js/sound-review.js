@@ -18,6 +18,24 @@ let request = 0;
 const list = document.querySelector('#list');
 const status = document.querySelector('#status');
 const filter = document.querySelector('#filter');
+const isVisible = item => filter.value === 'all' || (filter.value === 'passed' ? isPassed(item) : !isPassed(item));
+
+function saveChecks() {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(passed));
+    return true;
+  } catch {
+    status.textContent = '자동 저장이 되지 않습니다. 결과 내려받기로 보관해 주세요.';
+    return false;
+  }
+}
+
+function setVisibleChecks(checked) {
+  const visible = items.filter(isVisible);
+  visible.forEach(item => { passed[reviewKey(item)] = checked; });
+  if (saveChecks()) status.textContent = `${visible.length}개 소리를 ${checked ? '통과로 체크' : '체크 해제'}했습니다.`;
+  render();
+}
 
 function updatePlayback() {
   for (const button of list.querySelectorAll('.play')) {
@@ -59,7 +77,7 @@ function render() {
   list.replaceChildren();
   items.forEach((item, index) => {
     const checked = isPassed(item);
-    if (filter.value === 'pending' && checked || filter.value === 'passed' && !checked) return;
+    if (!isVisible(item)) return;
     const card = document.createElement('article');
     card.className = `sound${checked ? ' passed' : ''}`;
     const number = document.createElement('span');
@@ -82,8 +100,7 @@ function render() {
     checkbox.setAttribute('aria-label', `${item.answer} 통과`);
     checkbox.addEventListener('change', () => {
       passed[reviewKey(item)] = checkbox.checked;
-      try { localStorage.setItem(storageKey, JSON.stringify(passed)); }
-      catch { status.textContent = '자동 저장이 되지 않습니다. 결과 내려받기로 보관해 주세요.'; }
+      saveChecks();
       const oldIndex = [...list.querySelectorAll('input')].indexOf(checkbox);
       render();
       const inputs = [...list.querySelectorAll('input')];
@@ -95,11 +112,19 @@ function render() {
     list.append(card);
   });
   document.querySelector('#empty').hidden = list.children.length > 0;
+  const visible = items.filter(isVisible);
+  const scope = filter.value === 'all' ? '전체' : '표시된 소리';
+  document.querySelector('#checkAll').textContent = `${scope} 통과 체크`;
+  document.querySelector('#uncheckAll').textContent = `${scope} 체크 해제`;
+  document.querySelector('#checkAll').disabled = !visible.some(item => !isPassed(item));
+  document.querySelector('#uncheckAll').disabled = !visible.some(isPassed);
   updatePlayback();
 }
 
 audio.addEventListener('ended', () => stop('재생이 끝났습니다. 괜찮으면 통과에 체크해 주세요.'));
 filter.addEventListener('change', render);
+document.querySelector('#checkAll').addEventListener('click', () => setVisibleChecks(true));
+document.querySelector('#uncheckAll').addEventListener('click', () => setVisibleChecks(false));
 document.querySelector('#stop').addEventListener('click', () => stop());
 document.querySelector('#export').addEventListener('click', () => {
   const rows = ['번호,소리,점검 결과', ...items.map((item, i) => `${i + 1},${item.answer},${isPassed(item) ? '통과' : '미통과'}`)];
