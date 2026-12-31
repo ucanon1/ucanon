@@ -1,10 +1,10 @@
 import { audioItems } from './audio-catalog.js';
 
-const keys = 'bee mosquito dolphin waterfall stream train airplane truck firetruck scooter washer toaster window calculator radio fan sandpaper tape paper plasticbag balloon hyena buffalo raccoon parrot grasshopper ricecooker pressurecooker fryingpan pot coffeemachine gasstove grandfatherclock camera vibration lock key blinds bed chair heels broom spraybottle pencil pencilsharpener box bubblewrap umbrella coins windchime pen baseball golf blocks trampoline rattle hiccup marbles'.split(' ');
+const keys = 'bee mosquito dolphin waterfall stream train airplane truck firetruck scooter washer toaster window calculator radio fan sandpaper tape paper velcro balloon hyena buffalo raccoon parrot grasshopper popcorn chips fryingpan pot coffeemachine gasstove grandfatherclock noodles noseblow barcode key blinds bed chair handdryer broom spraybottle pencil pencilsharpener bugzapper bubblewrap coins cheetah pen baseball golf watergun trampoline rattle suitcase'.split(' ');
 const items = keys.map(key => audioItems.find(item => item.id === `audio-${key}`)).filter(Boolean);
 const storageKey = 'moyeora-sound-review-v1';
-const reviewRound = 'user-feedback-round4';
-const revisedKeys = new Set('scooter radio fan plasticbag ricecooker pressurecooker camera vibration lock heels box umbrella windchime blocks hiccup marbles'.split(' '));
+const reviewRound = 'replacement-round5';
+const revisedKeys = new Set('velcro popcorn chips noodles noseblow barcode handdryer bugzapper cheetah watergun suitcase'.split(' '));
 const isRevised = item => revisedKeys.has(item.id.replace('audio-', ''));
 let passed = {};
 try {
@@ -91,7 +91,7 @@ function render() {
     card.className = `sound${checked ? ' passed' : ''}`;
     const number = document.createElement('span');
     number.className = 'number';
-    number.textContent = `${String(index + 1).padStart(2, '0')}${isRevised(item) ? (checked ? ' · 보완본 점검 통과' : ' · 소리 보완 · 재점검 필요') : ' · 이전 점검 통과'}`;
+    number.textContent = `${String(index + 1).padStart(2, '0')}${isRevised(item) ? (checked ? ' · 새 소리 점검 통과' : ' · 새 소리 · 점검 필요') : ' · 이전 점검 통과'}`;
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'play';

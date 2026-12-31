@@ -4,7 +4,7 @@ const page=await browser.newPage({viewport:{width:1440,height:1100}});const base
 const state=()=>page.evaluate(()=>JSON.parse(localStorage.getItem('moyeora.playroom.v1')));
 try{
  await page.goto(base);await page.locator('#bankButton').click();
- assert.equal(await page.locator('[data-select-item]').count(),299);await page.locator('#bankSelectNone').click();await page.locator('[data-select-item="audio-dog"]').check();
+ assert.equal(await page.locator('[data-select-item]').count(),297);await page.locator('#bankSelectNone').click();await page.locator('[data-select-item="audio-dog"]').check();
  await page.locator('[data-bank="overlap"]').click();assert.equal(await page.locator('[data-select-item]').count(),300);await page.locator('#bankSelectNone').click();await page.locator('[data-select-item]').nth(0).check();await page.locator('[data-select-item]').nth(1).check();
  await page.locator('[data-bank="pieces"]').click();assert.equal(await page.locator('[data-select-item]').count(),300);await page.locator('#bankSelectNone').click();await page.locator('[data-select-item="photo-apple"]').check();
  await page.screenshot({path:'C:/Users/pskpa/.local/share/recreation-games/screenshots/photo-library.png',fullPage:true});
@@ -14,5 +14,5 @@ try{
  assert.equal((await state()).question.answers.length,2);const current=await state();assert.ok(current.question.answers.every(i=>current.selection.overlap.includes(i.id)));
  await page.locator('#modeTabs [data-mode="pieces"]').click();await page.locator('#confirmAccept').click();assert.equal((await state()).question.answers[0].id,'photo-apple');await page.reload();await page.locator('#pieceButton').waitFor();assert.equal((await state()).selection.sound[0],'audio-dog');
  const assets=await page.evaluate(async()=>{const{photoItems}=await import('./js/photo-catalog.js');const{illustrationItems}=await import('./js/illustrations.js');return await Promise.all([...photoItems,...illustrationItems].map(item=>new Promise(resolve=>{const im=new Image();im.onload=()=>resolve(true);im.onerror=()=>resolve(item.id);im.src=item.src;})));});assert.ok(assets.every(x=>x===true),JSON.stringify(assets.filter(x=>x!==true)));
- console.log('PASS: 299/300/300 library counts, independent selection, insufficient selection guard, selected-only questions, persistence, 600 image files load.');
+ console.log('PASS: 297/300/300 library counts, independent selection, insufficient selection guard, selected-only questions, persistence, 600 image files load.');
 }finally{await browser.close();}

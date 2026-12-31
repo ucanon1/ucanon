@@ -991,11 +991,11 @@ export const audioItems = [
     ]
   },
   {
-    "id": "audio-plasticbag",
+    "id": "audio-velcro",
     "kind": "audio",
-    "answer": "비닐",
-    "category": "play",
-    "src": "./assets/audio/plasticbag.mp3?v=user-review4",
+    "answer": "벨크로",
+    "category": "home",
+    "src": "./assets/audio/velcro.mp3?v=replacement5",
     "builtin": true,
     "modes": [
       "sound"
@@ -2377,22 +2377,22 @@ export const audioItems = [
     ]
   },
   {
-    "id": "audio-ricecooker",
+    "id": "audio-popcorn",
     "kind": "audio",
-    "answer": "밥솥",
+    "answer": "팝콘",
     "category": "home",
-    "src": "./assets/audio/ricecooker.mp3?v=user-review4",
+    "src": "./assets/audio/popcorn.mp3?v=replacement5",
     "builtin": true,
     "modes": [
       "sound"
     ]
   },
   {
-    "id": "audio-pressurecooker",
+    "id": "audio-chips",
     "kind": "audio",
-    "answer": "압력솥",
+    "answer": "감자칩",
     "category": "home",
-    "src": "./assets/audio/pressurecooker.mp3?v=natural-refresh1",
+    "src": "./assets/audio/chips.mp3?v=replacement5",
     "builtin": true,
     "modes": [
       "sound"
@@ -2509,33 +2509,33 @@ export const audioItems = [
     ]
   },
   {
-    "id": "audio-camera",
+    "id": "audio-noodles",
     "kind": "audio",
-    "answer": "카메라",
+    "answer": "국수",
     "category": "home",
-    "src": "./assets/audio/camera.mp3?v=user-review4",
+    "src": "./assets/audio/noodles.mp3?v=replacement5",
     "builtin": true,
     "modes": [
       "sound"
     ]
   },
   {
-    "id": "audio-vibration",
+    "id": "audio-noseblow",
     "kind": "audio",
-    "answer": "진동",
-    "category": "home",
-    "src": "./assets/audio/vibration.mp3?v=user-review4",
+    "answer": "코풀기",
+    "category": "play",
+    "src": "./assets/audio/noseblow.mp3?v=replacement5",
     "builtin": true,
     "modes": [
       "sound"
     ]
   },
   {
-    "id": "audio-lock",
+    "id": "audio-barcode",
     "kind": "audio",
-    "answer": "자물쇠",
+    "answer": "바코드",
     "category": "home",
-    "src": "./assets/audio/lock.mp3?v=user-review4",
+    "src": "./assets/audio/barcode.mp3?v=replacement5",
     "builtin": true,
     "modes": [
       "sound"
@@ -2619,11 +2619,11 @@ export const audioItems = [
     ]
   },
   {
-    "id": "audio-heels",
+    "id": "audio-handdryer",
     "kind": "audio",
-    "answer": "구두",
+    "answer": "핸드드라이어",
     "category": "home",
-    "src": "./assets/audio/heels.mp3?v=user-review4",
+    "src": "./assets/audio/handdryer.mp3?v=replacement5",
     "builtin": true,
     "modes": [
       "sound"
@@ -2707,11 +2707,11 @@ export const audioItems = [
     ]
   },
   {
-    "id": "audio-box",
+    "id": "audio-bugzapper",
     "kind": "audio",
-    "answer": "상자",
+    "answer": "전기파리채",
     "category": "home",
-    "src": "./assets/audio/box.mp3?v=user-review4",
+    "src": "./assets/audio/bugzapper.mp3?v=replacement5",
     "builtin": true,
     "modes": [
       "sound"
@@ -2784,17 +2784,6 @@ export const audioItems = [
     ]
   },
   {
-    "id": "audio-umbrella",
-    "kind": "audio",
-    "answer": "우산",
-    "category": "home",
-    "src": "./assets/audio/umbrella.mp3?v=user-review4",
-    "builtin": true,
-    "modes": [
-      "sound"
-    ]
-  },
-  {
     "id": "audio-coins",
     "kind": "audio",
     "answer": "동전",
@@ -2806,11 +2795,11 @@ export const audioItems = [
     ]
   },
   {
-    "id": "audio-windchime",
+    "id": "audio-cheetah",
     "kind": "audio",
-    "answer": "풍경",
-    "category": "home",
-    "src": "./assets/audio/windchime.mp3?v=user-review4",
+    "answer": "치타",
+    "category": "animal",
+    "src": "./assets/audio/cheetah.mp3?v=replacement5",
     "builtin": true,
     "modes": [
       "sound"
@@ -2982,11 +2971,11 @@ export const audioItems = [
     ]
   },
   {
-    "id": "audio-blocks",
+    "id": "audio-watergun",
     "kind": "audio",
-    "answer": "블록",
+    "answer": "물총",
     "category": "play",
-    "src": "./assets/audio/blocks.mp3?v=user-review4",
+    "src": "./assets/audio/watergun.mp3?v=replacement5",
     "builtin": true,
     "modes": [
       "sound"
@@ -3092,11 +3081,11 @@ export const audioItems = [
     ]
   },
   {
-    "id": "audio-hiccup",
+    "id": "audio-suitcase",
     "kind": "audio",
-    "answer": "딸꾹질",
-    "category": "play",
-    "src": "./assets/audio/hiccup.mp3?v=natural-refresh1",
+    "answer": "캐리어",
+    "category": "home",
+    "src": "./assets/audio/suitcase.mp3?v=replacement5",
     "builtin": true,
     "modes": [
       "sound"
@@ -3262,17 +3251,6 @@ export const audioItems = [
     "answer": "당구",
     "category": "play",
     "src": "./assets/audio/billiards.mp3",
-    "builtin": true,
-    "modes": [
-      "sound"
-    ]
-  },
-  {
-    "id": "audio-marbles",
-    "kind": "audio",
-    "answer": "구슬",
-    "category": "play",
-    "src": "./assets/audio/marbles.mp3?v=user-review4",
     "builtin": true,
     "modes": [
       "sound"

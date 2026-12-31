@@ -20,7 +20,7 @@ test('all supported piece counts cover the whole image without overlap', () => {
   assert.throws(()=>makeTiles(4));assert.throws(()=>makeTiles(101));
 });
 test('built-in answers are single words and image pool supports ten unique objects',()=>{
-  assert.equal(imageItems.length,20);assert.equal(audioItems.length,299);
+  assert.equal(imageItems.length,20);assert.equal(audioItems.length,297);
   assert.ok([...imageItems,...audioItems].every(i=>isOneWord(i.answer)));
   assert.equal(uniqueAnswers(imageItems).length,20);
   for(let n=2;n<=10;n++)assert.equal(new Set(pickItems(imageItems,n,[]).picked.map(i=>i.answer)).size,n);
@@ -28,7 +28,7 @@ test('built-in answers are single words and image pool supports ten unique objec
 });
 test('three independent libraries contain all local assets and unique one-word answers',()=>{
  const all=[...illustrationItems,...photoItems,...audioItems];
- for(const[mode,count]of[['sound',299],['overlap',300],['pieces',300]]){
+ for(const[mode,count]of[['sound',297],['overlap',300],['pieces',300]]){
   const items=itemsForMode(all,mode);assert.equal(items.length,count);assert.equal(uniqueAnswers(items).length,count);
   assert.ok(items.every(x=>isOneWord(x.answer)));for(const item of items)if(!item.src.startsWith('data:'))assert.ok(existsSync(new URL('../'+item.src,import.meta.url)),item.src);
  }
