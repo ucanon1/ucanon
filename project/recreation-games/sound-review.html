@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>소리 점검 · 모여라!</title>
+  <style>
+    @font-face{font-family:Pretendard;src:url('../../fonts/pretendard-variable.woff2') format('woff2');font-display:swap}
+    *{box-sizing:border-box}body{margin:0;background:#f5f7fb;color:#19334a;font-family:Pretendard,system-ui,sans-serif}main{max-width:1040px;margin:auto;padding:32px 20px 60px}a{color:#315ac6}h1{font-size:32px;margin:28px 0 10px}p{line-height:1.7;color:#54677a}.toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding:18px 0;position:sticky;top:0;background:#f5f7fb;z-index:1;border-bottom:1px solid #dce3ed}.toolbar strong{margin-right:auto}button,input,select{font:inherit}button,select{border:1px solid #ccd7e6;background:white;border-radius:10px;padding:11px 15px;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f3ac35;outline-offset:3px}#list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}.sound{background:white;border:1px solid #dce3ed;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:16px}.sound.passed{border-color:#8acbb1;background:#f3fbf7}.play{display:flex;align-items:center;gap:12px;text-align:left;border:0;background:#edf2ff;color:#254fba;font-weight:700;min-height:52px;width:100%}.play[aria-pressed=true]{background:#315ac6;color:white}.number{font-size:12px;color:#72849b}.check{display:flex;align-items:center;gap:9px;cursor:pointer;min-height:32px}.check input{width:21px;height:21px;accent-color:#16815e}#status{min-height:28px;margin:14px 0 0}#empty{text-align:center;padding:40px}.note{font-size:13px}@media(max-width:760px){#list{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:460px){#list{grid-template-columns:1fr}h1{font-size:27px}.toolbar{position:static}}
+  </style>
+</head>
+<body>
+<main>
+  <a href="./index.html">← 모여라! 게임으로</a>
+  <h1>소리 점검</h1>
+  <p>이름을 누르면 바로 재생됩니다. 소리를 듣고 괜찮으면 <b>통과</b>에 체크해 주세요.<br>다른 소리를 누르면 이전 재생은 멈춥니다.</p>
+  <div class="toolbar">
+    <strong id="progress" aria-live="polite"></strong>
+    <select id="filter" aria-label="점검 상태로 보기"><option value="all">전체 소리</option><option value="pending">미통과만</option><option value="passed">통과만</option></select>
+    <button id="stop" type="button">■ 재생 중지</button>
+    <button id="export" type="button">결과 내려받기</button>
+  </div>
+  <p class="note">체크는 현재 기기·브라우저에 자동 저장됩니다. 다른 기기와 공유되지는 않으니, 보관할 결과는 내려받아 주세요.</p>
+  <p id="status" role="status" aria-live="polite">들을 소리를 선택해 주세요.</p>
+  <div id="list"></div>
+  <p id="empty" hidden>이 조건에 해당하는 소리가 없습니다.</p>
+</main>
+<script type="module" src="./js/sound-review.js"></script>
+</body>
+</html>
