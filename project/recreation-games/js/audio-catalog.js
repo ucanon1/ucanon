@@ -995,7 +995,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "무전기",
     "category": "home",
-    "src": "./assets/audio/walkietalkie.mp3?v=replacement6",
+    "src": "./assets/audio/walkietalkie.mp3?v=refresh7",
     "builtin": true,
     "modes": [
       "sound"
@@ -2524,7 +2524,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "전신기",
     "category": "home",
-    "src": "./assets/audio/telegraph.mp3?v=replacement6",
+    "src": "./assets/audio/telegraph.mp3?v=refresh7",
     "builtin": true,
     "modes": [
       "sound"

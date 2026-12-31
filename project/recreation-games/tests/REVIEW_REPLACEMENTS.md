@@ -50,3 +50,23 @@ and switching work; a checkbox survives reload; bulk checking reaches 56/56,
 and unchecking just the eight restores 48/56. Approved and new filters contain
 48 and 8 cards respectively, with no browser errors. The new review-round
 marker preserves subsequent edits after the initial checklist migration.
+
+## Refresh: walkie-talkie and telegraph
+
+Read the live user checklist: 54 approved and only walkietalkie/telegraph pending.
+Kept their question IDs/answers and regenerated both recordings with Sound.
+Walkie-talkie now mixes separately generated squelch effects with dry Korean
+check-in speech using the previously approved saved fictional voice. The speech
+was band-limited to 400–2800 Hz and the effects ducked during the spoken lines.
+Telegraph uses separated short and long keyed tones without the previous radio
+noise brief. Original WAVs and their continuation files are saved privately.
+
+Final exports: walkietalkie 8 seconds, -20.28 LUFS / -4.60 dBTP; telegraph 7
+seconds, -21.44 LUFS / -17.43 dBTP. Both decode successfully; envelope checks
+confirm separated telegraph pulses and speech/activity with gaps in the mix.
+No direct listening or transcript-verification approval is claimed. The other
+295 MP3 hashes are unchanged. Both assets have a new cache version.
+
+Core tests: 14 passed. Browser playback works for both, an individual check
+persists after reload, bulk check reaches 56/56, and bulk uncheck of only the
+displayed two returns 54/56. Filters show 54 approved and 2 revised; no errors.

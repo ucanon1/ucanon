@@ -3,8 +3,8 @@ import { audioItems } from './audio-catalog.js';
 const keys = 'bee mosquito dolphin waterfall stream train airplane truck firetruck scooter washer toaster window calculator radio fan sandpaper tape paper walkietalkie balloon hyena buffalo raccoon parrot grasshopper fax cashregister fryingpan pot coffeemachine gasstove grandfatherclock firealarm telegraph barcode key blinds bed chair handdryer broom spraybottle pencil pencilsharpener bugzapper bubblewrap coins chalk pen baseball golf playingcards trampoline rattle iceshaver'.split(' ');
 const items = keys.map(key => audioItems.find(item => item.id === `audio-${key}`)).filter(Boolean);
 const storageKey = 'moyeora-sound-review-v1';
-const reviewRound = 'replacement-round6';
-const revisedKeys = new Set('walkietalkie fax cashregister firealarm telegraph chalk playingcards iceshaver'.split(' '));
+const reviewRound = 'refresh-round7';
+const revisedKeys = new Set('walkietalkie telegraph'.split(' '));
 const isRevised = item => revisedKeys.has(item.id.replace('audio-', ''));
 let passed = {};
 try {
@@ -91,7 +91,7 @@ function render() {
     card.className = `sound${checked ? ' passed' : ''}`;
     const number = document.createElement('span');
     number.className = 'number';
-    number.textContent = `${String(index + 1).padStart(2, '0')}${isRevised(item) ? (checked ? ' · 새 소리 점검 통과' : ' · 새 소리 · 점검 필요') : ' · 이전 점검 통과'}`;
+    number.textContent = `${String(index + 1).padStart(2, '0')}${isRevised(item) ? (checked ? ' · 재제작 소리 점검 통과' : ' · 재제작 · 점검 필요') : ' · 이전 점검 통과'}`;
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'play';
