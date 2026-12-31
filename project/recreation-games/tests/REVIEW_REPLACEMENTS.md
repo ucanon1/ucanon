@@ -70,3 +70,22 @@ No direct listening or transcript-verification approval is claimed. The other
 Core tests: 14 passed. Browser playback works for both, an individual check
 persists after reload, bulk check reaches 56/56, and bulk uncheck of only the
 displayed two returns 54/56. Filters show 54 approved and 2 revised; no errors.
+
+## User approval and game integration
+
+The user approved all 56 reviewed clips. The checklist now seeds all 56 approved
+once and defaults to the full list, while later manual changes remain editable.
+The game and review import the identical audio catalog; all 56 reviewed entries
+have sound mode and local files in the 297-question game library.
+
+Saved explicit selections now migrate retired sound IDs from both replacement
+rounds to the final approved subjects, deduplicating aliases. Removed questions
+without a replacement are dropped. Custom recordings, empty/all selections,
+image selections and scores remain intact. Retired IDs are removed from the
+used deck so a new replacement can be played. Existing invalid active questions
+still follow the game's missing-question recovery instead of changing answers.
+
+Validation: 15 core tests and 14 remote recovery tests pass. Local browser play
+selected and played both walkietalkie and telegraph with `v=refresh7`, then
+revealed the matching answer. The review shows 56/56 with no pending cards.
+No audio files were changed after the user's approval.

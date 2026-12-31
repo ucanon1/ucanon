@@ -5,6 +5,33 @@ import { imageItems, audioItems } from '../js/art.js';
 import {illustrationItems}from'../js/illustrations.js';
 import {photoItems}from'../js/photo-catalog.js';
 import{existsSync}from'node:fs';
+import { SOUND_REPLACEMENTS } from '../js/sound-replacements.js';
+
+test('saved sound selections follow approved replacements without changing scores or image choices',()=>{
+ const s=initialState();
+ s.teams[0].score=70;
+ s.selection.sound=['audio-plasticbag','audio-velcro','audio-walkietalkie','audio-ricecooker','audio-umbrella','custom-recording','audio-dog'];
+ s.selection.overlap=['image-camera'];s.selection.pieces=[];
+ s.used.sound=['audio-plasticbag','audio-velcro','audio-dog'];
+ const restored=readState(JSON.stringify(s));
+ assert.deepEqual(restored.selection.sound,['audio-walkietalkie','audio-fax','custom-recording','audio-dog']);
+ assert.deepEqual(restored.used.sound,['audio-dog']);
+ assert.deepEqual(restored.selection.overlap,s.selection.overlap);
+ assert.deepEqual(restored.selection.pieces,[]);
+ assert.equal(restored.teams[0].score,70);
+ assert.deepEqual(readState(JSON.stringify(restored)),restored);
+ const available=new Set(audioItems.map(item=>item.id));
+ for(const [oldId,newId] of Object.entries(SOUND_REPLACEMENTS)){
+  assert.equal(available.has(oldId),false);
+  const saved=initialState();saved.selection.sound=[oldId];
+  const questions=selectedItems(readState(JSON.stringify(saved)),audioItems,'sound');
+  assert.deepEqual(questions.map(item=>item.id),newId===null?[]:[newId]);
+ }
+ for(const selection of [null,[]]){
+  const saved=initialState();saved.selection.sound=selection;
+  assert.deepEqual(readState(JSON.stringify(saved)).selection.sound,selection);
+ }
+});
 
 test('all supported piece counts cover the whole image without overlap', () => {
   for(let n=5;n<=100;n++){

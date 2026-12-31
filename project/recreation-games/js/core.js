@@ -1,3 +1,5 @@
+import { migrateSoundSelection, isRetiredSound } from './sound-replacements.js';
+
 export const STORAGE_KEY = 'moyeora.playroom.v1';
 export const MODES = {
   sound: { title: '이 소리, 뭐지?', subtitle: '귀를 쫑긋! 소리의 주인공을 찾아요.', tag: '소리 맞히기', number: '01', color: 'green' },
@@ -107,6 +109,8 @@ export function readState(value) {
       if (!Object.entries(q.awards).every(([id,teamId]) => q.answers.some(a => a.id === id) && s.teams.some(t => t.id === teamId))) return null;
       if (q.mode === 'pieces' && (q.tiles.length < 5 || q.tiles.length > MAX_PIECES || q.visible < 1 || q.visible > q.tiles.length || q.order.length !== q.tiles.length || new Set(q.order).size !== q.tiles.length || !q.order.every(i => Number.isInteger(i) && i >= 0 && i < q.tiles.length) || !q.tiles.every(t => ['x','y','w','h'].every(k => Number.isFinite(t[k]) && t[k] >= 0 && t[k] <= 1)))) return null;
     }
+    s.selection.sound = migrateSoundSelection(s.selection.sound);
+    s.used.sound = s.used.sound.filter(id => !isRetiredSound(id));
     return s;
   } catch { return null; }
 }
