@@ -2392,7 +2392,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "압력솥",
     "category": "home",
-    "src": "./assets/audio/pressurecooker.mp3?v=user-review4",
+    "src": "./assets/audio/pressurecooker.mp3?v=natural-refresh1",
     "builtin": true,
     "modes": [
       "sound"
@@ -3096,7 +3096,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "딸꾹질",
     "category": "play",
-    "src": "./assets/audio/hiccup.mp3?v=user-review4",
+    "src": "./assets/audio/hiccup.mp3?v=natural-refresh1",
     "builtin": true,
     "modes": [
       "sound"
