@@ -3,8 +3,8 @@ import { audioItems } from './audio-catalog.js';
 const keys = 'bee mosquito dolphin waterfall stream train airplane truck firetruck scooter washer toaster window calculator radio fan sandpaper tape paper plasticbag balloon hyena buffalo raccoon parrot grasshopper ricecooker pressurecooker fryingpan pot coffeemachine gasstove grandfatherclock camera vibration lock key blinds bed chair heels broom spraybottle pencil pencilsharpener box bubblewrap umbrella coins windchime pen baseball golf blocks trampoline rattle hiccup marbles'.split(' ');
 const items = keys.map(key => audioItems.find(item => item.id === `audio-${key}`)).filter(Boolean);
 const storageKey = 'moyeora-sound-review-v1';
-const reviewRound = 'user-feedback-round2';
-const revisedKeys = new Set('scooter radio fan sandpaper plasticbag parrot grasshopper ricecooker pressurecooker fryingpan pot gasstove camera vibration lock heels pencil box bubblewrap umbrella windchime pen blocks rattle hiccup marbles'.split(' '));
+const reviewRound = 'user-feedback-round3';
+const revisedKeys = new Set('scooter radio fan plasticbag grasshopper ricecooker pressurecooker camera vibration lock heels box umbrella windchime blocks hiccup marbles'.split(' '));
 const isRevised = item => revisedKeys.has(item.id.replace('audio-', ''));
 let passed = {};
 try {
@@ -136,7 +136,7 @@ document.querySelector('#checkAll').addEventListener('click', () => setVisibleCh
 document.querySelector('#uncheckAll').addEventListener('click', () => setVisibleChecks(false));
 document.querySelector('#stop').addEventListener('click', () => stop());
 document.querySelector('#export').addEventListener('click', () => {
-  const rows = ['번호,소리,점검 결과,보완 여부', ...items.map((item, i) => `${i + 1},${item.answer},${isPassed(item) ? '통과' : '미통과'},${isRevised(item) ? '2차 보완' : '기존 유지'}`)];
+  const rows = ['번호,소리,점검 결과,보완 여부', ...items.map((item, i) => `${i + 1},${item.answer},${isPassed(item) ? '통과' : '미통과'},${isRevised(item) ? '3차 보완' : '기존 유지'}`)];
   const url = URL.createObjectURL(new Blob(['\uFEFF' + rows.join('\r\n')], { type: 'text/csv;charset=utf-8' }));
   const link = document.createElement('a');
   link.href = url;
