@@ -643,7 +643,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "전동킥보드",
     "category": "vehicle",
-    "src": "./assets/audio/scooter.mp3?v=user-review3",
+    "src": "./assets/audio/scooter.mp3?v=user-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -896,7 +896,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "라디오",
     "category": "home",
-    "src": "./assets/audio/radio.mp3?v=user-review3",
+    "src": "./assets/audio/radio.mp3?v=user-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -907,7 +907,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "선풍기",
     "category": "home",
-    "src": "./assets/audio/fan.mp3?v=user-review3",
+    "src": "./assets/audio/fan.mp3?v=user-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -995,7 +995,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "비닐",
     "category": "play",
-    "src": "./assets/audio/plasticbag.mp3?v=user-review3",
+    "src": "./assets/audio/plasticbag.mp3?v=user-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2381,7 +2381,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "밥솥",
     "category": "home",
-    "src": "./assets/audio/ricecooker.mp3?v=user-review3",
+    "src": "./assets/audio/ricecooker.mp3?v=user-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2392,7 +2392,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "압력솥",
     "category": "home",
-    "src": "./assets/audio/pressurecooker.mp3?v=user-review3",
+    "src": "./assets/audio/pressurecooker.mp3?v=user-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2513,7 +2513,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "카메라",
     "category": "home",
-    "src": "./assets/audio/camera.mp3?v=user-review3",
+    "src": "./assets/audio/camera.mp3?v=user-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2524,7 +2524,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "진동",
     "category": "home",
-    "src": "./assets/audio/vibration.mp3?v=user-review3",
+    "src": "./assets/audio/vibration.mp3?v=user-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2535,7 +2535,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "자물쇠",
     "category": "home",
-    "src": "./assets/audio/lock.mp3?v=user-review3",
+    "src": "./assets/audio/lock.mp3?v=user-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2623,7 +2623,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "구두",
     "category": "home",
-    "src": "./assets/audio/heels.mp3?v=user-review3",
+    "src": "./assets/audio/heels.mp3?v=user-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2711,7 +2711,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "상자",
     "category": "home",
-    "src": "./assets/audio/box.mp3?v=user-review3",
+    "src": "./assets/audio/box.mp3?v=user-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2788,7 +2788,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "우산",
     "category": "home",
-    "src": "./assets/audio/umbrella.mp3?v=user-review3",
+    "src": "./assets/audio/umbrella.mp3?v=user-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2810,7 +2810,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "풍경",
     "category": "home",
-    "src": "./assets/audio/windchime.mp3?v=user-review3",
+    "src": "./assets/audio/windchime.mp3?v=user-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -2986,7 +2986,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "블록",
     "category": "play",
-    "src": "./assets/audio/blocks.mp3?v=user-review3",
+    "src": "./assets/audio/blocks.mp3?v=user-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -3096,7 +3096,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "딸꾹질",
     "category": "play",
-    "src": "./assets/audio/hiccup.mp3?v=user-review3",
+    "src": "./assets/audio/hiccup.mp3?v=user-review4",
     "builtin": true,
     "modes": [
       "sound"
@@ -3272,7 +3272,7 @@ export const audioItems = [
     "kind": "audio",
     "answer": "구슬",
     "category": "play",
-    "src": "./assets/audio/marbles.mp3?v=user-review3",
+    "src": "./assets/audio/marbles.mp3?v=user-review4",
     "builtin": true,
     "modes": [
       "sound"
