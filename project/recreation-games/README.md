@@ -127,3 +127,12 @@ node ../../jmp/hogwarts/test/node_modules/firebase-tools/lib/bin/firebase.js dep
 상단 **?**에서 준비 순서와 게임 규칙, 진행 리모컨 QR 연결·조작·종료, 참가자 접수, 관객 화면, 진행자 정답 미리 보기, 채점·취소·타이머·단축키, 저장·이어하기, 문제 선택·직접 추가, 팀 변경·새 게임, 연결 오류 대처를 항목별로 펼쳐 볼 수 있습니다.
 
 추가 검증: `node tests/host-layout.test.mjs`는 6개 화면 크기에서 겹침 정답 10개와 그림·다음 문제 버튼이 화면 안에 보이는지, 도움말의 모바일 가로 넘침이 없는지 확인합니다. `tests/overlap-loading.test.mjs`는 지연 로딩·캐시 디코딩·실패·게임 전환·로딩 중 숨김과 새로고침 복구를 확인합니다.
+
+
+### 응답 순서와 참가자 판정
+- 참가자 정답 버튼은 서버 도착 순서로 접수됩니다. PC의 참가자 패널과 리모컨의 ‘전체 순서’에서 이름·팀·판정 내역을 확인합니다.
+- 현재 참가자의 ‘정답’은 문제 점수를 팀에 자동 가산하고, ‘오답’은 점수 변경 없이 다음 참가자로 넘어갑니다. 겹침 게임은 맞힌 단어를 선택합니다.
+- 정답 공개 전에도 판정할 수 있습니다. 이미 채점한 응답/단어는 중복 가산하지 않으며 ‘점수 취소’로 판정을 복원합니다. 참가자 화면과 관객 팀 점수는 기존 실시간 동기화를 사용합니다.
+- 리모컨의 주요 진행·판정 버튼을 한 화면에 모았습니다. 전체 응답 목록, 수동 점수 조정, 게임 전환은 별도 창으로 열립니다. 작은 화면이나 글자 확대 환경에서는 상세 창이 스크롤될 수 있습니다.
+- 테스트: `npm test`, `npm run test:judging`, `npm run test:recovery`, Auth/Firestore 에뮬레이터 실행 후 `npm run test:remote-rules`.
+- 모바일 UI 미리보기: `node tests/build-mobile-preview.mjs` 실행 후 `tests/.preview/remote.html?scene=overlap&queue=1#fixture-layout`, `tests/.preview/join.html?scene=teams&room=TEST12`. 실제 HTML/컨트롤러에 테스트 API를 연결하며 Firebase에 접근하지 않습니다. 테스트 파일은 배포에서 제외됩니다.

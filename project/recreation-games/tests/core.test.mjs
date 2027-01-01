@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { MAX_TEAMS, TEAM_COLORS, THEMES, initialState, makeTiles, makeOverlapLayout, revealOrder, pickItems, uniqueAnswers, award, undo, remainingSeconds, isOneWord, readState,itemsForMode,selectedItems } from '../js/core.js';
+import { MAX_TEAMS, TEAM_COLORS, THEMES, initialState, makeTiles, makeOverlapLayout, revealOrder, pickItems, uniqueAnswers, award, judgeBuzz, undo, remainingSeconds, isOneWord, readState,itemsForMode,selectedItems } from '../js/core.js';
 import { imageItems, audioItems } from '../js/art.js';
 import {illustrationItems}from'../js/illustrations.js';
 import {photoItems}from'../js/photo-catalog.js';
@@ -131,4 +131,20 @@ test('overlap layout keeps object centers together with mixed orientations',()=>
   const layout=makeOverlapLayout(10);assert.equal(layout.length,10);
   assert.ok(layout.every(p=>p.x>=42&&p.x<=58&&p.y>=43&&p.y<=57&&Math.abs(p.rotation)>=25&&Math.abs(p.rotation)<=140));
   assert.ok(new Set(layout.map(p=>p.rotation)).size>1);
+});
+
+
+test('buzzer verdicts score once before reveal, wrong scores zero, and undo restores eligibility',()=>{
+ const s=questionState();s.active=true;s.question.revealed=false;
+ const first={id:'q1:u1',name:'민준',teamId:0},second={id:'q1:u2',name:'서연',teamId:1};
+ assert.equal(judgeBuzz(s,first,'wrong'),true);assert.equal(s.teams[0].score,0);
+ assert.equal(judgeBuzz(s,first,'correct','a'),false);
+ assert.equal(judgeBuzz(s,second,'correct','a'),true);assert.equal(s.teams[1].score,s.question.points);
+ assert.equal(s.question.revealed,false);assert.equal(judgeBuzz(s,second,'correct','a'),false);
+ assert.equal(judgeBuzz(s,{id:'q1:u3',name:'지우',teamId:0},'correct','a'),false);
+ undo(s);assert.equal(s.teams[1].score,0);assert.equal(s.question.judgements[second.id],undefined);assert.equal(s.question.awards.a,undefined);
+ undo(s);assert.equal(s.question.judgements[first.id],undefined);assert.equal(s.teams[0].score,0);
+ assert.equal(judgeBuzz(s,first,'correct','missing'),false);
+ assert.equal(judgeBuzz(s,{...first,teamId:99},'wrong'),false);
+ s.active=false;assert.equal(judgeBuzz(s,first,'correct','a'),false);
 });

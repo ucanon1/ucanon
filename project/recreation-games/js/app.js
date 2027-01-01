@@ -7,6 +7,7 @@ import { getMedia, saveMedia, deleteMedia } from './library.js';
 import { createAudienceSync } from './audience-sync.js';
 import { renderOverlap, clearOverlap } from './overlap-stage.js';
 import { applyTheme } from './theme.js';
+import { judgeBuzz } from './core.js';
 
 const $ = id => document.getElementById(id);
 const escapeHTML = value => String(value).replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
@@ -14,6 +15,18 @@ const audience = new URLSearchParams(location.search).get('display') === '1';
 let state = initialState();
 let displaySync=null;
 let liveBuzzer=null;
+let liveQueue=[],liveController=null;
+function updateBuzzQueue(rows){
+  if(JSON.stringify(liveQueue)===JSON.stringify(rows))return;
+  liveQueue=rows;remoteRevision=crypto.randomUUID();
+  window.dispatchEvent(new Event('playroom-remote-state'));
+}
+function judgeParticipant(row,verdict,answerId){
+  if(!judgeBuzz(state,row,verdict,answerId))return false;
+  persist();renderAnswers();renderScores();
+  toast(verdict==='correct'?`${row.name} 정답! ${state.teams.find(t=>t.id===row.teamId)?.name} +${state.question.points}점`:`${row.name} 오답 · 다음 참가자의 차례예요.`);
+  return true;
+}
 let remoteRevision=crypto.randomUUID();
 let presentedOverlapAnswer = null;
 let customItems = [], selectedAnswer = null, bankMode = 'sound', bankCategory = '', bankSearch = '', toastTimeout, currentAudioId = null, settingsTeams = [];
@@ -65,14 +78,14 @@ function remoteSnapshot(){
   return structuredClone({revision:remoteRevision,questionId:q?.id||'',phase:$('resultDialog').open?'results':!state.active?'lobby':q?'question':'ready',mode:state.mode,round:state.round,
     teams:state.teams,theme:state.settings.theme,points:state.settings.points,showHostAnswers:state.settings.showHostAnswers,timer:state.timer,
     question:q?{id:q.id,mode:q.mode,answers:q.answers,revealed:q.revealed,awards:q.awards,points:q.points,seconds:q.seconds,visible:q.visible,total:q.tiles.length,imageHidden:q.imageHidden===true}:null,
-    canUndo:!!state.history.length,audioPlaying:!audio.paused,buzzer});
+    canUndo:!!state.history.length,audioPlaying:!audio.paused,buzzer,buzzQueue:liveQueue});
 }
 async function executeRemote(command){
   if(state.lastRemoteCommandId===command.id)return;
   if(command.revision!==remoteRevision||command.questionId!==(state.question?.id||''))throw new Error('PC에서 문제가 바뀌었어요. 현재 화면에서 다시 눌러 주세요.');
   if(document.querySelector('dialog[open]:not(#remoteDialog):not(#resultDialog)'))throw new Error('PC에서 열려 있는 설정 창을 먼저 닫아 주세요.');
   const q=state.question,action=command.action;
-  if(['next','reveal','piece','image','timer','audio','repeat','award'].includes(action)&&(!state.active||!q))throw new Error('먼저 게임을 시작해 주세요.');
+  if(['next','reveal','piece','image','timer','audio','repeat','award','buzzCorrect','buzzWrong'].includes(action)&&(!state.active||!q))throw new Error('먼저 게임을 시작해 주세요.');
   if(['start','next','mode'].includes(action)){
     const mode=action==='mode'?command.mode:state.mode;
     if(!MODES[mode])throw new Error('게임을 다시 선택해 주세요.');
@@ -87,6 +100,7 @@ async function executeRemote(command){
   else if(action==='timer'){if(!q.seconds)throw new Error('제한 시간이 없는 문제예요.');toggleTimer();}
   else if(action==='audio'||action==='repeat'){if(q.mode!=='sound')throw new Error('소리 게임에서 사용할 수 있어요.');if(await toggleAudio(action==='repeat')===false)throw new Error('PC에서 소리 재생을 한 번 눌러 재생 권한을 열어 주세요.');}
   else if(action==='award'){if(!award(state,command.teamId,command.answerId))throw new Error('정답을 공개하고 아직 채점하지 않은 단어를 선택해 주세요.');persist();renderAnswers();renderScores();}
+  else if(action==='buzzCorrect'||action==='buzzWrong'){if(!liveController)throw new Error('참가방 연결을 확인해 주세요.');liveController.judge(command.buzzId,action==='buzzCorrect'?'correct':'wrong',command.answerId);}
   else if(action==='adjustUp'||action==='adjustDown'){if(!award(state,command.teamId,null,state.settings.points*(action==='adjustUp'?1:-1)))throw new Error('팀을 다시 선택해 주세요.');persist();renderScores();}
   else if(action==='undo'){if(!undo(state))throw new Error('취소할 점수 기록이 없어요.');persist();renderAnswers();renderScores();}
   else if(action==='mode')enterGame(command.mode);
@@ -494,7 +508,7 @@ displaySync=createAudienceSync({audience,getState:displayState,onState:next=>{
   if(next.question?.id!==state.question?.id)stopAudio();
   state=next;render();
 }});
-if(!audience)import('./host-live.js').then(async module=>{await module.initHostLive({getState:()=>structuredClone(state),toast,onFirstBuzzer:updateAudienceBuzzer});$('createRoomButton').disabled=false;}).catch(()=>{$('liveConnectionStatus').textContent='참가 기능을 불러오지 못했어요. 인터넷 연결을 확인한 뒤 새로고침해 주세요.';toast('실시간 참가 기능을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.');});
+if(!audience)import('./host-live.js').then(async module=>{liveController=await module.initHostLive({getState:()=>structuredClone(state),toast,onFirstBuzzer:updateAudienceBuzzer,onQueue:updateBuzzQueue,onJudge:judgeParticipant});$('createRoomButton').disabled=false;}).catch(()=>{$('liveConnectionStatus').textContent='참가 기능을 불러오지 못했어요. 인터넷 연결을 확인한 뒤 새로고침해 주세요.';toast('실시간 참가 기능을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.');});
 if(!audience && !storageAvailable)toast('브라우저 저장소를 사용할 수 없어 이번 진행 내용은 저장되지 않아요.');
 if(!audience)import('./host-remote.js').then(module=>module.initHostRemote({getSnapshot:remoteSnapshot,execute:executeRemote,toast})).catch(()=>{
   if($('remoteConnectionStatus'))$('remoteConnectionStatus').textContent='리모컨 기능을 불러오지 못했어요. 인터넷 연결을 확인하고 새로고침해 주세요.';

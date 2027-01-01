@@ -27,5 +27,14 @@ test('remote rules allow throttled heartbeats but reject stale commands and unau
     await send(stranger,command(),403);
     await send(phone,patch({snapshot:map({revision:string('fake'),questionId:string('q1')})}),403);
     await send(phone,command(),200);
+    await send(owner,patch({pending:nil}),200);
+    const verdict=(action,buzzId)=>{const write=command();write.update.fields.pending.mapValue.fields.action=string(action);if(buzzId!==undefined)write.update.fields.pending.mapValue.fields.buzzId=string(buzzId);return write;};
+    await send(phone,verdict('buzzCorrect'),403);
+    await send(phone,verdict('buzzWrong',''),403);
+    await send(phone,verdict('buzzCorrect','x'.repeat(161)),403);
+    await send(stranger,verdict('buzzCorrect','q1:u1'),403);
+    await send(phone,verdict('buzzCorrect','q1:u1'),200);
+    await send(owner,patch({pending:nil}),200);
+    await send(phone,verdict('buzzWrong','q1:u2'),200);
   }finally{await commit(owner,{delete:name});}
 });

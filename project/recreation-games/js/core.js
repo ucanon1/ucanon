@@ -86,6 +86,20 @@ export function undo(state) {
   const team = state.teams.find(t => t.id === entry.teamId);
   if (team) team.score -= entry.delta;
   if (entry.answerId !== null && state.question?.id === entry.questionId) delete state.question.awards[entry.answerId];
+  if (entry.buzzId && state.question?.id === entry.questionId) delete state.question.judgements?.[entry.buzzId];
+  return true;
+}
+export function judgeBuzz(state, row, verdict, answerId = '') {
+  const q=state.question,team=state.teams.find(t=>t.id===row.teamId);
+  if(!state.active||!q||!team||!['correct','wrong'].includes(verdict)||typeof row.id!=='string'||!row.id||row.id.length>160||typeof row.name!=='string'||Object.hasOwn(q.judgements||{},row.id))return false;
+  const answer=verdict==='correct'?q.answers.find(a=>a.id===answerId):null;
+  if(verdict==='correct'&&(!answer||q.awards[answerId]!==undefined))return false;
+  const delta=answer?q.points:0;
+  if(answer){team.score+=delta;q.awards[answerId]=team.id;}
+  q.judgements??={};
+  q.judgements[row.id]={verdict,teamId:team.id,name:row.name,answerId:answer?.id||'',points:delta};
+  state.history.push({teamId:team.id,delta,answerId:answer?.id??null,questionId:q.id,answer:answer?.answer||`${row.name} 오답`,participantName:row.name,buzzId:row.id,verdict,round:state.round,at:Date.now()});
+  state.history=state.history.slice(-200);
   return true;
 }
 export function isOneWord(answer) { return typeof answer === 'string' && /^[\p{L}\p{N}]{1,20}$/u.test(answer); }
@@ -102,6 +116,7 @@ export function readState(value) {
     if (!Array.isArray(s.history) || !s.used || !['sound','overlap','pieces'].every(k => Array.isArray(s.used[k])) || !s.timer || !Number.isFinite(s.timer.remaining) || s.timer.remaining < 0 || !(s.timer.endsAt === null || Number.isFinite(s.timer.endsAt)) || !Number.isInteger(s.round) || s.round < 0 || typeof s.active !== 'boolean') return null;
     if (s.question) {
       const q = s.question;
+      if(q.judgements!==undefined&&(!q.judgements||typeof q.judgements!=='object'||Array.isArray(q.judgements)||Object.entries(q.judgements).some(([id,j])=>id.length>160||!j||!['correct','wrong'].includes(j.verdict)||typeof j.name!=='string'||typeof j.answerId!=='string'||!Number.isInteger(j.teamId)||!Number.isFinite(j.points))))return null;
       q.imageHidden=q.imageHidden===true;
       if (!MODES[q.mode] || typeof q.id !== 'string' || typeof q.revealed !== 'boolean' || !Array.isArray(q.answers) || !q.answers.length || !q.answers.every(a => typeof a.id === 'string' && isOneWord(a.answer)) || typeof q.awards !== 'object' || !q.awards || Array.isArray(q.awards) || ![5,10,20,50,100].includes(q.points) || ![0,30,60,90,120].includes(q.seconds) || !Array.isArray(q.layout) || !Array.isArray(q.tiles) || !Array.isArray(q.order) || !Number.isInteger(q.visible)) return null;
       if (q.answers.length !== (q.mode === 'overlap' ? Math.min(10, Math.max(2, q.answers.length)) : 1) || new Set(q.answers.map(a => a.id)).size !== q.answers.length || new Set(q.answers.map(a => a.answer)).size !== q.answers.length) return null;

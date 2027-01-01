@@ -26,7 +26,7 @@ export async function claimController(connection,id){
 }
 export async function sendCommand(connection,id,snapshot,action,extra={}){
   if(!navigator.onLine)throw new Error('인터넷 연결이 끊겼어요. 연결 후 다시 눌러 주세요.');
-  const command={id:crypto.randomUUID(),action,revision:snapshot.revision,questionId:snapshot.question?.id||'',teamId:-1,answerId:'',mode:'',...extra};
+  const command={id:crypto.randomUUID(),action,revision:snapshot.revision,questionId:snapshot.question?.id||'',teamId:-1,answerId:'',buzzId:'',mode:'',...extra};
   await runTransaction(connection.db,async tx=>{
     const ref=remoteRef(connection,id),snap=await tx.get(ref),data=snap.data();
     if(!data||!freshHost(data))throw new Error('PC 연결을 기다리고 있어요. PC 진행자 페이지를 열어 주세요.');

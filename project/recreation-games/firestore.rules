@@ -41,9 +41,11 @@ service cloud.firestore {
           && data.snapshot.revision is string && data.snapshot.questionId is string;
       }
       function validCommand(command) {
-        return command is map && command.keys().hasOnly(['id','action','revision','questionId','teamId','answerId','mode','createdAt'])
+        return command is map && command.keys().hasOnly(['id','action','revision','questionId','teamId','answerId','buzzId','mode','createdAt'])
           && command.id is string && command.id.size() == 36
-          && command.action in ['start','resume','next','reveal','piece','image','timer','audio','repeat','award','adjustUp','adjustDown','undo','mode','home','finish','continue']
+          && command.action in ['start','resume','next','reveal','piece','image','timer','audio','repeat','award','adjustUp','adjustDown','undo','mode','home','finish','continue','buzzCorrect','buzzWrong']
+          && (!('buzzId' in command) || (command.buzzId is string && command.buzzId.size() <= 160))
+          && (!(command.action in ['buzzCorrect','buzzWrong']) || ('buzzId' in command && command.buzzId.size() > 0))
           && command.revision == resource.data.snapshot.revision && command.questionId == resource.data.snapshot.questionId
           && command.teamId is int && command.teamId >= -1 && command.teamId <= 9
           && command.answerId is string && command.answerId.size() <= 100

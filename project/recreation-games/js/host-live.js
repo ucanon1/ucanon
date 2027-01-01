@@ -2,9 +2,35 @@ import{createConnection,createRoom,roomRef,roomTeams,watchRoom,watchMembers,watc
 import{renderConnectionQr}from'./qr-code.js';
 const $=id=>document.getElementById(id),escape=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ROOM_KEY='moyeora.host-room.v1';
-export async function initHostLive({getState,toast,onFirstBuzzer=()=>{}}){
+export async function initHostLive({getState,toast,onFirstBuzzer=()=>{},onQueue=()=>{},onJudge=()=>false}){
   let connection,code=null,room=null,stopRoom,stopMembers,stopBuzzes,currentRound=null,lastQuestion=null,queue=Promise.resolve(),memberRows=[];
-  let firstBuzzer=null,buzzerQuestion=null;
+  let firstBuzzer=null,buzzerQuestion=null,buzzRows=[];
+  function renderBuzzes(){
+    const state=getState(),q=state.question;
+    const valid=room?.status==='open'&&state.active&&q?.id===buzzerQuestion&&room.roundId===currentRound;
+    const rows=valid?buzzRows.map((row,index)=>({id:row.id,name:row.name,teamId:row.teamId,rank:index+1,teamName:state.teams.find(t=>t.id===row.teamId)?.name||'팀 미등록',verdict:q.judgements?.[row.id]?.verdict||'pending',points:q.judgements?.[row.id]?.points||0})):[];
+    const pending=rows.find(row=>row.verdict==='pending'),available=q?.answers.filter(a=>q.awards[a.id]===undefined)||[];
+    $('buzzJudging').hidden=!rows.length;
+    $('buzzCurrent').textContent=pending?`${pending.rank}번째 · ${pending.name} · ${pending.teamName}`:'접수된 참가자 채점을 마쳤어요.';
+    const previous=$('buzzAnswer').value;
+    $('buzzAnswer').innerHTML=available.map(a=>`<option value="${escape(a.id)}">${escape(a.answer)}</option>`).join('');
+    $('buzzAnswer').value=available.some(a=>a.id===previous)?previous:available[0]?.id||'';
+    $('buzzAnswer').hidden=available.length<2;
+    $('buzzCorrect').disabled=!pending||!available.length;
+    $('buzzWrong').disabled=!pending;
+    $('buzzCorrect').textContent=`정답 +${q?.points||state.settings.points}점`;
+    $('buzzOrder').innerHTML=rows.map(row=>`<li class="buzz-${row.verdict}"><span>${row.rank}번째</span><strong>${escape(row.name)}</strong><span>${escape(row.teamName)}</span><b>${row.verdict==='correct'?`정답 +${row.points}`:row.verdict==='wrong'?'오답':'대기'}</b></li>`).join('');
+    onQueue(rows);
+  }
+  function judge(id,verdict,answerId){
+    const state=getState(),row=buzzRows.find(r=>r.id===id),next=buzzRows.find(r=>!Object.hasOwn(state.question?.judgements||{},r.id));
+    if(!row||next?.id!==id||!state.active||room?.status!=='open'||state.question?.id!==buzzerQuestion||room?.roundId!==currentRound)throw new Error('현재 응답 순서를 다시 확인해 주세요.');
+    if(!onJudge(row,verdict,answerId))throw new Error('이미 처리됐거나 채점할 정답이 없어요.');
+    renderBuzzes();
+  }
+  function judgeCurrent(verdict){try{const next=buzzRows.find(r=>!Object.hasOwn(getState().question?.judgements||{},r.id));if(next)judge(next.id,verdict,$('buzzAnswer').value);}catch(error){toast(error.message);}}
+  $('buzzCorrect').onclick=()=>judgeCurrent('correct');
+  $('buzzWrong').onclick=()=>judgeCurrent('wrong');
   function publishBuzzer(){
     const state=getState();
     onFirstBuzzer(room?.status==='open'&&state.active&&state.question?.id===buzzerQuestion&&room.round===state.round&&room.mode===state.question?.mode&&room.roundId===currentRound&&firstBuzzer
@@ -19,7 +45,7 @@ export async function initHostLive({getState,toast,onFirstBuzzer=()=>{}}){
   }
   function renderRoom(){
     const open=room?.status==='open';$('roomShare').hidden=!room;$('closeRoomButton').hidden=!open;$('liveBuzzPanel').hidden=!open;
-    publishBuzzer();
+    publishBuzzer();renderBuzzes();
     if(!room)return;
     $('roomCodeDisplay').textContent=code;
     const url=new URL('./join.html',location.href);url.search='';url.searchParams.set('room',code);if(connection.emulator)url.searchParams.set('emulator','1');
@@ -32,21 +58,22 @@ export async function initHostLive({getState,toast,onFirstBuzzer=()=>{}}){
   }
   function subscribeBuzzes(roundId){
     const state=getState();
-    firstBuzzer=null;buzzerQuestion=room?.round===state.round&&room?.mode===state.question?.mode?state.question.id:null;
+    firstBuzzer=null;buzzRows=[];buzzerQuestion=room?.round===state.round&&room?.mode===state.question?.mode?state.question.id:null;
     stopBuzzes?.();currentRound=roundId;$('firstBuzzer').textContent='정답 버튼을 기다리고 있어요!';$('buzzOrder').innerHTML='';window.dispatchEvent(new Event('playroom-remote-state'));
-    publishBuzzer();
+    publishBuzzer();renderBuzzes();
     if(roundId==='waiting')return;
     const subscribedCode=code;
     stopBuzzes=watchBuzzes(connection,code,roundId,snapshot=>{
       if(code!==subscribedCode||currentRound!==roundId)return;
-      const rows=snapshot.docs.map(d=>d.data()).filter(d=>d.createdAt);
+      const rows=snapshot.docs.map(d=>({...d.data(),id:`${roundId}:${d.id}`})).filter(d=>d.createdAt);
+      buzzRows=rows;
       const first=rows[0];
       firstBuzzer=first||null;publishBuzzer();
       if(first){const team=room?.teams.find(t=>t.id===first.teamId);$('firstBuzzer').innerHTML=`<span class="first-place">1등!</span><strong>${escape(first.name)}</strong><span>${escape(team?.name||'팀 미등록')}</span>`;}
       else $('firstBuzzer').textContent='정답 버튼을 기다리고 있어요!';
-      $('buzzOrder').innerHTML=rows.slice(1,8).map((row,i)=>`<li><span>${i+2}등</span><strong>${escape(row.name)}</strong><span>${escape(room?.teams.find(t=>t.id===row.teamId)?.name||'팀 미등록')}</span></li>`).join('');
+      renderBuzzes();
       window.dispatchEvent(new Event('playroom-remote-state'));
-    },error=>{if(code!==subscribedCode||currentRound!==roundId)return;firstBuzzer=null;publishBuzzer();toast(errorMessage(error));});
+    },error=>{if(code!==subscribedCode||currentRound!==roundId)return;firstBuzzer=null;buzzRows=[];publishBuzzer();renderBuzzes();toast(errorMessage(error));});
   }
   async function attach(roomCode){
     await connect();const snapshot=await getDoc(roomRef(connection,roomCode));
@@ -71,6 +98,7 @@ export async function initHostLive({getState,toast,onFirstBuzzer=()=>{}}){
   $('buzzToggle').onclick=async()=>{if(room?.roundId==='waiting')return;try{await updateDoc(roomRef(connection,code),{accepting:!room.accepting,updatedAt:serverTimestamp()});}catch(error){toast(errorMessage(error));}};
   $('buzzReset').onclick=async()=>{if(room?.roundId==='waiting')return;try{await updateDoc(roomRef(connection,code),{roundId:crypto.randomUUID(),accepting:true,updatedAt:serverTimestamp()});toast('정답 버튼을 다시 받을 준비가 됐어요.');}catch(error){toast(errorMessage(error));}};
   function publishState(state){
+    renderBuzzes();
     if(!room||room.status!=='open')return;
     const question=state.question;
     const patch={teams:roomTeams(state),teamIds:state.teams.map(t=>t.id),mode:state.mode,theme:state.settings.theme,round:state.round,updatedAt:serverTimestamp()};
@@ -87,4 +115,5 @@ export async function initHostLive({getState,toast,onFirstBuzzer=()=>{}}){
   const saved=localStorage.getItem(ROOM_KEY);
   if(saved){try{await attach(saved);}catch(error){status(errorMessage(error));localStorage.removeItem(ROOM_KEY);}}
   else status('새 참가방을 만들면 휴대폰을 연결할 수 있어요.');
+  return {judge};
 }
